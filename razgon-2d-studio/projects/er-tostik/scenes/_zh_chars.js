@@ -15,9 +15,9 @@ const KIND = {
   old:   { hat: 'qalpaq', beard: 1, hunch: 0.55, hem: -12, robe: 17, head: 8 },
   wife:  { hat: 'kimeshek', beard: 0, hunch: 0.35, hem: -3, robe: 18, head: 8 },
   aje:   { hat: 'kimeshek', beard: 0, hunch: 0.7, hem: -3, robe: 17, head: 8 },
-  boy:   { hat: 'taqiya', beard: 0, hunch: 0, hem: -26, robe: 13, head: 11, kid: 1 },
+  boy:   { hat: 'taqiya', beard: 0, hunch: 0, hem: -26, robe: 13, head: 8.6, kid: 1 },
   youth: { hat: 'hood', beard: 0, hunch: 0, hem: -14, robe: 18, head: 8 },
-  kid:   { hat: 'taqiya', beard: 0, hunch: 0, hem: -26, robe: 13, head: 11, kid: 1 },
+  kid:   { hat: 'taqiya', beard: 0, hunch: 0, hem: -26, robe: 13, head: 8.6, kid: 1 },
   kenzh: { hat: 'saukele', beard: 0, hunch: 0, hem: -2, robe: 16, head: 7.5 },
   bro:   { hat: 'borik', beard: 0.5, hunch: 0.1, hem: -14, robe: 18, head: 8 },
   bald:  { hat: 'none', beard: 0, hunch: 0.2, hem: -14, robe: 17, head: 8 },
@@ -125,7 +125,7 @@ export function horse(g, o) {   // o: {x,y,h,f,gait:'stand'|'walk'|'gallop'|'pan
     // tail
     const tl = o.tail === 'long' ? 2.2 : 1; g.lineWidth = o.tail === 'long' ? 3 : 4;
     for (let k = 0; k < (o.tail === 'long' ? 7 : 4); k++) { g.beginPath(); g.moveTo(-40, -58); let px = -40, py = -58;
-      for (let i = 1; i <= 8; i++) { const sw = noise(t * (gait === 'gallop' ? 3 : 1) + i * 0.4 + k * 0.7, 9) * 6 * i / 8; px -= (gait === 'gallop' ? 6 : 2.5) * tl; py += (gait === 'gallop' ? 1.2 : 5.5) * tl * (o.tail === 'long' ? 0.7 : 1) + sw * 0.3; g.lineTo(px + sw, py + k * 0.8); }
+      for (let i = 1; i <= 10; i++) { const sw = (noise(t * (gait === 'gallop' ? 2.4 : 0.8) + i * 0.35 + k * 0.9, 9) * 10 + Math.sin(i * 0.9 + t * 3 + k) * 3) * i / 10; px -= (gait === 'gallop' ? 5.5 : 1.6) * tl * (1 - i * 0.03); py += (gait === 'gallop' ? 1.6 + Math.sin(i * 0.8 + t * 6) * 2.5 : 4.6) * tl * (o.tail === 'long' ? 0.75 : 0.8); g.lineTo(px + sw * 0.4, py + sw + k * 1.4); }
       g.stroke(); }
     g.restore();
   };
@@ -135,7 +135,7 @@ export function horse(g, o) {   // o: {x,y,h,f,gait:'stand'|'walk'|'gallop'|'pan
   if (o.eye !== false) { g.save(); g.rotate(-rear);
     if (o.eyeRed) redEye(g, EX, EY, 1.4, t); else if (gait === 'panic') { circle(g, EX, EY, 2.6, '#fff'); circle(g, EX + 0.6, EY, 1, INK); } else eyeDot(g, EX, EY, 1.3, false, o.eyeCol || '#fff'); g.restore(); }
   g.restore();
-  if (o.rider) { const rp = o.rider; person(g, { kind: rp.kind || 'youth', x: o.x + 4 * s * f, y: o.y - 46 * s + (gait === 'gallop' ? -Math.abs(Math.sin(ph)) * 4 * s : 0), h: (rp.h || 100) * s * 0.95, f, sit: true, t, rim: o.rim, dir: o.dir, armF: rp.armF || [1.2, -0.4], armB: [1.0, -0.4], hunch: rp.hunch ?? 0.3, eyes: rp.eyes, eyeCol: rp.eyeCol, shadow: false, seed: rp.seed, over: rp.over, alpha: rp.alpha }); }
+  if (o.rider) { const rp = o.rider; person(g, { kind: rp.kind || 'youth', x: o.x + 4 * s * f, y: o.y - 46 * s + (gait === 'gallop' ? -Math.abs(Math.sin(ph)) * 4 * s : 0), h: (rp.h || 100) * s * 0.78, f, sit: true, t, rim: o.rim, dir: o.dir, armF: rp.armF || [1.2, -0.4], armB: [1.0, -0.4], hunch: rp.hunch ?? 0.3, eyes: rp.eyes, eyeCol: rp.eyeCol, shadow: false, seed: rp.seed, over: rp.over, alpha: rp.alpha }); }
 }
 export function dog(g, o) {   // {x,y,h,f,pose:'lie'|'stand'|'flat',head:0..1 (up), t, rim}
   const s = (o.h || 60) / 30, f = o.f || 1, t = o.t || 0, pose = o.pose || 'lie';
@@ -161,7 +161,7 @@ export function deadMare(g, x, y, h, rim, t = 0, eye = true) {
   const s = h / 40; g.save(); g.translate(x, y); g.scale(s, s);
   sil(g, (g, c) => { g.fillStyle = c; g.strokeStyle = c; g.lineCap = 'round';
     g.beginPath(); g.ellipse(0, -14, 46, 15, 0, 0, 6.283); g.fill();
-    g.lineWidth = 6; for (const [lx, a] of [[-30, -0.5], [-22, -0.2], [26, 0.4], [34, 0.75]]) { g.beginPath(); g.moveTo(lx, -24); g.lineTo(lx + Math.sin(a) * 36, -24 - Math.cos(a) * 36); g.stroke(); }
+    g.lineWidth = 6; for (const [lx, a, b] of [[-30, -1.9, 0.5], [-22, -1.6, 0.3], [26, 1.75, -0.4], [34, 1.45, -0.6]]) { const kx = lx + Math.sin(a) * 22, ky = -16 - Math.cos(a) * 22; g.beginPath(); g.moveTo(lx, -12); g.lineTo(kx, ky); g.lineTo(kx + Math.sin(a + b) * 20, ky - Math.cos(a + b) * 20); g.stroke(); }
     g.beginPath(); g.moveTo(40, -16); g.quadraticCurveTo(58, -8, 70, -4); g.lineTo(84, -2); g.lineTo(84, 6); g.lineTo(60, 4); g.quadraticCurveTo(50, 0, 38, -2); g.fill();
     g.lineWidth = 3; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(-44, -12); g.quadraticCurveTo(-56, -6 + i, -64, 0 + i * 1.5); g.stroke(); } }, rim, [0, -1], 2.5);
   if (eye) { circle(g, 74, -2, 2.2, '#e8eef8'); circle(g, 74.5, -2, 1, '#111'); }
@@ -236,7 +236,7 @@ export function profile(g, cx, cy, size, o = {}) {
   if (o.redMouth) { g.fillStyle = '#b3121a'; const m = J([44, 31]); g.beginPath(); g.ellipse(m[0] - 2, m[1] - 1, 7, 3 + open * 4, 0.1, 0, 6.283); g.fill(); glow(g, m[0], m[1], 30, '#ff2a1a', 0.3);
     if (o.hair) { g.strokeStyle = '#e8e0d0'; g.lineWidth = 0.9; g.beginPath(); g.moveTo(m[0] - 8, m[1] - 1); g.quadraticCurveTo(m[0] + 6, m[1] + 4, m[0] + 22, m[1] + 18); g.stroke(); } }
   if (o.tear) { g.fillStyle = alpha('#cfe0ff', 0.8); const ty = ((t * 18) % 40); g.beginPath(); g.ellipse(ex + 4, ey + 8 + ty, 1.6, 2.6, 0, 0, 6.283); g.fill(); }
-  if (o.wool) { g.fillStyle = '#e8e2d6'; for (let i = 0; i < 6; i++) circle(g, 46 + (i % 3) * 3, 28 + Math.floor(i / 3) * 3, 3.2, '#e6dfd0'); }
+  if (o.wool) { g.strokeStyle = 'rgba(236,228,214,.9)'; g.lineWidth = 0.7; for (let i = 0; i < 14; i++) { g.beginPath(); g.moveTo(44, 29); g.bezierCurveTo(48 + i * 0.6, 26 + noise(t + i, 2) * 3, 52 + i * 0.9, 30 + (i % 5), 56 + i * 1.1 + noise(t * 0.5 + i, 4) * 2, 34 + (i % 4) * 3); g.stroke(); } }
   g.restore();
 }
 
@@ -246,7 +246,7 @@ export function bigEye(g, cx, cy, w, o = {}) {   // o: {open 0..1, iris, slit, r
   g.save(); g.translate(cx, cy);
   g.fillStyle = INK; g.fillRect(-E2, -E2, E2 * 2, E2 * 2);
   g.save(); g.beginPath(); g.moveTo(-w / 2, 0); g.quadraticCurveTo(0, -h * 2, w / 2, 0); g.quadraticCurveTo(0, h * 2, -w / 2, 0); g.clip();
-  g.fillStyle = o.red ? '#3a0a08' : '#c8bca8'; g.fillRect(-w / 2, -h * 2, w, h * 4);
+  g.fillStyle = radGrad(g, 0, 0, w * 0.1, w * 0.55, o.red ? ['#5a0a08', '#1a0202'] : ['#8a7a64', '#3a2e24', '#120a06']); g.fillRect(-w / 2, -h * 2, w, h * 4);
   const ir = w * 0.2, lx = noise(t * 0.7, 3) * w * 0.02;
   g.fillStyle = radGrad(g, lx, 0, 0, ir, o.red ? ['#ffb080', '#FF3D2A', '#5a0a06'] : [o.iris || '#7a4a1a', '#3a1c08', '#120604']); g.beginPath(); g.arc(lx, 0, ir, 0, 6.283); g.fill();
   g.fillStyle = '#000'; if (o.slit) { g.beginPath(); g.ellipse(lx, 0, ir * 0.16, ir * 0.85, 0, 0, 6.283); g.fill(); } else { g.beginPath(); g.arc(lx, 0, ir * 0.42 * (o.pupil || 1), 0, 6.283); g.fill(); }

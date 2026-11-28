@@ -67,8 +67,9 @@ TPL.wellPOV = (g, t, info, p) => {   // from inside the well looking up
     for (let i = 14; i >= 0; i--) { const rr = 120 + i * i * 9; g.strokeStyle = `rgba(111,150,144,${0.05 + (14 - i) * 0.006})`; g.lineWidth = 3; g.beginPath(); g.ellipse(cx, cy, rr, rr * 0.92, 0, 0, 6.283); g.stroke();
       for (let k = 0; k < 18; k++) { const a = k / 18 * 6.283 + i * 0.3; g.beginPath(); g.moveTo(cx + Math.cos(a) * rr, cy + Math.sin(a) * rr * 0.92); g.lineTo(cx + Math.cos(a) * (rr + 30), cy + Math.sin(a) * (rr + 30) * 0.92); g.stroke(); } }
     g.save(); g.beginPath(); g.ellipse(cx, cy, 150, 138, 0, 0, 6.283); g.clip(); g.fillStyle = radGrad(g, cx, cy, 0, 160, ['#c8dcd6', '#6F9690', '#1D3B3E']); g.fillRect(cx - 200, cy - 200, 400, 400);
-    if (p.face !== false) { sil(g, (g, c) => { g.fillStyle = c; g.beginPath(); g.ellipse(cx + 10, cy + 10, 70, 82, 0.2, 0, 6.283); g.fill(); g.beginPath(); g.moveTo(cx - 20, cy + 60); g.lineTo(cx + 10, cy + 170); g.lineTo(cx + 50, cy + 60); g.fill(); }, '#c8dcd6', [0, -1], 3); circle(g, cx - 18, cy - 4, 4, '#fff'); circle(g, cx + 30, cy - 6, 4, '#fff'); }
+    if (p.face !== false) { sil(g, (g, c) => { g.fillStyle = c; g.beginPath(); g.moveTo(cx - 130, cy - 150); g.lineTo(cx - 60, cy - 40); g.lineTo(cx + 70, cy - 40); g.lineTo(cx + 150, cy - 150); g.fill(); g.beginPath(); g.ellipse(cx + 4, cy + 4, 62, 74, 0.1, 0, 6.283); g.fill(); }, '#c8dcd6', [0, -1], 3); circle(g, cx - 20, cy - 2, 4, '#fff'); circle(g, cx + 26, cy - 4, 4, '#fff'); }
     g.restore();
+    if (p.face !== false) { const pull = p.grip != null && t > p.grip ? ease.out(prog(t, p.grip, p.grip + 0.3)) * 60 : 0; sil(g, (g, c) => { g.fillStyle = c; g.beginPath(); g.moveTo(cx - 34, cy + 50); g.quadraticCurveTo(cx - 20 + noise(t, 2) * 8, cy + 200 + pull, cx - 6 + noise(t * 0.7, 3) * 10, cy + 330 + pull * 1.5); g.lineTo(cx + 14, cy + 330 + pull * 1.5); g.quadraticCurveTo(cx + 26, cy + 200 + pull, cx + 40, cy + 50); g.fill(); }, '#9CC4B8', [0, -1], 3); }
     if (p.hand != null) { const k = ease.out(prog(t, p.hand, p.hand + 1.0)), grip = p.grip != null ? ease.out(prog(t, p.grip, p.grip + 0.25)) : 0, jerk = p.grip != null && t > p.grip ? impact(t, p.grip, { amp: 20 }) : { x: 0, y: 0 };
       clawHand(g, cx - 40 + jerk.x, lerp(E.H + 300, cy + 110, k) + jerk.y, 300, { t, grip, rim: '#9CC4B8', ang: -0.1 }); }
     if (p.rope) { const snap = p.ropeSnap != null && t > p.ropeSnap; g.strokeStyle = '#2a3a38'; g.lineWidth = 3; g.beginPath(); g.moveTo(cx + 60, cy - 140); g.lineTo(cx + 64 + (snap ? noise(t * 10, 2) * 30 : 0), snap ? cy + 40 + (t - p.ropeSnap) * 900 : E.H); g.stroke(); }
@@ -135,7 +136,7 @@ TPL.cavern = (g, t, info, p) => {
 TPL.throne = (g, t, info, p) => {
   const cam = camOf(t, info, p, { z: [1.0, 1.1], x: [0, -20], y: [40, 0] });
   const r = underworld(g, t, cam);
-  layer(g, cam, 1, g => { shoiyn(g, { x: E.W * (p.gx ?? 0.55), y: r.gy + 30, h: p.gh || 780, t, rim: r.rim, lean: p.lean ? ease.inOut(prog(t, 0, 2)) : 0 });
+  layer(g, cam, 1, g => { shoiyn(g, { x: E.W * (p.gx ?? 0.55), y: r.gy + 30, h: p.gh || 540, t, rim: r.rim, lean: p.lean ? ease.inOut(prog(t, 0, 2)) : 0 });
     if (p.tostik) person(g, { kind: 'youth', x: E.W * 0.2, y: r.gy + 12, h: 260, f: 1, t, rim: '#FFB060', dir: [1, -0.3], seed: 4 });
     if (p.sniff) for (let i = 0; i < 4; i++) { const ph = (t * 0.8 + i / 4) % 1; g.strokeStyle = `rgba(255,120,80,${0.3 * (1 - ph)})`; g.lineWidth = 2; g.beginPath(); g.moveTo(E.W * 0.5 - ph * 500, 380 + i * 20); g.quadraticCurveTo(E.W * 0.45 - ph * 500, 360 + i * 20 + Math.sin(t * 3 + i) * 20, E.W * 0.4 - ph * 500, 380 + i * 20); g.stroke(); } });
   post(g, t, info, p);
@@ -189,9 +190,9 @@ TPL.dawn = (g, t, info, p) => {   // burst onto the steppe at dawn
 TPL.leg = (g, t, info, p) => {   // Tostik's leg: whole, no scar (dashed red circle)
   const cam = camOf(t, info, p, { z: [1.0, 1.1] });
   blurLayer(g, 10, g => steppe(g, t, { z: 1.3, x: 0, y: 200 }, { mood: 'fog', crows: 0 })); veil(g, '#000', 0.3);
-  layer(g, cam, 1, g => { sil(g, (g, c) => { g.fillStyle = c; g.beginPath(); g.moveTo(820, -100); g.lineTo(1100, -100); g.lineTo(1060, 900); g.lineTo(1240, 980); g.lineTo(1240, 1100); g.lineTo(840, 1100); g.lineTo(870, 900); g.closePath(); g.fill(); }, RIM.fog, [0.5, -1], 6);
-    const k = ease.out(prog(t, 0.6, 1.4)); g.save(); g.setLineDash([14, 10]); g.strokeStyle = '#FF3D2A'; g.lineWidth = 4; g.beginPath(); g.ellipse(965, 520, 190 * k + 1, 120 * k + 1, 0, 0, 6.283 * k); g.stroke(); g.restore();
-    if (k > 0.9) { g.save(); g.font = `700 36px "${SERIF}"`; g.fillStyle = '#FF3D2A'; g.textAlign = 'left'; if ('letterSpacing' in g) g.letterSpacing = '6px'; g.fillText('ТЫРТЫҚ ЖОҚ', 1200, 420); g.restore(); } });
+  layer(g, cam, 1, g => { person(g, { kind: 'youth', x: 960, y: E.H - 20, h: 2600, f: 1, t, rim: RIM.fog, dir: [0.5, -1], eyes: false, shadow: false });
+    const k = ease.out(prog(t, 0.6, 1.4)); g.save(); g.setLineDash([14, 10]); g.strokeStyle = '#FF3D2A'; g.lineWidth = 4; g.beginPath(); g.ellipse(1010, 860, 190 * k + 1, 120 * k + 1, 0, 0, 6.283 * k); g.stroke(); g.restore();
+    if (k > 0.9) { g.save(); g.font = `700 36px "${SERIF}"`; g.fillStyle = '#FF3D2A'; g.textAlign = 'left'; if ('letterSpacing' in g) g.letterSpacing = '6px'; g.fillText('ТЫРТЫҚ ЖОҚ', 1230, 720); g.restore(); } });
   post(g, t, info, p);
 };
 // ---------- title / scare / black / end ----------
@@ -207,9 +208,9 @@ TPL.scare = (g, t, info, p) => {   // jumpscare frame
   const sh = 14 * Math.exp(-t * 6), sc = 1 + 0.12 * Math.exp(-t * 5);
   g.save(); g.translate(E.W / 2 + noise(t * 40, 1) * sh, E.H / 2 + noise(t * 40, 2) * sh); g.scale(sc, sc); g.translate(-E.W / 2, -E.H / 2);
   glow(g, E.W / 2, E.H / 2, 900, '#8a0a08', 0.5);
-  if (p.kind === 'hand') clawHand(g, E.W / 2, E.H + 150, 520, { t, grip: 0.2, rim: '#B8CBEA', ang: 0.05 });
+  if (p.kind === 'hand') { redEye(g, E.W / 2 - 160, E.H * 0.28, 14, t); redEye(g, E.W / 2 + 160, E.H * 0.28, 14, t); clawHand(g, E.W / 2, E.H * 1.02, 620, { t, grip: 0.05, rim: '#e8f2ff', ang: 0.05, dir: [0.4, -1] }); }
   else if (p.kind === 'eyes') { redEye(g, E.W / 2 - 220, E.H * 0.45, 26, t); redEye(g, E.W / 2 + 220, E.H * 0.45, 26, t); }
-  else if (p.kind === 'wife') profile(g, E.W * 0.45, E.H * 0.6, 900, { kind: 'wife', f: 1, t, rim: '#FF6A3A', dir: [1, -0.3], redMouth: true, talk: 0.8, eye: 'red' });
+  else if (p.kind === 'wife') { glow(g, E.W * 0.75, E.H * 0.45, 700, '#ffb080', 0.5); profile(g, E.W * 0.38, E.H * 0.62, 980, { kind: 'wife', f: 1, t, rim: '#ffd0a0', rimW: 9, dir: [1, -0.3], redMouth: true, talk: 1, eye: 'red' }); }
   else monsterFace(g, E.W / 2, E.H * 0.52, p.size || 520, { kind: p.kind || 'zhal', t, open: 0.9 + 0.1 * Math.sin(t * 30), rim: p.rim || '#B8CBEA' });
   g.restore();
   redFlash(g, 0.5 * Math.exp(-t * 4));
@@ -231,7 +232,7 @@ TPL.rock = (g, t, info, p) => {
   rockBg(g, cam);
   layer(g, cam, 1, g => {
     if (p.ground !== false) dotsLine(g, 160, 1760, p.groundY ?? 860, OCHRE, prog(t, 0, 1.2));
-    for (const [name, x, y, s, st, red] of p.glyphs || []) glyph(g, name, x, y, s, prog(t, st ?? 0.1, (st ?? 0.1) + (p.speed ?? 1.2)), red ? ROCKRED : OCHRE, t, x + y, 6);
+    for (const [name, x, y, s, st, red] of p.glyphs || []) glyph(g, name, x, y, s * 1.55, prog(t, st ?? 0.1, (st ?? 0.1) + (p.speed ?? 1.2)), red ? ROCKRED : OCHRE, t, x + y, 10);
     if (p.title) rockTitle(g, p.title, p.sub, t, p.titleAt ?? 0.4);
     if (p.labels) for (const [str, x, y, st] of p.labels) { const a = clamp((t - st) / 0.5); g.save(); g.globalAlpha = a; g.font = `400 30px "${SERIF}"`; g.textAlign = 'left'; if ('letterSpacing' in g) g.letterSpacing = '5px'; g.fillStyle = OCHRE; g.fillText(str, x, y); g.restore(); }
     if (p.measure) { const k = prog(t, 0.3, info.dur); for (let i = 0; i < 8; i++) { const a = clamp(k * 8 - i); if (a <= 0) continue; g.globalAlpha = a; chisel(g, [[p.measure[0] - 30, p.measure[1] - i * 50], [p.measure[0] + 30, p.measure[1] - i * 50]], 1, OCHRE, 5, i); } g.globalAlpha = 1; }
@@ -276,8 +277,8 @@ PAGES.well = (g, t, info, p) => {   // engraving cross-section of the well (diag
   callout(g, 2, 'сақалдан ұстаған қол', cx - 30, 760, cx + 560, 560, prog(t, 1.4, 2.2), true);
   callout(g, 3, 'түптегі көздер', cx + 70, bot - 120, cx + 560, 740, prog(t, 2.0, 2.8), true);
   // depth ruler + counter
-  const d = Math.round(lerp(0, 40, prog(t, 0.4, 2.4))); ink(g, g => { g.moveTo(cx - 470, top); g.lineTo(cx - 470, bot); for (let i = 0; i <= 8; i++) { g.moveTo(cx - 485, lerp(top, bot, i / 8)); g.lineTo(cx - 455, lerp(top, bot, i / 8)); } }, 2);
-  serif(g, `${d} құлаш`, cx - 500, lerp(top, bot, prog(t, 0.4, 2.4)), { size: 30, align: 'right', col: RED, weight: 700 });
+  ink(g, g => { g.moveTo(cx - 470, top); g.lineTo(cx - 470, bot); for (let i = 0; i <= 8; i++) { g.moveTo(cx - 485, lerp(top, bot, i / 8)); g.lineTo(cx - 455, lerp(top, bot, i / 8)); } }, 2);
+  serif(g, '? құлаш', cx - 500, lerp(top, bot, prog(t, 0.4, 2.4)), { size: 34, align: 'right', col: RED, weight: 700 });
 };
 PAGES.zhal = (g, t, info, p) => {   // creature plate with numbered callouts
   pageTitle(g, 'ЖАЛМАУЫЗ КЕМПІР', 'сипаттамасы', clamp(t / 0.5));
@@ -291,7 +292,7 @@ PAGES.zhal = (g, t, info, p) => {   // creature plate with numbered callouts
   g.strokeStyle = RED; g.lineWidth = 1; g.beginPath(); g.moveTo(31, -79); g.quadraticCurveTo(36, -66, 33, -56); g.stroke();
   g.strokeStyle = TUSH; g.lineWidth = 1.2; g.beginPath(); g.moveTo(16, -74); g.lineTo(38, -60); g.lineTo(52, -40); for (let i = 0; i < 4; i++) { g.moveTo(52, -40); g.lineTo(56 + i * 3, -30 + i * 2); } g.stroke(); g.restore();
   circle(g, cx + 30 * 5.6, base - 89 * 5.6, 6, RED);
-  callout(g, 1, 'бас сүйекті таяқ', cx - 16 * 5.6, base - 112 * 5.6, cx - 520, 330, prog(t, 0.5, 1.2));
+  callout(g, 1, 'бас сүйекті таяқ', cx - 16 * 5.6, base - 112 * 5.6, 560, 330, prog(t, 0.5, 1.2));
   callout(g, 2, 'жыландай ұзын тіл', cx + 34 * 5.6, base - 62 * 5.6, cx + 520, 430, prog(t, 1.0, 1.7), true);
   callout(g, 3, 'сүйек саусақтар', cx + 54 * 5.6, base - 36 * 5.6, cx + 520, 650, prog(t, 1.5, 2.2));
   callout(g, 4, 'құдық түбінде тұрады', cx + 10, base - 10, cx + 520, 870, prog(t, 2.0, 2.7), true);
@@ -316,9 +317,9 @@ PAGES.hero = (g, t, info, p) => {   // documentary: hero on horseback, slow para
   horse(g, { x: 0, y: 0, h: 150, f: 1, gait: 'stand', t: 0, rim: null, eye: false, shadow: false, tail: 'long', rider: { kind: 'youth', h: 100, eyes: false } });
   g.restore();
   g.save(); g.globalCompositeOperation = 'source-atop'; g.restore();
-  callout(g, 1, 'Шалқұйрық — сөйлейтін тұлпар', E.W * 0.5 + px - 40, 760, E.W * 0.12, 560, prog(t, 1.0, 1.8));
+  callout(g, 1, 'Шалқұйрық — сөйлейтін тұлпар', E.W * 0.5 + px - 40, 760, E.W * 0.3, 560, prog(t, 1.0, 1.8));
   callout(g, 2, 'жақсылықтың батыры', E.W * 0.5 + px + 40, 540, E.W * 0.82, 380, prog(t, p.good ?? 4, (p.good ?? 4) + 0.8), true);
-  serif(g, `${Math.round(lerp(0, 100, prog(t, 0.5, 3)))}+ нұсқа`, E.W * 0.82, 880, { size: 34, col: RED, weight: 700, a: clamp((t - 0.5) / 0.4) });
+  serif(g, 'ЕҢ ҰЗЫН · ЕҢ КӨНЕ', E.W * 0.8, 880, { size: 32, col: RED, weight: 700, spacing: 4, a: clamp((t - 0.5) / 0.4) });
 };
 PAGES.map = (g, t, info, p) => {   // Kazakh and Kyrgyz lands highlighted
   pageTitle(g, 'ҚАЗАҚ  ·  ҚЫРҒЫЗ', 'сюжеттің таралуы', clamp(t / 0.5));

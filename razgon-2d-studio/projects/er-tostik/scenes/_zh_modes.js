@@ -93,7 +93,8 @@ export function callout(g, n, label, px, py, lx, ly, k = 1, red = false) {
   g.save(); g.globalAlpha *= clamp(k * 2); g.strokeStyle = col; g.lineWidth = 1.6; g.setLineDash([6, 5]);
   g.beginPath(); g.moveTo(px, py); g.lineTo(lerp(px, lx, ease.out(k)), lerp(py, ly, ease.out(k))); g.stroke(); g.setLineDash([]);
   circle(g, px, py, 4, col); g.restore();
-  if (k > 0.6) serif(g, `${n} — ${label}`, lx + (lx > px ? 10 : -10), ly, { size: 30, col, align: lx > px ? 'left' : 'right', a: clamp((k - 0.6) / 0.4) });
+  if (k > 0.6) { const str = `${n} — ${label}`; g.save(); g.font = `400 30px "${SERIF}"`; const w = g.measureText(str).width; g.restore(); let tx = lx + (lx > px ? 10 : -10); const al = lx > px ? 'left' : 'right';
+    if (al === 'right' && tx - w < 80) tx = 80 + w; if (al === 'left' && tx + w > E.W - 80) tx = E.W - 80 - w; serif(g, str, tx, ly, { size: 30, col, align: al, a: clamp((k - 0.6) / 0.4) }); }
 }
 export function pageTitle(g, str, sub, k = 1) {
   serif(g, str, E.W / 2, 110, { size: 54, weight: 700, spacing: 8, a: k });
@@ -112,7 +113,7 @@ export function belgi(g, t, n, str, o = {}) {   // omen card slams in (Mode 1 ov
   const { x = E.W - 120, y = 150, start = 0.1, dur = 99, align = 'right' } = o; const lt = t - start; if (lt < 0) return;
   const sp = clamp(lt / 0.18), out = clamp((dur - t) / 0.3), a = Math.min(sp, out);
   const sc = 1 + 0.6 * (1 - ease.out(sp));
-  g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(sc, sc);
+  g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(sc * 1.3, sc * 1.3);
   g.font = `700 30px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '6px'; const w1 = g.measureText(`БЕЛГІ № ${n}`).width; g.font = `400 34px "${SERIF}"`; const w2 = g.measureText(str).width; const W = Math.max(w1, w2) + 60;
   const x0 = align === 'right' ? -W : 0;
   g.fillStyle = 'rgba(10,4,5,.82)'; g.fillRect(x0, -44, W, 104); g.strokeStyle = '#A3161B'; g.lineWidth = 2; g.strokeRect(x0 + 6, -38, W - 12, 92);
@@ -122,7 +123,7 @@ export function belgi(g, t, n, str, o = {}) {   // omen card slams in (Mode 1 ov
 }
 export function hud(g, t, o = {}) {   // night clock / counter top-left
   const { label = 'ТҮН', time = '00:00', x = 70, y = 118, a = 1, sub = null } = o;
-  g.save(); g.globalAlpha *= a; g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = `400 24px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '6px';
+  g.save(); g.globalAlpha *= a; g.translate(x, y); g.scale(1.4, 1.4); g.translate(-x, -y); g.textAlign = 'left'; g.textBaseline = 'middle'; g.font = `400 24px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '6px';
   circle(g, x + 6, y, 6, (t * 2 % 1) < 0.6 ? '#FF3D2A' : 'rgba(255,61,42,.25)');
   g.fillStyle = 'rgba(239,230,210,.85)'; g.fillText(label, x + 24, y); const w = g.measureText(label).width;
   g.font = `700 30px "${SERIF}"`; g.fillStyle = '#EFE6D2'; g.fillText(time, x + 44 + w, y + 1);
@@ -132,9 +133,9 @@ export function hud(g, t, o = {}) {   // night clock / counter top-left
 export function nameTag(g, t, name, sub, px, py, lx, ly, o = {}) {   // named callout for a character
   const { start = 0.2, dur = 99, col = '#EFE6D2', red = false } = o; const k = clamp((t - start) / 0.4), out = clamp((dur - t) / 0.3), a = Math.min(1, out);
   if (k <= 0 || a <= 0) return; g.save(); g.globalAlpha *= a; g.strokeStyle = red ? '#FF3D2A' : alpha(col, 0.8); g.lineWidth = 1.5;
-  g.beginPath(); g.moveTo(px, py); const ex = lerp(px, lx, ease.out(k)), ey = lerp(py, ly, ease.out(k)); g.lineTo(ex, ey); g.lineTo(ex + (lx > px ? 1 : -1) * 120 * ease.out(k), ey); g.stroke(); circle(g, px, py, 3.5, red ? '#FF3D2A' : col);
-  g.textAlign = lx > px ? 'left' : 'right'; g.textBaseline = 'bottom'; g.font = `700 30px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '5px'; g.globalAlpha *= clamp((k - 0.4) / 0.6);
-  g.fillStyle = red ? '#FF3D2A' : col; g.fillText(name, lx, ly - 6); if (sub) { g.textBaseline = 'top'; g.font = `italic 400 22px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '1px'; g.fillStyle = alpha(col, 0.75); g.fillText(sub, lx, ly + 6); }
+  g.beginPath(); g.moveTo(px, py); const ex = lerp(px, lx, ease.out(k)), ey = lerp(py, ly, ease.out(k)); g.lineTo(ex, ey); g.lineTo(ex + (lx > px ? 1 : -1) * 200 * ease.out(k), ey); g.stroke(); circle(g, px, py, 3.5, red ? '#FF3D2A' : col);
+  g.textAlign = lx > px ? 'left' : 'right'; g.textBaseline = 'bottom'; g.font = `700 42px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '6px'; g.globalAlpha *= clamp((k - 0.4) / 0.6);
+  g.fillStyle = red ? '#FF3D2A' : col; g.fillText(name, lx, ly - 6); if (sub) { g.textBaseline = 'top'; g.font = `italic 400 28px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '1px'; g.fillStyle = alpha(col, 0.75); g.fillText(sub, lx, ly + 6); }
   g.restore();
 }
 // title burned into felt: ЕР ТӨСТІК

@@ -46,7 +46,7 @@ export function redEye(g, x, y, r = 4, t = 0, k = 1) {
 // vertical gradient, darkest at top -> brightest at horizon (hy in 0..1 of H)
 export function skyGrad(g, pal, hy = 0.75, invert = false) {
   const cols = invert ? pal : [...pal].reverse();
-  const stops = cols.map((c, i) => [Math.pow(i / (cols.length - 1), 0.85) * hy, c]);
+  const stops = cols.map((c, i) => [Math.min(1, Math.pow(i / (cols.length - 1), 0.85) * hy), c]);
   g.fillStyle = linGrad(g, 0, 0, 0, E.H, [...stops, [1, cols[cols.length - 1]]]);
   g.fillRect(-E.W, -E.H, E.W * 3, E.H * 3);
 }
@@ -196,16 +196,18 @@ function buildGroups() {
   // merge single-word groups into neighbours when it keeps <= 4 words and they are close in time
   for (let i = GROUPS.length - 1; i > 0; i--) { const a = GROUPS[i - 1], b = GROUPS[i]; if (b.length === 1 && a.length < 4 && b[0].start - a[a.length - 1].end < 0.25 && !/[.!?…]$/.test(a[a.length - 1].word)) { a.push(...b); GROUPS.splice(i, 1); } }
 }
-export function drawCaptions(g, t, bar) {
+export function drawCaptions(g, t, bar, paper = false) {
   if (!GROUPS) buildGroups();
   let grp = null; for (const gr of GROUPS) { if (t >= gr[0].start - 0.08 && t <= gr[gr.length - 1].end + 0.3) { grp = gr; } if (gr[0].start > t + 0.2) break; }
   if (!grp) return;
-  const size = 34, y = E.H - Math.max(bar, 20) - 30, strs = grp.map(w => w.word.replace(/^[—-]\s*/, ''));
+  const size = 34, y = E.H - Math.max(bar, 20) - (paper ? 62 : 30), strs = grp.map(w => w.word.replace(/^[—-]\s*/, ''));
   g.save(); g.font = `400 ${size}px "${SERIF}"`; if ('letterSpacing' in g) g.letterSpacing = '1px';
   const sp = size * 0.3, widths = strs.map(s => g.measureText(s).width), total = widths.reduce((a, b) => a + b, 0) + sp * (strs.length - 1);
   const a = clamp((t - grp[0].start + 0.08) / 0.12) * clamp((grp[grp.length - 1].end + 0.3 - t) / 0.15);
   let x = E.W / 2 - total / 2; g.textBaseline = 'middle'; g.textAlign = 'left';
-  strs.forEach((s, k) => { const isKey = KEY.includes(norm(s)); g.globalAlpha = a; g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 8; g.lineWidth = 3; g.strokeStyle = 'rgba(0,0,0,.6)'; g.strokeText(s, x, y);
+  strs.forEach((s, k) => { const isKey = KEY.includes(norm(s)); g.globalAlpha = a;
+    if (paper) { g.fillStyle = isKey ? '#A3161B' : '#1D1712'; g.fillText(s, x, y); x += widths[k] + sp; return; }
+    g.shadowColor = 'rgba(0,0,0,.95)'; g.shadowBlur = 8; g.lineWidth = 3; g.strokeStyle = 'rgba(0,0,0,.6)'; g.strokeText(s, x, y);
     g.fillStyle = isKey ? '#FF3D2A' : '#EFE6D2'; g.fillText(s, x, y); g.shadowBlur = 0; x += widths[k] + sp; });
   g.restore();
 }
@@ -214,5 +216,5 @@ const ORN = { fire: '#C8732E', moon: '#7F95BC', fog: '#7FA59C', under: '#B0402A'
 window.POST = (g, t, shot, bar, lt, i) => {
   const p = shot.params || {};
   if (bar > 20) ornamentBar(g, E.H - bar + (bar - 52) / 2, 52, ORN[p.mood || 'fire'] || ORN.fire, 0.95);
-  if (shot.captions !== false) drawCaptions(g, t, bar);
+  if (shot.captions !== false) drawCaptions(g, t, bar, p.mood === 'paper');
 };

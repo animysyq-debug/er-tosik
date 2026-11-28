@@ -32,7 +32,7 @@ reverb = lambda x, *a, **k: CN(_rv(x, *a, **k)); delay = lambda x, *a, **k: CN(_
 # ---------------- real SFX library ----------------
 LIB = []
 if A.sfxdir and os.path.exists(os.path.join(A.sfxdir, "manifest.json")):
-    man = json.load(open(os.path.join(A.sfxdir, "manifest.json"), encoding="utf-8"))
+    man = json.load(open(os.path.join(A.sfxdir, "manifest.json"), encoding="utf-8")); man = man.get("files", man)
     items = man.items() if isinstance(man, dict) else [(m.get("file"), m.get("description", "") + " " + m.get("id", "")) for m in man]
     for f, d in items:
         if isinstance(d, dict): d = " ".join(str(v) for v in d.values())
@@ -41,7 +41,13 @@ if A.sfxdir and os.path.exists(os.path.join(A.sfxdir, "manifest.json")):
 log.append(f"sfx library: {len(LIB)} files")
 CUES = {c["id"]: c for c in json.load(open(os.path.join(P, "..", "..", "..", "story", "sfx_cues.json")))["cues"]} if os.path.exists(os.path.join(P, "..", "..", "..", "story", "sfx_cues.json")) else {}
 _cache = {}
+PICK = json.load(open(os.path.join(A.sfxdir, "pick.json")))["pick"] if A.sfxdir and os.path.exists(os.path.join(A.sfxdir, "pick.json")) else {}
+TRIM = {}
+REJ = set(json.load(open(os.path.join(A.sfxdir, "pick.json")))["rejected"]) if PICK else set()
 def find(cue_id, words):
+    if cue_id in REJ: return None
+    if cue_id in PICK:
+        pk = PICK[cue_id]; p = os.path.join(A.sfxdir, pk["file"]); TRIM[p] = (pk["start"], pk["end"]); return p
     """best file for a cue: exact cue id in filename/description first, else keyword overlap."""
     if cue_id in _cache: return _cache[cue_id]
     best, score = None, 0
@@ -58,6 +64,8 @@ def real(cue_id, words, mono=False, maxdur=None):
     if not p: missing.add(cue_id); return None
     used.add((cue_id, os.path.basename(p)))
     x = ld(p, mono=False); x = st(x)
+    if p in TRIM: a_, b_ = TRIM[p]; x = x[secs(a_):secs(b_)]
+    if len(x) > secs(0.1): x = fade(x, 0.01, min(0.3, len(x) / SR / 4))
     if maxdur: x = x[: secs(maxdur)]
     pk = np.max(np.abs(x)) + 1e-9; return x / pk * 0.7
 

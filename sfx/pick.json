@@ -1,0 +1,489 @@
+{
+ "pick": {
+  "bone_click_crack": {
+   "file": "bone_click_crack__121580.mp3",
+   "start": 0,
+   "end": 0.84,
+   "score": 0.4,
+   "notes": [
+    "bone_click_crack__121580.mp3: score 0.4 {'dur': 1.0710204081632653, 'start': 0, 'end': np.float64(0.84), 'peak': -10.3, 'cen': 4418, 'flat': 0.723, 'tonal': 0.0, 'melody': 0} ",
+    "bone_click_crack__352450.mp3: score 0.4 {'dur': 1.1280272108843536, 'start': 0, 'end': np.float64(0.8), 'peak': -12.3, 'cen': 3233, 'flat': 0.615, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "breath_heavy": {
+   "file": "breath_heavy__47678.mp3",
+   "start": 0.32,
+   "end": 9.53,
+   "score": 4.0,
+   "notes": [
+    "breath_heavy__47678.mp3: score 4.0 {'dur': 9.456009070294785, 'start': np.float64(0.32), 'end': np.float64(9.53), 'peak': -21.7, 'cen': 2567, 'flat': 0.288, 'tonal': 0.03, 'melody': 0} ",
+    "breath_heavy__14558.mp3: score 4.0 {'dur': 13.44, 'start': np.float64(0.14), 'end': np.float64(13.06), 'peak': -41.7, 'cen': 1416, 'flat': 0.098, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "bucket_splash": {
+   "file": "bucket_splash__29763.mp3",
+   "start": 0,
+   "end": 45.56,
+   "score": 4.0,
+   "notes": [
+    "bucket_splash__29763.mp3: score 4.0 {'dur': 45.48, 'start': 0, 'end': np.float64(45.56), 'peak': -22.5, 'cen': 2859, 'flat': 0.455, 'tonal': 0.01, 'melody': 0} "
+   ]
+  },
+  "cave_drone": {
+   "file": "cave_drone__482871.mp3",
+   "start": 0.41,
+   "end": 6.74,
+   "score": -6.8,
+   "notes": [
+    "cave_drone__200677.mp3: score -51.0 {'dur': 603.0720181405895, 'start': 0, 'end': np.float64(603.17), 'peak': -23.2, 'cen': 561, 'flat': 0.082, 'tonal': 0.84, 'melody': 8} melodic(8 pitch classes) music-like",
+    "cave_drone__482871.mp3: score -6.8 {'dur': 7.08, 'start': np.float64(0.41), 'end': np.float64(6.74), 'peak': -12.7, 'cen': 3205, 'flat': 0.349, 'tonal': 0.71, 'melody': 0} "
+   ]
+  },
+  "child_cry_short": {
+   "file": "child_cry_short__36152.mp3",
+   "start": 0,
+   "end": 6.88,
+   "score": 3.4,
+   "notes": [
+    "child_cry_short__36152.mp3: score 3.4 {'dur': 9.48, 'start': 0, 'end': np.float64(6.88), 'peak': -12.8, 'cen': 3196, 'flat': 0.343, 'tonal': 0.12, 'melody': 0} ",
+    "child_cry_short__463213.mp3: score 2.2 {'dur': 4.584036281179138, 'start': 0, 'end': np.float64(4.37), 'peak': -5.0, 'cen': 3952, 'flat': 0.373, 'tonal': 0.81, 'melody': 0} "
+   ]
+  },
+  "children_laugh": {
+   "file": "children_laugh__14828.mp3",
+   "start": 0.32,
+   "end": 37.34,
+   "score": 4.0,
+   "notes": [
+    "children_laugh__14828.mp3: score 4.0 {'dur': 38.736009070294784, 'start': np.float64(0.32), 'end': np.float64(37.34), 'peak': -8.4, 'cen': 2212, 'flat': 0.306, 'tonal': 0.03, 'melody': 0} ",
+    "children_laugh__377304.mp3: score 2.2 {'dur': 5.067755102040817, 'start': np.float64(0.23), 'end': np.float64(4.7), 'peak': -6.1, 'cen': 2558, 'flat': 0.328, 'tonal': 0.36, 'melody': 0} "
+   ]
+  },
+  "cradle_creak": {
+   "file": "cradle_creak__636725.mp3",
+   "start": 0,
+   "end": 1.73,
+   "score": 0.9,
+   "notes": [
+    "cradle_creak__499651.mp3: score 0.8 {'dur': 1.7760090702947846, 'start': np.float64(0.04), 'end': np.float64(1.73), 'peak': -25.2, 'cen': 2471, 'flat': 0.447, 'tonal': 0.0, 'melody': 0} ",
+    "cradle_creak__636725.mp3: score 0.9 {'dur': 2.0375510204081633, 'start': 0, 'end': np.float64(1.73), 'peak': -12.7, 'cen': 2991, 'flat': 0.421, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "crow_caw": {
+   "file": "crow_caw__336784.mp3",
+   "start": 0.6,
+   "end": 8.55,
+   "score": 4.0,
+   "notes": [
+    "crow_caw__336784.mp3: score 4.0 {'dur': 10.788571428571428, 'start': np.float64(0.6), 'end': np.float64(8.55), 'peak': -19.7, 'cen': 2323, 'flat': 0.242, 'tonal': 0.04, 'melody': 0} ",
+    "crow_caw__472375.mp3: score 1.0 {'dur': 5.04, 'start': 0, 'end': np.float64(1.91), 'peak': -6.6, 'cen': 2846, 'flat': 0.26, 'tonal': 0.08, 'melody': 0} "
+   ]
+  },
+  "dawn_birds": {
+   "file": "dawn_birds__327282.mp3",
+   "start": 0,
+   "end": 31.59,
+   "score": 4.0,
+   "notes": [
+    "dawn_birds__327282.mp3: score 4.0 {'dur': 31.52979591836735, 'start': 0, 'end': np.float64(31.59), 'peak': -1.5, 'cen': 202, 'flat': 0.013, 'tonal': 0.95, 'melody': 3} ",
+    "dawn_birds__327283.mp3: score 4.0 {'dur': 16.692244897959185, 'start': 0, 'end': np.float64(16.77), 'peak': -1.2, 'cen': 187, 'flat': 0.015, 'tonal': 0.97, 'melody': 2} "
+   ]
+  },
+  "dog_bark_single": {
+   "file": "dog_bark_single__113701.mp3",
+   "start": 0.6,
+   "end": 6.23,
+   "score": 2.8,
+   "notes": [
+    "dog_bark_single__472373.mp3: score 0.9 {'dur': 2.304036281179138, 'start': 0, 'end': np.float64(1.82), 'peak': -6.8, 'cen': 852, 'flat': 0.015, 'tonal': 0.91, 'melody': 0} ",
+    "dog_bark_single__113701.mp3: score 2.8 {'dur': 8.698775510204081, 'start': np.float64(0.6), 'end': np.float64(6.23), 'peak': -16.6, 'cen': 629, 'flat': 0.02, 'tonal': 0.87, 'melody': 0} "
+   ]
+  },
+  "dogs_whine": {
+   "file": "dogs_whine__6110.mp3",
+   "start": 0.37,
+   "end": 11.48,
+   "score": 4.0,
+   "notes": [
+    "dogs_whine__6110.mp3: score 4.0 {'dur': 11.64, 'start': np.float64(0.37), 'end': np.float64(11.48), 'peak': -8.5, 'cen': 1864, 'flat': 0.072, 'tonal': 0.71, 'melody': 0} ",
+    "dogs_whine__367323.mp3: score 3.6 {'dur': 7.288163265306123, 'start': np.float64(0.18), 'end': np.float64(7.34), 'peak': -28.4, 'cen': 2533, 'flat': 0.204, 'tonal': 0.81, 'melody': 3} "
+   ]
+  },
+  "door_creak_latch": {
+   "file": "door_creak_latch__402153.mp3",
+   "start": 0,
+   "end": 2.89,
+   "score": 1.4,
+   "notes": [
+    "door_creak_latch__402153.mp3: score 1.4 {'dur': 3.0040816326530613, 'start': 0, 'end': np.float64(2.89), 'peak': -12.9, 'cen': 1617, 'flat': 0.26, 'tonal': 0.09, 'melody': 0} ",
+    "door_creak_latch__472357.mp3: score 0.5 {'dur': 1.0320181405895692, 'start': 0, 'end': np.float64(0.98), 'peak': -15.5, 'cen': 3222, 'flat': 0.329, 'tonal': 0.5, 'melody': 0} "
+   ]
+  },
+  "eagle_cry": {
+   "file": "eagle_cry__355831.mp3",
+   "start": 0,
+   "end": 1.91,
+   "score": 1.0,
+   "notes": [
+    "eagle_cry__281163.mp3: score 0.9 {'dur': 1.8024489795918368, 'start': 0, 'end': np.float64(1.73), 'peak': -19.2, 'cen': 2669, 'flat': 0.055, 'tonal': 1.0, 'melody': 0} ",
+    "eagle_cry__355831.mp3: score 1.0 {'dur': 2.115918367346939, 'start': 0, 'end': np.float64(1.91), 'peak': -5.9, 'cen': 2918, 'flat': 0.061, 'tonal': 0.55, 'melody': 0} "
+   ]
+  },
+  "falling_wind": {
+   "file": "falling_wind__487669.mp3",
+   "start": 0.04,
+   "end": 0.98,
+   "score": 0.5,
+   "notes": [
+    "falling_wind__246060.mp3: score -62.5 {'dur': 8.04, 'start': 0, 'end': np.float64(5.07), 'peak': -8.0, 'cen': 1656, 'flat': 0.111, 'tonal': 1.0, 'melody': 8} melodic(8 pitch classes) music-like",
+    "falling_wind__487669.mp3: score 0.5 {'dur': 2.1120181405895693, 'start': np.float64(0.04), 'end': np.float64(0.98), 'peak': -6.6, 'cen': 470, 'flat': 0.012, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "felt_creak": {
+   "file": "felt_creak__350429.mp3",
+   "start": 0,
+   "end": 16.54,
+   "score": 4.0,
+   "notes": [
+    "felt_creak__350429.mp3: score 4.0 {'dur': 16.457142857142856, 'start': 0, 'end': np.float64(16.54), 'peak': -13.7, 'cen': 2184, 'flat': 0.415, 'tonal': 0.0, 'melody': 0} ",
+    "felt_creak__350428.mp3: score 4.0 {'dur': 28.83918367346939, 'start': 0, 'end': np.float64(28.89), 'peak': -14.8, 'cen': 2551, 'flat': 0.495, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "fire_crackle": {
+   "file": "fire_crackle__439573.mp3",
+   "start": 0.37,
+   "end": 178.62,
+   "score": 4.0,
+   "notes": [
+    "fire_crackle__439573.mp3: score 4.0 {'dur': 179.04, 'start': np.float64(0.37), 'end': np.float64(178.62), 'peak': -15.6, 'cen': 3613, 'flat': 0.657, 'tonal': 0.03, 'melody': 0} ",
+    "fire_crackle__427410.mp3: score 4.0 {'dur': 17.23201814058957, 'start': 0, 'end': np.float64(17.33), 'peak': -15.1, 'cen': 4067, 'flat': 0.537, 'tonal': 0.94, 'melody': 2} "
+   ]
+  },
+  "footsteps_snow": {
+   "file": "footsteps_snow__499652.mp3",
+   "start": 0.37,
+   "end": 13.57,
+   "score": 4.0,
+   "notes": [
+    "footsteps_snow__499652.mp3: score 4.0 {'dur': 14.11201814058957, 'start': np.float64(0.37), 'end': np.float64(13.57), 'peak': -20.7, 'cen': 2448, 'flat': 0.448, 'tonal': 0.0, 'melody': 0} ",
+    "footsteps_snow__46199.mp3: score 4.0 {'dur': 9.264036281179138, 'start': 0, 'end': np.float64(9.34), 'peak': -15.5, 'cen': 2715, 'flat': 0.464, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "growl_low": {
+   "file": "growl_low__376892.mp3",
+   "start": 0,
+   "end": 4.42,
+   "score": 12.2,
+   "notes": [
+    "growl_low__376892.mp3: score 12.2 {'dur': 5.067755102040817, 'start': 0, 'end': np.float64(4.42), 'peak': -6.2, 'cen': 490, 'flat': 0.018, 'tonal': 0.69, 'melody': 0} ",
+    "growl_low__390285.mp3: score -9.3 {'dur': 1.593469387755102, 'start': 0, 'end': np.float64(1.4), 'peak': -5.1, 'cen': 1984, 'flat': 0.296, 'tonal': 0.31, 'melody': 0} "
+   ]
+  },
+  "heartbeat_slow": {
+   "file": "heartbeat_slow__372448.mp3",
+   "start": 0,
+   "end": 21.46,
+   "score": 14.0,
+   "notes": [
+    "heartbeat_slow__372448.mp3: score 14.0 {'dur': 21.394285714285715, 'start': 0, 'end': np.float64(21.46), 'peak': -10.1, 'cen': 70, 'flat': 0.003, 'tonal': 0.99, 'melody': 2} ",
+    "heartbeat_slow__584627.mp3: score 13.2 {'dur': 6.84, 'start': np.float64(0.28), 'end': np.float64(6.69), 'peak': -10.0, 'cen': 116, 'flat': 0.008, 'tonal': 1.0, 'melody': 0} "
+   ]
+  },
+  "hooves_gallop": {
+   "file": "hooves_gallop__339737.mp3",
+   "start": 0,
+   "end": 8.09,
+   "score": -6.0,
+   "notes": [
+    "hooves_gallop__339737.mp3: score -6.0 {'dur': 8.097959183673469, 'start': 0, 'end': np.float64(8.09), 'peak': -14.2, 'cen': 1400, 'flat': 0.262, 'tonal': 0.58, 'melody': 0} ",
+    "hooves_gallop__515255.mp3: score -6.0 {'dur': 13.296009070294785, 'start': np.float64(0.79), 'end': np.float64(13.1), 'peak': -11.7, 'cen': 1823, 'flat': 0.311, 'tonal': 0.07, 'melody': 0} "
+   ]
+  },
+  "hooves_walk": {
+   "file": "hooves_walk__189992.mp3",
+   "start": 1.2,
+   "end": 19.09,
+   "score": -6.0,
+   "notes": [
+    "hooves_walk__123782.mp3: score -6.3 {'dur': 8.25469387755102, 'start': np.float64(0.09), 'end': np.float64(7.48), 'peak': -17.0, 'cen': 1680, 'flat': 0.238, 'tonal': 0.01, 'melody': 0} ",
+    "hooves_walk__189992.mp3: score -6.0 {'dur': 19.44, 'start': np.float64(1.2), 'end': np.float64(19.09), 'peak': -20.9, 'cen': 2333, 'flat': 0.406, 'tonal': 0.15, 'melody': 0} "
+   ]
+  },
+  "horse_neigh_close": {
+   "file": "horse_neigh_close__515279.mp3",
+   "start": 0,
+   "end": 2.14,
+   "score": 1.1,
+   "notes": [
+    "horse_neigh_close__390297.mp3: score 0.8 {'dur': 1.593469387755102, 'start': 0, 'end': np.float64(1.63), 'peak': -10.3, 'cen': 2766, 'flat': 0.272, 'tonal': 0.31, 'melody': 0} ",
+    "horse_neigh_close__515279.mp3: score 1.1 {'dur': 2.52, 'start': 0, 'end': np.float64(2.14), 'peak': -5.6, 'cen': 1988, 'flat': 0.167, 'tonal': 0.42, 'melody': 0} "
+   ]
+  },
+  "horse_snort": {
+   "file": "horse_snort__95874.mp3",
+   "start": 0.09,
+   "end": 9.99,
+   "score": 4.0,
+   "notes": [
+    "horse_snort__95874.mp3: score 4.0 {'dur': 10.104036281179138, 'start': np.float64(0.09), 'end': np.float64(9.99), 'peak': -16.2, 'cen': 1981, 'flat': 0.294, 'tonal': 0.05, 'melody': 0} ",
+    "horse_snort__364469.mp3: score 0.9 {'dur': 2.115918367346939, 'start': 0, 'end': np.float64(1.86), 'peak': -15.8, 'cen': 1579, 'flat': 0.254, 'tonal': 0.08, 'melody': 0} "
+   ]
+  },
+  "horses_panic_hooves": {
+   "file": "horses_panic_hooves__359257.mp3",
+   "start": 0,
+   "end": 8.18,
+   "score": 4.0,
+   "notes": [
+    "horses_panic_hooves__51209.mp3: score -61.0 {'dur': 270.5280272108844, 'start': np.float64(0.28), 'end': np.float64(270.61), 'peak': -8.3, 'cen': 1017, 'flat': 0.034, 'tonal': 0.42, 'melody': 10} melodic(10 pitch classes) music-like",
+    "horses_panic_hooves__359257.mp3: score 4.0 {'dur': 8.097959183673469, 'start': 0, 'end': np.float64(8.18), 'peak': -15.1, 'cen': 1867, 'flat': 0.353, 'tonal': 0.06, 'melody': 0} "
+   ]
+  },
+  "impact_boom": {
+   "file": "impact_boom__414572.mp3",
+   "start": 0,
+   "end": 2.84,
+   "score": 11.4,
+   "notes": [
+    "impact_boom__414572.mp3: score 11.4 {'dur': 2.784036281179138, 'start': 0, 'end': np.float64(2.84), 'peak': -1.8, 'cen': 875, 'flat': 0.111, 'tonal': 0.63, 'melody': 0} ",
+    "impact_boom__454254.mp3: score -7.0 {'dur': 7.32, 'start': np.float64(0.23), 'end': np.float64(6.32), 'peak': 0.2, 'cen': 2189, 'flat': 0.405, 'tonal': 0.54, 'melody': 0} "
+   ]
+  },
+  "jumpscare_stinger": {
+   "file": "jumpscare_stinger__335600.mp3",
+   "start": 0,
+   "end": 3.68,
+   "score": 1.8,
+   "notes": [
+    "jumpscare_stinger__94984.mp3: score 1.4 {'dur': 2.784036281179138, 'start': 0, 'end': np.float64(2.84), 'peak': -2.5, 'cen': 1744, 'flat': 0.14, 'tonal': 0.79, 'melody': 0} ",
+    "jumpscare_stinger__335600.mp3: score 1.8 {'dur': 8.097959183673469, 'start': 0, 'end': np.float64(3.68), 'peak': -7.3, 'cen': 1227, 'flat': 0.187, 'tonal': 0.82, 'melody': 0} "
+   ]
+  },
+  "knife_unsheath": {
+   "file": "knife_unsheath__72353.mp3",
+   "start": 1.53,
+   "end": 21.14,
+   "score": 4.0,
+   "notes": [
+    "knife_unsheath__72353.mp3: score 4.0 {'dur': 21.336009070294786, 'start': np.float64(1.53), 'end': np.float64(21.14), 'peak': -0.7, 'cen': 4931, 'flat': 0.478, 'tonal': 0.53, 'melody': 3} ",
+    "knife_unsheath__99372.mp3: score 0.9 {'dur': 1.7519727891156462, 'start': 0, 'end': np.float64(1.82), 'peak': -18.7, 'cen': 4099, 'flat': 0.415, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "kobyz_drone": {
+   "file": "kobyz_drone__543529.mp3",
+   "start": 0,
+   "end": 28.85,
+   "score": 14.0,
+   "notes": [
+    "kobyz_drone__543529.mp3: score 14.0 {'dur': 30.02403628117914, 'start': 0, 'end': np.float64(28.85), 'peak': -4.8, 'cen': 195, 'flat': 0.008, 'tonal': 0.98, 'melody': 5} ",
+    "kobyz_drone__289815.mp3: score -6.0 {'dur': 32.04, 'start': np.float64(0.18), 'end': np.float64(30.84), 'peak': -6.8, 'cen': 2940, 'flat': 0.47, 'tonal': 0.5, 'melody': 2} "
+   ]
+  },
+  "lantern_squeak": {
+   "file": "lantern_squeak__91858.mp3",
+   "start": 0.41,
+   "end": 9.43,
+   "score": 4.0,
+   "notes": [
+    "lantern_squeak__91858.mp3: score 4.0 {'dur': 10.32, 'start': np.float64(0.41), 'end': np.float64(9.43), 'peak': -16.2, 'cen': 4447, 'flat': 0.115, 'tonal': 0.28, 'melody': 0} ",
+    "lantern_squeak__389397.mp3: score 2.2 {'dur': 5.3520181405895695, 'start': 0, 'end': np.float64(4.37), 'peak': -7.8, 'cen': 3956, 'flat': 0.549, 'tonal': 0.51, 'melody': 0} "
+   ]
+  },
+  "metal_groan": {
+   "file": "metal_groan__511322.mp3",
+   "start": 0,
+   "end": 4.79,
+   "score": -7.6,
+   "notes": [
+    "metal_groan__511322.mp3: score -7.6 {'dur': 6.3120181405895694, 'start': 0, 'end': np.float64(4.79), 'peak': -5.5, 'cen': 2744, 'flat': 0.482, 'tonal': 0.12, 'melody': 0} ",
+    "metal_groan__504039.mp3: score -7.6 {'dur': 6.3120181405895694, 'start': 0, 'end': np.float64(4.79), 'peak': -5.5, 'cen': 2744, 'flat': 0.482, 'tonal': 0.12, 'melody': 0} "
+   ]
+  },
+  "old_woman_whisper": {
+   "file": "old_woman_whisper__430175.mp3",
+   "start": 0,
+   "end": 16.26,
+   "score": 4.0,
+   "notes": [
+    "old_woman_whisper__472369.mp3: score 1.3 {'dur': 3.12, 'start': np.float64(0.09), 'end': np.float64(2.65), 'peak': -8.3, 'cen': 3926, 'flat': 0.44, 'tonal': 0.08, 'melody': 0} ",
+    "old_woman_whisper__430175.mp3: score 4.0 {'dur': 16.176009070294786, 'start': 0, 'end': np.float64(16.26), 'peak': -17.7, 'cen': 3807, 'flat': 0.458, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "paper_rustle": {
+   "file": "paper_rustle__305789.mp3",
+   "start": 0,
+   "end": 1.31,
+   "score": 0.7,
+   "notes": [
+    "paper_rustle__336933.mp3: score 0.3 {'dur': 1.0320181405895692, 'start': 0, 'end': np.float64(0.52), 'peak': -15.7, 'cen': 2886, 'flat': 0.385, 'tonal': 0.0, 'melody': 0} ",
+    "paper_rustle__305789.mp3: score 0.7 {'dur': 1.2277551020408164, 'start': 0, 'end': np.float64(1.31), 'peak': -18.1, 'cen': 4323, 'flat': 0.338, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "riser_dark": {
+   "file": "riser_dark__636236.mp3",
+   "start": 0.23,
+   "end": 4.47,
+   "score": 2.1,
+   "notes": [
+    "riser_dark__636236.mp3: score 2.1 {'dur': 6.164897959183674, 'start': np.float64(0.23), 'end': np.float64(4.47), 'peak': -10.2, 'cen': 1287, 'flat': 0.171, 'tonal': 0.06, 'melody': 0} ",
+    "riser_dark__330827.mp3: score 0.7 {'dur': 2.4480272108843537, 'start': np.float64(1.06), 'end': np.float64(2.51), 'peak': -8.6, 'cen': 829, 'flat': 0.018, 'tonal': 0.04, 'melody': 0} "
+   ]
+  },
+  "rope_creak_snap": {
+   "file": "rope_creak_snap__340130.mp3",
+   "start": 0,
+   "end": 14.73,
+   "score": 4.0,
+   "notes": [
+    "rope_creak_snap__340131.mp3: score 0.6 {'dur': 1.28, 'start': 0, 'end': np.float64(1.26), 'peak': -23.3, 'cen': 4196, 'flat': 0.67, 'tonal': 0.0, 'melody': 0} ",
+    "rope_creak_snap__340130.mp3: score 4.0 {'dur': 15.046530612244897, 'start': 0, 'end': np.float64(14.73), 'peak': -27.1, 'cen': 3142, 'flat': 0.005, 'tonal': 0.12, 'melody': 0} "
+   ]
+  },
+  "rumble_earth": {
+   "file": "rumble_earth__6953.mp3",
+   "start": 0,
+   "end": 42.08,
+   "score": 14.0,
+   "notes": [
+    "rumble_earth__379298.mp3: score -7.2 {'dur': 7.1053061224489795, 'start': 0, 'end': np.float64(5.53), 'peak': -13.6, 'cen': 2245, 'flat': 0.349, 'tonal': 0.0, 'melody': 0} ",
+    "rumble_earth__6953.mp3: score 14.0 {'dur': 42.024036281179136, 'start': 0, 'end': np.float64(42.08), 'peak': -1.8, 'cen': 159, 'flat': 0.013, 'tonal': 0.91, 'melody': 4} "
+   ]
+  },
+  "sheep_bleat": {
+   "file": "sheep_bleat__122256.mp3",
+   "start": 0.04,
+   "end": 1.4,
+   "score": 0.7,
+   "notes": [
+    "sheep_bleat__352668.mp3: score 0.6 {'dur': 1.0448979591836736, 'start': 0, 'end': np.float64(1.12), 'peak': -13.8, 'cen': 2545, 'flat': 0.187, 'tonal': 0.25, 'melody': 0} ",
+    "sheep_bleat__122256.mp3: score 0.7 {'dur': 1.6979591836734693, 'start': np.float64(0.04), 'end': np.float64(1.4), 'peak': -15.6, 'cen': 2905, 'flat': 0.178, 'tonal': 0.76, 'melody': 0} "
+   ]
+  },
+  "sizzle_pan": {
+   "file": "sizzle_pan__201293.mp3",
+   "start": 0.46,
+   "end": 26.71,
+   "score": 4.0,
+   "notes": [
+    "sizzle_pan__201293.mp3: score 4.0 {'dur': 28.05551020408163, 'start': np.float64(0.46), 'end': np.float64(26.71), 'peak': -14.5, 'cen': 6017, 'flat': 0.747, 'tonal': 0.0, 'melody': 0} ",
+    "sizzle_pan__6017.mp3: score 4.0 {'dur': 42.64802721088435, 'start': np.float64(0.88), 'end': np.float64(42.73), 'peak': -22.7, 'cen': 4846, 'flat': 0.668, 'tonal': 0.0, 'melody': 0} "
+   ]
+  },
+  "stone_scrape": {
+   "file": "stone_scrape__102748.mp3",
+   "start": 0.14,
+   "end": 7.44,
+   "score": 3.6,
+   "notes": [
+    "stone_scrape__102748.mp3: score 3.7 {'dur': 7.751972789115646, 'start': np.float64(0.14), 'end': np.float64(7.44), 'peak': -10.0, 'cen': 2311, 'flat': 0.345, 'tonal': 0.08, 'melody': 0} ",
+    "stone_scrape__82327.mp3: score 0.3 {'dur': 1.1493877551020408, 'start': np.float64(0.04), 'end': np.float64(0.66), 'peak': -7.6, 'cen': 2552, 'flat': 0.435, 'tonal': 0.44, 'melody': 0} "
+   ]
+  },
+  "sub_drone": {
+   "file": "sub_drone__482880.mp3",
+   "start": 0.18,
+   "end": 6.88,
+   "score": 13.4,
+   "notes": [
+    "sub_drone__482880.mp3: score 13.3 {'dur': 6.816009070294784, 'start': np.float64(0.18), 'end': np.float64(6.88), 'peak': -6.2, 'cen': 275, 'flat': 0.015, 'tonal': 1.0, 'melody': 0} ",
+    "sub_drone__588746.mp3: score -6.0 {'dur': 44.04, 'start': np.float64(1.58), 'end': np.float64(43.1), 'peak': -8.7, 'cen': 1596, 'flat': 0.181, 'tonal': 1.0, 'melody': 3} "
+   ]
+  },
+  "water_bubble_ripple": {
+   "file": "water_bubble_ripple__159283.mp3",
+   "start": 0,
+   "end": 6.97,
+   "score": 3.5,
+   "notes": [
+    "water_bubble_ripple__257594.mp3: score -36.0 {'dur': 34.037551020408166, 'start': 0, 'end': np.float64(33.07), 'peak': -10.8, 'cen': 1523, 'flat': 0.142, 'tonal': 0.84, 'melody': 5} melodic(5 pitch classes)",
+    "water_bubble_ripple__159283.mp3: score 3.5 {'dur': 6.888027210884354, 'start': 0, 'end': np.float64(6.97), 'peak': -4.1, 'cen': 436, 'flat': 0.025, 'tonal': 0.85, 'melody': 0} "
+   ]
+  },
+  "water_drip_deep": {
+   "file": "water_drip_deep__625149.mp3",
+   "start": 0.74,
+   "end": 17.42,
+   "score": 4.0,
+   "notes": [
+    "water_drip_deep__625149.mp3: score 4.0 {'dur': 18.07201814058957, 'start': np.float64(0.74), 'end': np.float64(17.42), 'peak': -21.6, 'cen': 3510, 'flat': 0.418, 'tonal': 0.1, 'melody': 0} ",
+    "water_drip_deep__240264.mp3: score 4.0 {'dur': 14.576326530612246, 'start': 0, 'end': np.float64(10.18), 'peak': -13.9, 'cen': 1847, 'flat': 0.24, 'tonal': 0.05, 'melody': 0} "
+   ]
+  },
+  "wet_chewing": {
+   "file": "wet_chewing__60441.mp3",
+   "start": 0.18,
+   "end": 45.52,
+   "score": 4.0,
+   "notes": [
+    "wet_chewing__45887.mp3: score 3.1 {'dur': 6.96, 'start': np.float64(0.09), 'end': np.float64(6.28), 'peak': -29.8, 'cen': 3648, 'flat': 0.536, 'tonal': 0.09, 'melody': 0} ",
+    "wet_chewing__60441.mp3: score 4.0 {'dur': 45.696009070294785, 'start': np.float64(0.18), 'end': np.float64(45.52), 'peak': -16.2, 'cen': 2239, 'flat': 0.408, 'tonal': 0.07, 'melody': 0} "
+   ]
+  },
+  "whoosh_soft": {
+   "file": "whoosh_soft__620360.mp3",
+   "start": 2.09,
+   "end": 6.56,
+   "score": 2.2,
+   "notes": [
+    "whoosh_soft__620360.mp3: score 2.2 {'dur': 10.03201814058957, 'start': np.float64(2.09), 'end': np.float64(6.56), 'peak': -7.9, 'cen': 2143, 'flat': 0.384, 'tonal': 0.21, 'melody': 0} ",
+    "whoosh_soft__376875.mp3: score 0.6 {'dur': 2.115918367346939, 'start': np.float64(0.32), 'end': np.float64(1.54), 'peak': -8.6, 'cen': 1611, 'flat': 0.307, 'tonal': 0.73, 'melody': 0} "
+   ]
+  },
+  "wind_steppe_night": {
+   "file": "wind_steppe_night__29548.mp3",
+   "start": 0,
+   "end": 44.87,
+   "score": 4.0,
+   "notes": [
+    "wind_steppe_night__29548.mp3: score 4.0 {'dur': 44.85600907029478, 'start': 0, 'end': np.float64(44.87), 'peak': -40.1, 'cen': 3202, 'flat': 0.462, 'tonal': 0.0, 'melody': 0} ",
+    "wind_steppe_night__511327.mp3: score 4.0 {'dur': 8.976009070294785, 'start': np.float64(0.6), 'end': np.float64(8.55), 'peak': -6.2, 'cen': 453, 'flat': 0.008, 'tonal': 1.0, 'melody': 0} "
+   ]
+  },
+  "wings_huge": {
+   "file": "wings_huge__6046.mp3",
+   "start": 0.88,
+   "end": 71.71,
+   "score": 4.0,
+   "notes": [
+    "wings_huge__6046.mp3: score 4.0 {'dur': 72.21600907029479, 'start': np.float64(0.88), 'end': np.float64(71.71), 'peak': -10.4, 'cen': 2961, 'flat': 0.522, 'tonal': 0.01, 'melody': 0} ",
+    "wings_huge__478385.mp3: score 4.0 {'dur': 9.504036281179138, 'start': 0, 'end': np.float64(9.11), 'peak': -2.2, 'cen': 551, 'flat': 0.095, 'tonal': 0.6, 'melody': 0} "
+   ]
+  },
+  "wolf_howl": {
+   "file": "wolf_howl__359870.mp3",
+   "start": 0.55,
+   "end": 7.53,
+   "score": 3.5,
+   "notes": [
+    "wolf_howl__140235.mp3: score 2.4 {'dur': 7.157551020408163, 'start': np.float64(0.04), 'end': np.float64(4.74), 'peak': -10.2, 'cen': 832, 'flat': 0.036, 'tonal': 0.97, 'melody': 0} ",
+    "wolf_howl__359870.mp3: score 3.5 {'dur': 7.862857142857143, 'start': np.float64(0.55), 'end': np.float64(7.53), 'peak': -20.3, 'cen': 762, 'flat': 0.073, 'tonal': 0.78, 'melody': 5} "
+   ]
+  },
+  "woman_gasp": {
+   "file": "woman_gasp__149490.mp3",
+   "start": 0.28,
+   "end": 1.26,
+   "score": 0.5,
+   "notes": [
+    "woman_gasp__269717.mp3: score 0.4 {'dur': 1.0971428571428572, 'start': np.float64(0.09), 'end': np.float64(0.94), 'peak': -14.8, 'cen': 3334, 'flat': 0.393, 'tonal': 0.0, 'melody': 0} ",
+    "woman_gasp__149490.mp3: score 0.5 {'dur': 1.7040362811791383, 'start': np.float64(0.28), 'end': np.float64(1.26), 'peak': -23.4, 'cen': 2425, 'flat': 0.159, 'tonal': 0.47, 'melody': 0} "
+   ]
+  },
+  "wood_crack": {
+   "file": "wood_crack__356120.mp3",
+   "start": 0.32,
+   "end": 7.81,
+   "score": 3.7,
+   "notes": [
+    "wood_crack__493328.mp3: score 2.9 {'dur': 6.072018140589569, 'start': np.float64(0.18), 'end': np.float64(6.04), 'peak': -13.2, 'cen': 2837, 'flat': 0.488, 'tonal': 0.0, 'melody': 0} ",
+    "wood_crack__356120.mp3: score 3.7 {'dur': 8.097959183673469, 'start': np.float64(0.32), 'end': np.float64(7.81), 'peak': -23.1, 'cen': 3512, 'flat': 0.616, 'tonal': 0.0, 'melody': 0} "
+   ]
+  }
+ },
+ "rejected": {
+  "wind_storm": [
+   "wind_storm__463217.mp3: score -61.0 {'dur': 17.71201814058957, 'start': 0, 'end': np.float64(17.79), 'peak': -8.1, 'cen': 654, 'flat': 0.062, 'tonal': 0.89, 'melody': 10} melodic(10 pitch classes) music-like",
+   "wind_storm__515271.mp3: score -61.0 {'dur': 92.13600907029479, 'start': np.float64(0.14), 'end': np.float64(82.21), 'peak': -10.1, 'cen': 623, 'flat': 0.037, 'tonal': 0.37, 'melody': 8} melodic(8 pitch classes) music-like"
+  ]
+ }
+}

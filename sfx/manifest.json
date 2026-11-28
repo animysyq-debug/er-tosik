@@ -1,0 +1,588 @@
+{
+ "license": "Pixabay Content License (all files from pixabay.com/sound-effects, downloaded 2026-11-28)",
+ "note": "Two candidates per cue id (cue ids = story/sfx_cues.json). NOT yet ear-checked: the laptop ran out of RAM loading earshot. The cloud session must listen/verify each (earshot describe/rank if available, else AST/CLAP or spectral checks) and pick the better one; bucket_splash has one candidate.",
+ "files": {
+  "fire_crackle__439573.mp3": {
+   "cue": "fire_crackle",
+   "pixabay_id": 439573,
+   "page": "https://pixabay.com/sound-effects/439573/",
+   "src": "https://cdn.pixabay.com/audio/2025/11/19/audio_908a09a5b0.mp3"
+  },
+  "fire_crackle__427410.mp3": {
+   "cue": "fire_crackle",
+   "pixabay_id": 427410,
+   "page": "https://pixabay.com/sound-effects/427410/",
+   "src": "https://cdn.pixabay.com/audio/2025/10/28/audio_a61f2bf9d0.mp3"
+  },
+  "wind_steppe_night__29548.mp3": {
+   "cue": "wind_steppe_night",
+   "pixabay_id": 29548,
+   "page": "https://pixabay.com/sound-effects/29548/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/10/audio_d8b73a26fb.mp3"
+  },
+  "wind_steppe_night__511327.mp3": {
+   "cue": "wind_steppe_night",
+   "pixabay_id": 511327,
+   "page": "https://pixabay.com/sound-effects/511327/",
+   "src": "https://cdn.pixabay.com/audio/2026/03/30/audio_aff96c8d3d.mp3"
+  },
+  "wind_storm__463217.mp3": {
+   "cue": "wind_storm",
+   "pixabay_id": 463217,
+   "page": "https://pixabay.com/sound-effects/463217/",
+   "src": "https://cdn.pixabay.com/audio/2026/01/08/audio_1b75cf687a.mp3"
+  },
+  "wind_storm__515271.mp3": {
+   "cue": "wind_storm",
+   "pixabay_id": 515271,
+   "page": "https://pixabay.com/sound-effects/515271/",
+   "src": "https://cdn.pixabay.com/audio/2026/04/06/audio_101808be49.mp3"
+  },
+  "heartbeat_slow__372448.mp3": {
+   "cue": "heartbeat_slow",
+   "pixabay_id": 372448,
+   "page": "https://pixabay.com/sound-effects/372448/",
+   "src": "https://cdn.pixabay.com/audio/2025/07/09/audio_f722e59523.mp3"
+  },
+  "heartbeat_slow__584627.mp3": {
+   "cue": "heartbeat_slow",
+   "pixabay_id": 584627,
+   "page": "https://pixabay.com/sound-effects/584627/",
+   "src": "https://cdn.pixabay.com/audio/2026/08/12/audio_5ab3d58586.mp3"
+  },
+  "felt_creak__350429.mp3": {
+   "cue": "felt_creak",
+   "pixabay_id": 350429,
+   "page": "https://pixabay.com/sound-effects/350429/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/28/audio_36c8b2aaf9.mp3"
+  },
+  "felt_creak__350428.mp3": {
+   "cue": "felt_creak",
+   "pixabay_id": 350428,
+   "page": "https://pixabay.com/sound-effects/350428/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/28/audio_78b817cec5.mp3"
+  },
+  "breath_heavy__47678.mp3": {
+   "cue": "breath_heavy",
+   "pixabay_id": 47678,
+   "page": "https://pixabay.com/sound-effects/47678/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/10/audio_b2d4fa387c.mp3"
+  },
+  "breath_heavy__14558.mp3": {
+   "cue": "breath_heavy",
+   "pixabay_id": 14558,
+   "page": "https://pixabay.com/sound-effects/14558/",
+   "src": "https://cdn.pixabay.com/audio/2022/01/18/audio_eab6f21371.mp3"
+  },
+  "dog_bark_single__472373.mp3": {
+   "cue": "dog_bark_single",
+   "pixabay_id": 472373,
+   "page": "https://pixabay.com/sound-effects/472373/",
+   "src": "https://cdn.pixabay.com/audio/2026/01/24/audio_4a2faa1bc2.mp3"
+  },
+  "dog_bark_single__113701.mp3": {
+   "cue": "dog_bark_single",
+   "pixabay_id": 113701,
+   "page": "https://pixabay.com/sound-effects/113701/",
+   "src": "https://cdn.pixabay.com/audio/2022/06/21/audio_1cfbddd592.mp3"
+  },
+  "cradle_creak__499651.mp3": {
+   "cue": "cradle_creak",
+   "pixabay_id": 499651,
+   "page": "https://pixabay.com/sound-effects/499651/",
+   "src": "https://cdn.pixabay.com/audio/2026/03/10/audio_ebd68dd067.mp3"
+  },
+  "cradle_creak__636725.mp3": {
+   "cue": "cradle_creak",
+   "pixabay_id": 636725,
+   "page": "https://pixabay.com/sound-effects/636725/",
+   "src": "https://cdn.pixabay.com/audio/2026/11/13/audio_6b56a34a16.mp3"
+  },
+  "wet_chewing__45887.mp3": {
+   "cue": "wet_chewing",
+   "pixabay_id": 45887,
+   "page": "https://pixabay.com/sound-effects/45887/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/10/audio_dff5fdcfea.mp3"
+  },
+  "wet_chewing__60441.mp3": {
+   "cue": "wet_chewing",
+   "pixabay_id": 60441,
+   "page": "https://pixabay.com/sound-effects/60441/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/14/audio_eab9ef085a.mp3"
+  },
+  "horse_snort__95874.mp3": {
+   "cue": "horse_snort",
+   "pixabay_id": 95874,
+   "page": "https://pixabay.com/sound-effects/95874/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/19/audio_7c6469b51b.mp3"
+  },
+  "horse_snort__364469.mp3": {
+   "cue": "horse_snort",
+   "pixabay_id": 364469,
+   "page": "https://pixabay.com/sound-effects/364469/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/23/audio_a199463fa8.mp3"
+  },
+  "dogs_whine__6110.mp3": {
+   "cue": "dogs_whine",
+   "pixabay_id": 6110,
+   "page": "https://pixabay.com/sound-effects/6110/",
+   "src": "https://cdn.pixabay.com/audio/2021/08/04/audio_0431ad1e3d.mp3"
+  },
+  "dogs_whine__367323.mp3": {
+   "cue": "dogs_whine",
+   "pixabay_id": 367323,
+   "page": "https://pixabay.com/sound-effects/367323/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/28/audio_66a7a0917d.mp3"
+  },
+  "horse_neigh_close__390297.mp3": {
+   "cue": "horse_neigh_close",
+   "pixabay_id": 390297,
+   "page": "https://pixabay.com/sound-effects/390297/",
+   "src": "https://cdn.pixabay.com/audio/2025/08/15/audio_5bafc3af72.mp3"
+  },
+  "horse_neigh_close__515279.mp3": {
+   "cue": "horse_neigh_close",
+   "pixabay_id": 515279,
+   "page": "https://pixabay.com/sound-effects/515279/",
+   "src": "https://cdn.pixabay.com/audio/2026/04/06/audio_02a0161aad.mp3"
+  },
+  "hooves_gallop__339737.mp3": {
+   "cue": "hooves_gallop",
+   "pixabay_id": 339737,
+   "page": "https://pixabay.com/sound-effects/339737/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/10/audio_da02c57432.mp3"
+  },
+  "hooves_gallop__515255.mp3": {
+   "cue": "hooves_gallop",
+   "pixabay_id": 515255,
+   "page": "https://pixabay.com/sound-effects/515255/",
+   "src": "https://cdn.pixabay.com/audio/2026/04/06/audio_6c400347f5.mp3"
+  },
+  "horses_panic_hooves__51209.mp3": {
+   "cue": "horses_panic_hooves",
+   "pixabay_id": 51209,
+   "page": "https://pixabay.com/sound-effects/51209/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/12/audio_0c3b7b751b.mp3"
+  },
+  "horses_panic_hooves__359257.mp3": {
+   "cue": "horses_panic_hooves",
+   "pixabay_id": 359257,
+   "page": "https://pixabay.com/sound-effects/359257/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/12/audio_d2c4b4807f.mp3"
+  },
+  "footsteps_snow__499652.mp3": {
+   "cue": "footsteps_snow",
+   "pixabay_id": 499652,
+   "page": "https://pixabay.com/sound-effects/499652/",
+   "src": "https://cdn.pixabay.com/audio/2026/03/10/audio_a134055c92.mp3"
+  },
+  "footsteps_snow__46199.mp3": {
+   "cue": "footsteps_snow",
+   "pixabay_id": 46199,
+   "page": "https://pixabay.com/sound-effects/46199/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/10/audio_6ff8ab2e69.mp3"
+  },
+  "knife_unsheath__72353.mp3": {
+   "cue": "knife_unsheath",
+   "pixabay_id": 72353,
+   "page": "https://pixabay.com/sound-effects/72353/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/15/audio_9d287f87db.mp3"
+  },
+  "knife_unsheath__99372.mp3": {
+   "cue": "knife_unsheath",
+   "pixabay_id": 99372,
+   "page": "https://pixabay.com/sound-effects/99372/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/23/audio_5f2948cd79.mp3"
+  },
+  "hooves_walk__123782.mp3": {
+   "cue": "hooves_walk",
+   "pixabay_id": 123782,
+   "page": "https://pixabay.com/sound-effects/123782/",
+   "src": "https://cdn.pixabay.com/audio/2022/10/23/audio_ff4b960bbd.mp3"
+  },
+  "hooves_walk__189992.mp3": {
+   "cue": "hooves_walk",
+   "pixabay_id": 189992,
+   "page": "https://pixabay.com/sound-effects/189992/",
+   "src": "https://cdn.pixabay.com/audio/2024/02/06/audio_171e4f4390.mp3"
+  },
+  "lantern_squeak__91858.mp3": {
+   "cue": "lantern_squeak",
+   "pixabay_id": 91858,
+   "page": "https://pixabay.com/sound-effects/91858/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/15/audio_e2e40cef82.mp3"
+  },
+  "lantern_squeak__389397.mp3": {
+   "cue": "lantern_squeak",
+   "pixabay_id": 389397,
+   "page": "https://pixabay.com/sound-effects/389397/",
+   "src": "https://cdn.pixabay.com/audio/2025/08/13/audio_d1067e081a.mp3"
+  },
+  "growl_low__376892.mp3": {
+   "cue": "growl_low",
+   "pixabay_id": 376892,
+   "page": "https://pixabay.com/sound-effects/376892/",
+   "src": "https://cdn.pixabay.com/audio/2025/07/18/audio_5d680231a8.mp3"
+  },
+  "growl_low__390285.mp3": {
+   "cue": "growl_low",
+   "pixabay_id": 390285,
+   "page": "https://pixabay.com/sound-effects/390285/",
+   "src": "https://cdn.pixabay.com/audio/2025/08/15/audio_8b0d285ed5.mp3"
+  },
+  "water_drip_deep__625149.mp3": {
+   "cue": "water_drip_deep",
+   "pixabay_id": 625149,
+   "page": "https://pixabay.com/sound-effects/625149/",
+   "src": "https://cdn.pixabay.com/audio/2026/10/22/audio_0446248e84.mp3"
+  },
+  "water_drip_deep__240264.mp3": {
+   "cue": "water_drip_deep",
+   "pixabay_id": 240264,
+   "page": "https://pixabay.com/sound-effects/240264/",
+   "src": "https://cdn.pixabay.com/audio/2024/09/12/audio_3ba80087ec.mp3"
+  },
+  "rope_creak_snap__340131.mp3": {
+   "cue": "rope_creak_snap",
+   "pixabay_id": 340131,
+   "page": "https://pixabay.com/sound-effects/340131/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/12/audio_50ddca6d7a.mp3"
+  },
+  "rope_creak_snap__340130.mp3": {
+   "cue": "rope_creak_snap",
+   "pixabay_id": 340130,
+   "page": "https://pixabay.com/sound-effects/340130/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/12/audio_596386d9a0.mp3"
+  },
+  "old_woman_whisper__472369.mp3": {
+   "cue": "old_woman_whisper",
+   "pixabay_id": 472369,
+   "page": "https://pixabay.com/sound-effects/472369/",
+   "src": "https://cdn.pixabay.com/audio/2026/01/24/audio_bc9df40b3c.mp3"
+  },
+  "old_woman_whisper__430175.mp3": {
+   "cue": "old_woman_whisper",
+   "pixabay_id": 430175,
+   "page": "https://pixabay.com/sound-effects/430175/",
+   "src": "https://cdn.pixabay.com/audio/2025/11/02/audio_658dc51277.mp3"
+  },
+  "bucket_splash__29763.mp3": {
+   "cue": "bucket_splash",
+   "pixabay_id": 29763,
+   "page": "https://pixabay.com/sound-effects/29763/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/09/audio_10d3453d81.mp3"
+  },
+  "water_bubble_ripple__257594.mp3": {
+   "cue": "water_bubble_ripple",
+   "pixabay_id": 257594,
+   "page": "https://pixabay.com/sound-effects/257594/",
+   "src": "https://cdn.pixabay.com/audio/2024/10/30/audio_e061724c39.mp3"
+  },
+  "water_bubble_ripple__159283.mp3": {
+   "cue": "water_bubble_ripple",
+   "pixabay_id": 159283,
+   "page": "https://pixabay.com/sound-effects/159283/",
+   "src": "https://cdn.pixabay.com/audio/2023/07/23/audio_0fbf64216a.mp3"
+  },
+  "sheep_bleat__352668.mp3": {
+   "cue": "sheep_bleat",
+   "pixabay_id": 352668,
+   "page": "https://pixabay.com/sound-effects/352668/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/02/audio_1f539d645d.mp3"
+  },
+  "sheep_bleat__122256.mp3": {
+   "cue": "sheep_bleat",
+   "pixabay_id": 122256,
+   "page": "https://pixabay.com/sound-effects/122256/",
+   "src": "https://cdn.pixabay.com/audio/2022/10/09/audio_78a133db61.mp3"
+  },
+  "wolf_howl__140235.mp3": {
+   "cue": "wolf_howl",
+   "pixabay_id": 140235,
+   "page": "https://pixabay.com/sound-effects/140235/",
+   "src": "https://cdn.pixabay.com/audio/2023/02/22/audio_1a8db6ecda.mp3"
+  },
+  "wolf_howl__359870.mp3": {
+   "cue": "wolf_howl",
+   "pixabay_id": 359870,
+   "page": "https://pixabay.com/sound-effects/359870/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/13/audio_070952934d.mp3"
+  },
+  "children_laugh__14828.mp3": {
+   "cue": "children_laugh",
+   "pixabay_id": 14828,
+   "page": "https://pixabay.com/sound-effects/14828/",
+   "src": "https://cdn.pixabay.com/audio/2022/01/18/audio_3a6acb423e.mp3"
+  },
+  "children_laugh__377304.mp3": {
+   "cue": "children_laugh",
+   "pixabay_id": 377304,
+   "page": "https://pixabay.com/sound-effects/377304/",
+   "src": "https://cdn.pixabay.com/audio/2025/07/19/audio_a23fcd9188.mp3"
+  },
+  "child_cry_short__36152.mp3": {
+   "cue": "child_cry_short",
+   "pixabay_id": 36152,
+   "page": "https://pixabay.com/sound-effects/36152/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/10/audio_210682392a.mp3"
+  },
+  "child_cry_short__463213.mp3": {
+   "cue": "child_cry_short",
+   "pixabay_id": 463213,
+   "page": "https://pixabay.com/sound-effects/463213/",
+   "src": "https://cdn.pixabay.com/audio/2026/01/08/audio_19fe605cf1.mp3"
+  },
+  "bone_click_crack__121580.mp3": {
+   "cue": "bone_click_crack",
+   "pixabay_id": 121580,
+   "page": "https://pixabay.com/sound-effects/121580/",
+   "src": "https://cdn.pixabay.com/audio/2022/10/02/audio_7a8149d7b9.mp3"
+  },
+  "bone_click_crack__352450.mp3": {
+   "cue": "bone_click_crack",
+   "pixabay_id": 352450,
+   "page": "https://pixabay.com/sound-effects/352450/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/31/audio_0d3fcdc6a1.mp3"
+  },
+  "sizzle_pan__201293.mp3": {
+   "cue": "sizzle_pan",
+   "pixabay_id": 201293,
+   "page": "https://pixabay.com/sound-effects/201293/",
+   "src": "https://cdn.pixabay.com/audio/2024/04/09/audio_21cb760667.mp3"
+  },
+  "sizzle_pan__6017.mp3": {
+   "cue": "sizzle_pan",
+   "pixabay_id": 6017,
+   "page": "https://pixabay.com/sound-effects/6017/",
+   "src": "https://cdn.pixabay.com/audio/2021/08/04/audio_2191cd8082.mp3"
+  },
+  "falling_wind__246060.mp3": {
+   "cue": "falling_wind",
+   "pixabay_id": 246060,
+   "page": "https://pixabay.com/sound-effects/246060/",
+   "src": "https://cdn.pixabay.com/audio/2024/09/30/audio_79ad299d4c.mp3"
+  },
+  "falling_wind__487669.mp3": {
+   "cue": "falling_wind",
+   "pixabay_id": 487669,
+   "page": "https://pixabay.com/sound-effects/487669/",
+   "src": "https://cdn.pixabay.com/audio/2026/02/19/audio_29ed929219.mp3"
+  },
+  "cave_drone__200677.mp3": {
+   "cue": "cave_drone",
+   "pixabay_id": 200677,
+   "page": "https://pixabay.com/sound-effects/200677/",
+   "src": "https://cdn.pixabay.com/audio/2024/04/07/audio_1e94603751.mp3"
+  },
+  "cave_drone__482871.mp3": {
+   "cue": "cave_drone",
+   "pixabay_id": 482871,
+   "page": "https://pixabay.com/sound-effects/482871/",
+   "src": "https://cdn.pixabay.com/audio/2026/02/10/audio_a02ffddc37.mp3"
+  },
+  "rumble_earth__379298.mp3": {
+   "cue": "rumble_earth",
+   "pixabay_id": 379298,
+   "page": "https://pixabay.com/sound-effects/379298/",
+   "src": "https://cdn.pixabay.com/audio/2025/07/23/audio_757dc769bf.mp3"
+  },
+  "rumble_earth__6953.mp3": {
+   "cue": "rumble_earth",
+   "pixabay_id": 6953,
+   "page": "https://pixabay.com/sound-effects/6953/",
+   "src": "https://cdn.pixabay.com/audio/2021/08/09/audio_f89d8ba710.mp3"
+  },
+  "eagle_cry__281163.mp3": {
+   "cue": "eagle_cry",
+   "pixabay_id": 281163,
+   "page": "https://pixabay.com/sound-effects/281163/",
+   "src": "https://cdn.pixabay.com/audio/2024/12/27/audio_2a1705ca5c.mp3"
+  },
+  "eagle_cry__355831.mp3": {
+   "cue": "eagle_cry",
+   "pixabay_id": 355831,
+   "page": "https://pixabay.com/sound-effects/355831/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/06/audio_ce14fc1f45.mp3"
+  },
+  "woman_gasp__269717.mp3": {
+   "cue": "woman_gasp",
+   "pixabay_id": 269717,
+   "page": "https://pixabay.com/sound-effects/269717/",
+   "src": "https://cdn.pixabay.com/audio/2024/11/28/audio_f4e0e75dab.mp3"
+  },
+  "woman_gasp__149490.mp3": {
+   "cue": "woman_gasp",
+   "pixabay_id": 149490,
+   "page": "https://pixabay.com/sound-effects/149490/",
+   "src": "https://cdn.pixabay.com/audio/2023/05/11/audio_b4a4948c8c.mp3"
+  },
+  "wings_huge__6046.mp3": {
+   "cue": "wings_huge",
+   "pixabay_id": 6046,
+   "page": "https://pixabay.com/sound-effects/6046/",
+   "src": "https://cdn.pixabay.com/audio/2021/08/04/audio_8db73192f2.mp3"
+  },
+  "wings_huge__478385.mp3": {
+   "cue": "wings_huge",
+   "pixabay_id": 478385,
+   "page": "https://pixabay.com/sound-effects/478385/",
+   "src": "https://cdn.pixabay.com/audio/2026/02/02/audio_9559d4bd69.mp3"
+  },
+  "wood_crack__493328.mp3": {
+   "cue": "wood_crack",
+   "pixabay_id": 493328,
+   "page": "https://pixabay.com/sound-effects/493328/",
+   "src": "https://cdn.pixabay.com/audio/2026/03/01/audio_32564bf2c4.mp3"
+  },
+  "wood_crack__356120.mp3": {
+   "cue": "wood_crack",
+   "pixabay_id": 356120,
+   "page": "https://pixabay.com/sound-effects/356120/",
+   "src": "https://cdn.pixabay.com/audio/2025/06/06/audio_3b4990698a.mp3"
+  },
+  "paper_rustle__336933.mp3": {
+   "cue": "paper_rustle",
+   "pixabay_id": 336933,
+   "page": "https://pixabay.com/sound-effects/336933/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/05/audio_ca4220361e.mp3"
+  },
+  "paper_rustle__305789.mp3": {
+   "cue": "paper_rustle",
+   "pixabay_id": 305789,
+   "page": "https://pixabay.com/sound-effects/305789/",
+   "src": "https://cdn.pixabay.com/audio/2025/02/25/audio_d2ca9a8411.mp3"
+  },
+  "metal_groan__511322.mp3": {
+   "cue": "metal_groan",
+   "pixabay_id": 511322,
+   "page": "https://pixabay.com/sound-effects/511322/",
+   "src": "https://cdn.pixabay.com/audio/2026/03/30/audio_5fa568400e.mp3"
+  },
+  "metal_groan__504039.mp3": {
+   "cue": "metal_groan",
+   "pixabay_id": 504039,
+   "page": "https://pixabay.com/sound-effects/504039/",
+   "src": "https://cdn.pixabay.com/audio/2026/03/17/audio_aedd1f96d8.mp3"
+  },
+  "crow_caw__336784.mp3": {
+   "cue": "crow_caw",
+   "pixabay_id": 336784,
+   "page": "https://pixabay.com/sound-effects/336784/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/04/audio_ec2d086974.mp3"
+  },
+  "crow_caw__472375.mp3": {
+   "cue": "crow_caw",
+   "pixabay_id": 472375,
+   "page": "https://pixabay.com/sound-effects/472375/",
+   "src": "https://cdn.pixabay.com/audio/2026/01/24/audio_aa04ee540b.mp3"
+  },
+  "dawn_birds__327282.mp3": {
+   "cue": "dawn_birds",
+   "pixabay_id": 327282,
+   "page": "https://pixabay.com/sound-effects/327282/",
+   "src": "https://cdn.pixabay.com/audio/2025/04/14/audio_b7592a43d6.mp3"
+  },
+  "dawn_birds__327283.mp3": {
+   "cue": "dawn_birds",
+   "pixabay_id": 327283,
+   "page": "https://pixabay.com/sound-effects/327283/",
+   "src": "https://cdn.pixabay.com/audio/2025/04/14/audio_2ea4733e3a.mp3"
+  },
+  "door_creak_latch__402153.mp3": {
+   "cue": "door_creak_latch",
+   "pixabay_id": 402153,
+   "page": "https://pixabay.com/sound-effects/402153/",
+   "src": "https://cdn.pixabay.com/audio/2025/09/09/audio_97b70d825d.mp3"
+  },
+  "door_creak_latch__472357.mp3": {
+   "cue": "door_creak_latch",
+   "pixabay_id": 472357,
+   "page": "https://pixabay.com/sound-effects/472357/",
+   "src": "https://cdn.pixabay.com/audio/2026/01/24/audio_3c0d38c9c5.mp3"
+  },
+  "impact_boom__414572.mp3": {
+   "cue": "impact_boom",
+   "pixabay_id": 414572,
+   "page": "https://pixabay.com/sound-effects/414572/",
+   "src": "https://cdn.pixabay.com/audio/2025/10/10/audio_4146617901.mp3"
+  },
+  "impact_boom__454254.mp3": {
+   "cue": "impact_boom",
+   "pixabay_id": 454254,
+   "page": "https://pixabay.com/sound-effects/454254/",
+   "src": "https://cdn.pixabay.com/audio/2025/12/19/audio_b7914fa114.mp3"
+  },
+  "jumpscare_stinger__94984.mp3": {
+   "cue": "jumpscare_stinger",
+   "pixabay_id": 94984,
+   "page": "https://pixabay.com/sound-effects/94984/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/17/audio_3a5e3a869f.mp3"
+  },
+  "jumpscare_stinger__335600.mp3": {
+   "cue": "jumpscare_stinger",
+   "pixabay_id": 335600,
+   "page": "https://pixabay.com/sound-effects/335600/",
+   "src": "https://cdn.pixabay.com/audio/2025/05/02/audio_d5e0e28ff5.mp3"
+  },
+  "kobyz_drone__543529.mp3": {
+   "cue": "kobyz_drone",
+   "pixabay_id": 543529,
+   "page": "https://pixabay.com/sound-effects/543529/",
+   "src": "https://cdn.pixabay.com/audio/2026/06/04/audio_c3cda9fb9f.mp3"
+  },
+  "kobyz_drone__289815.mp3": {
+   "cue": "kobyz_drone",
+   "pixabay_id": 289815,
+   "page": "https://pixabay.com/sound-effects/289815/",
+   "src": "https://cdn.pixabay.com/audio/2025/01/19/audio_a9d5bd6620.mp3"
+  },
+  "sub_drone__482880.mp3": {
+   "cue": "sub_drone",
+   "pixabay_id": 482880,
+   "page": "https://pixabay.com/sound-effects/482880/",
+   "src": "https://cdn.pixabay.com/audio/2026/02/10/audio_3309cf5b66.mp3"
+  },
+  "sub_drone__588746.mp3": {
+   "cue": "sub_drone",
+   "pixabay_id": 588746,
+   "page": "https://pixabay.com/sound-effects/588746/",
+   "src": "https://cdn.pixabay.com/audio/2026/08/19/audio_c08e9b1ec5.mp3"
+  },
+  "stone_scrape__102748.mp3": {
+   "cue": "stone_scrape",
+   "pixabay_id": 102748,
+   "page": "https://pixabay.com/sound-effects/102748/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/24/audio_320d621286.mp3"
+  },
+  "stone_scrape__82327.mp3": {
+   "cue": "stone_scrape",
+   "pixabay_id": 82327,
+   "page": "https://pixabay.com/sound-effects/82327/",
+   "src": "https://cdn.pixabay.com/audio/2022/03/15/audio_7ca9734ba5.mp3"
+  },
+  "riser_dark__636236.mp3": {
+   "cue": "riser_dark",
+   "pixabay_id": 636236,
+   "page": "https://pixabay.com/sound-effects/636236/",
+   "src": "https://cdn.pixabay.com/audio/2026/11/13/audio_da0087f83d.mp3"
+  },
+  "riser_dark__330827.mp3": {
+   "cue": "riser_dark",
+   "pixabay_id": 330827,
+   "page": "https://pixabay.com/sound-effects/330827/",
+   "src": "https://cdn.pixabay.com/audio/2025/04/22/audio_618a91ea70.mp3"
+  },
+  "whoosh_soft__620360.mp3": {
+   "cue": "whoosh_soft",
+   "pixabay_id": 620360,
+   "page": "https://pixabay.com/sound-effects/620360/",
+   "src": "https://cdn.pixabay.com/audio/2026/10/14/audio_775054915a.mp3"
+  },
+  "whoosh_soft__376875.mp3": {
+   "cue": "whoosh_soft",
+   "pixabay_id": 376875,
+   "page": "https://pixabay.com/sound-effects/376875/",
+   "src": "https://cdn.pixabay.com/audio/2025/07/18/audio_f5a010a2d7.mp3"
+  }
+ }
+}

@@ -1,0 +1,482 @@
+{
+ "note": "Every sound the ЕР ТӨСТІК video needs. times = seconds in the final video (approx). No melodic music. Put files in sfx/ and describe them in sfx/manifest.json (file -> description).",
+ "cues": [
+  {
+   "id": "wind_steppe_night",
+   "what": "cold steppe wind at night, low, no birds (ambience bed, long loop 60 s+)",
+   "count": 1,
+   "times": [
+    0,
+    "bed whole video"
+   ]
+  },
+  {
+   "id": "wind_storm",
+   "what": "snowstorm / blizzard howling wind (bed)",
+   "count": 1,
+   "times": [
+    237,
+    252
+   ]
+  },
+  {
+   "id": "fire_crackle",
+   "what": "campfire / hearth crackling close (bed, loopable)",
+   "count": 1,
+   "times": [
+    0,
+    62,
+    83,
+    193
+   ]
+  },
+  {
+   "id": "felt_creak",
+   "what": "canvas / felt tent flapping or creaking in wind (yurt door flap)",
+   "count": 2,
+   "times": [
+    7.6,
+    19.5,
+    24,
+    58,
+    366
+   ]
+  },
+  {
+   "id": "heartbeat_slow",
+   "what": "slow deep heartbeat (single beats, no music)",
+   "count": 1,
+   "times": [
+    0,
+    86,
+    301,
+    341,
+    463,
+    536
+   ]
+  },
+  {
+   "id": "breath_heavy",
+   "what": "heavy scared breathing / gasp of an old man",
+   "count": 2,
+   "times": [
+    0,
+    308,
+    322,
+    341
+   ]
+  },
+  {
+   "id": "wet_chewing",
+   "what": "wet chewing / eating meat close up (subtle, gross)",
+   "count": 1,
+   "times": [
+    8.3,
+    89.5
+   ]
+  },
+  {
+   "id": "cradle_creak",
+   "what": "old wooden cradle or rocking chair creak (single creaks)",
+   "count": 2,
+   "times": [
+    11.6,
+    13.4,
+    130,
+    486,
+    534
+   ]
+  },
+  {
+   "id": "dogs_whine",
+   "what": "several dogs whining / whimpering at night, then stopping",
+   "count": 1,
+   "times": [
+    15.2,
+    127,
+    455
+   ]
+  },
+  {
+   "id": "dog_bark_single",
+   "what": "single dog bark, distant (that can be cut off)",
+   "count": 2,
+   "times": [
+    268,
+    450,
+    554
+   ]
+  },
+  {
+   "id": "horse_neigh_close",
+   "what": "horse neigh close, scared",
+   "count": 2,
+   "times": [
+    109.7,
+    226,
+    239,
+    450
+   ]
+  },
+  {
+   "id": "horse_snort",
+   "what": "horse snort / breath close, calm",
+   "count": 2,
+   "times": [
+    230,
+    242,
+    375
+   ]
+  },
+  {
+   "id": "horses_panic_hooves",
+   "what": "panicked horses, many hooves stamping, snorting",
+   "count": 1,
+   "times": [
+    109.7,
+    226
+   ]
+  },
+  {
+   "id": "hooves_gallop",
+   "what": "horse galloping on snow / frozen ground (loopable)",
+   "count": 1,
+   "times": [
+    237,
+    242,
+    381,
+    450
+   ]
+  },
+  {
+   "id": "hooves_walk",
+   "what": "horses walking slowly on frozen ground",
+   "count": 1,
+   "times": [
+    262,
+    450
+   ]
+  },
+  {
+   "id": "footsteps_snow",
+   "what": "footsteps crunching in snow, slow",
+   "count": 1,
+   "times": [
+    72.3,
+    77,
+    292
+   ]
+  },
+  {
+   "id": "lantern_squeak",
+   "what": "metal lantern / bucket handle squeak",
+   "count": 1,
+   "times": [
+    72.3,
+    302
+   ]
+  },
+  {
+   "id": "knife_unsheath",
+   "what": "knife unsheathed / metal blade glint ring",
+   "count": 2,
+   "times": [
+    79.9,
+    114.5,
+    431
+   ]
+  },
+  {
+   "id": "water_drip_deep",
+   "what": "single water drops echoing deep in a well / cave",
+   "count": 2,
+   "times": [
+    79.9,
+    302,
+    389,
+    410
+   ]
+  },
+  {
+   "id": "rope_creak_snap",
+   "what": "rope creaking on a well windlass, then rope snapping",
+   "count": 1,
+   "times": [
+    302,
+    308
+   ]
+  },
+  {
+   "id": "bucket_splash",
+   "what": "bucket falling into deep water, splash with echo",
+   "count": 1,
+   "times": [
+    308.5
+   ]
+  },
+  {
+   "id": "water_bubble_ripple",
+   "what": "water bubbling and rippling in a well, retreating",
+   "count": 1,
+   "times": [
+    343,
+    349
+   ]
+  },
+  {
+   "id": "old_woman_whisper",
+   "what": "old woman whispering (unintelligible), creepy, several layers",
+   "count": 2,
+   "times": [
+    114.5,
+    310.7,
+    333.5
+   ]
+  },
+  {
+   "id": "growl_low",
+   "what": "low monster / animal growl",
+   "count": 2,
+   "times": [
+    326,
+    402,
+    381
+   ]
+  },
+  {
+   "id": "sheep_bleat",
+   "what": "sheep / lamb bleating, distant at night",
+   "count": 1,
+   "times": [
+    140.7
+   ]
+  },
+  {
+   "id": "wolf_howl",
+   "what": "distant wolf howl (will be cut off mid-howl)",
+   "count": 1,
+   "times": [
+    150.6
+   ]
+  },
+  {
+   "id": "children_laugh",
+   "what": "children laughing / playing outside, distant",
+   "count": 1,
+   "times": [
+    159.6
+   ]
+  },
+  {
+   "id": "bone_click_crack",
+   "what": "bones / knucklebones clicking, then one cracking",
+   "count": 2,
+   "times": [
+    165.4,
+    168.6
+   ]
+  },
+  {
+   "id": "child_cry_short",
+   "what": "child sharp cry of pain, short",
+   "count": 1,
+   "times": [
+    168.7,
+    173
+   ]
+  },
+  {
+   "id": "sizzle_pan",
+   "what": "frying / sizzling grain in a hot pan (loopable)",
+   "count": 1,
+   "times": [
+    193.4,
+    199.6
+   ]
+  },
+  {
+   "id": "woman_gasp",
+   "what": "woman stifled gasp of pain",
+   "count": 1,
+   "times": [
+    199.7
+   ]
+  },
+  {
+   "id": "eagle_cry",
+   "what": "eagle / hawk cry (real)",
+   "count": 1,
+   "times": [
+    420,
+    516.8
+   ]
+  },
+  {
+   "id": "wings_huge",
+   "what": "huge wings flapping, heavy wingbeats",
+   "count": 1,
+   "times": [
+    420,
+    427
+   ]
+  },
+  {
+   "id": "rumble_earth",
+   "what": "deep earth rumble / ground cracking open",
+   "count": 1,
+   "times": [
+    385.9
+   ]
+  },
+  {
+   "id": "falling_wind",
+   "what": "falling whoosh / wind rush downward",
+   "count": 1,
+   "times": [
+    387.8
+   ]
+  },
+  {
+   "id": "cave_drone",
+   "what": "cave ambience, dripping, distant wind-like moans",
+   "count": 1,
+   "times": [
+    391,
+    420
+   ]
+  },
+  {
+   "id": "metal_groan",
+   "what": "heavy metal groan / creak (iron)",
+   "count": 1,
+   "times": [
+    396.6
+   ]
+  },
+  {
+   "id": "wood_crack",
+   "what": "wooden bars cracking / splitting",
+   "count": 1,
+   "times": [
+    137.3,
+    410
+   ]
+  },
+  {
+   "id": "dawn_birds",
+   "what": "dawn birds, steppe larks, sparse (real)",
+   "count": 1,
+   "times": [
+    435.9
+   ]
+  },
+  {
+   "id": "door_creak_latch",
+   "what": "old wooden door creak and latch close",
+   "count": 1,
+   "times": [
+    479.2
+   ]
+  },
+  {
+   "id": "crow_caw",
+   "what": "crow caw, distant",
+   "count": 2,
+   "times": [
+    43.4,
+    292,
+    445
+   ]
+  },
+  {
+   "id": "paper_rustle",
+   "what": "old paper / book page turning",
+   "count": 2,
+   "times": [
+    91.05,
+    296.3,
+    314.2,
+    400,
+    488.6,
+    499.5,
+    532
+   ]
+  },
+  {
+   "id": "stone_scrape",
+   "what": "stone scraping / chisel on rock (for petroglyph reveals)",
+   "count": 1,
+   "times": [
+    130.2,
+    177.6,
+    252.5,
+    382.7,
+    391.1,
+    410.2,
+    507,
+    516.8
+   ]
+  },
+  {
+   "id": "impact_boom",
+   "what": "deep cinematic boom / impact hit (no music)",
+   "count": 2,
+   "times": [
+    36.05,
+    90.9,
+    306.8,
+    341.4,
+    357.3
+   ]
+  },
+  {
+   "id": "riser_dark",
+   "what": "dark riser / tension swell (atonal, no melody), 2-4 s",
+   "count": 2,
+   "times": [
+    33,
+    88,
+    304,
+    355,
+    384
+   ]
+  },
+  {
+   "id": "jumpscare_stinger",
+   "what": "horror jumpscare stinger / screech (atonal)",
+   "count": 2,
+   "times": [
+    35.55,
+    89.45,
+    306.77
+   ]
+  },
+  {
+   "id": "sub_drone",
+   "what": "low sub-bass drone, dark, no melody (bed)",
+   "count": 1,
+   "times": [
+    0,
+    "bed"
+   ]
+  },
+  {
+   "id": "kobyz_drone",
+   "what": "bowed string drone, cello / kobyz-like, single sustained note, NO melody",
+   "count": 1,
+   "times": [
+    43,
+    262,
+    488
+   ]
+  },
+  {
+   "id": "whoosh_soft",
+   "what": "soft whoosh / swish for camera moves and cards",
+   "count": 2,
+   "times": [
+    "many"
+   ]
+  }
+ ]
+}

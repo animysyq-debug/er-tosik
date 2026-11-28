@@ -1,0 +1,778 @@
+[
+ {
+  "n": 1,
+  "t": 0,
+  "visual": "Extreme close-up: old wrinkled hands unwrapping a cloth in darkness, raw horse brisket glistening, single ember light, shallow focus",
+  "vo": "Түнде мал төстігін жалғыз жеме. [ҮЗІЛІС 2 сек]",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind through felt, low drone starts"
+ },
+ {
+  "n": 2,
+  "t": 4,
+  "visual": "Over-the-shoulder: old woman in yurt, back to camera, chewing slowly; fire nearly dead",
+  "vo": "Әсіресе құрсағың бос болса.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wet chewing (subtle), ember crackle"
+ },
+ {
+  "n": 3,
+  "t": 8,
+  "visual": "Black frame, then a cradle (бесік) rocking by itself in moonlight",
+  "vo": "[ТЫНЫШТЫҚ]",
+  "voice": "—",
+  "sfx": "Silence, one cradle creak"
+ },
+ {
+  "n": 4,
+  "t": 12,
+  "visual": "Wide: lonely yurt on frozen steppe, nine dogs lying in a ring around it, all heads turned to the door",
+  "vo": "Бала туды. [ҮЗІЛІС 1 сек] Жыламады.",
+  "voice": "НАРРАТОР",
+  "sfx": "Real dogs whining, then cut to silence"
+ },
+ {
+  "n": 5,
+  "t": 17,
+  "visual": "Slow push-in on the door flap (есік) moving slightly from inside",
+  "vo": "Ауылдағы иттер бір мезетте үнсіз қалды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind stops abruptly"
+ },
+ {
+  "n": 6,
+  "t": 22,
+  "visual": "Close-up: baby's eye opening in darkness, reflecting fire like an animal's",
+  "vo": "Біз оны ертегідегі батыр деп білеміз. Ер Төстік.",
+  "voice": "НАРРАТОР",
+  "sfx": "Low sub-bass pulse"
+ },
+ {
+  "n": 7,
+  "t": 28,
+  "visual": "Title card burned into felt texture: «ЕР ТӨСТІК»",
+  "vo": "Ал ертегінің соңында оның кім болғаны айтылмайды. [ҮЗІЛІС 2 сек] Соңына дейін көріңіз. Шындығы — сонда.",
+  "voice": "НАРРАТОР",
+  "sfx": "Deep boom, then [ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 8,
+  "t": 35,
+  "visual": "Aerial drift over empty winter pastures, hoof tracks leading away and vanishing in snow",
+  "vo": "Ерназар деген шалдың сегіз ұлы болыпты. Бір күзде сегізі де жылқыны айдап, жайылым іздеп кетті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Steppe wind, distant crow"
+ },
+ {
+  "n": 9,
+  "t": 44,
+  "visual": "Old man Ernazar standing on a hill at dusk, silhouette, staring at horizon",
+  "vo": "Содан бері — бір хабар жоқ. Не сүйек, не сөз.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind gusts"
+ },
+ {
+  "n": 10,
+  "t": 50,
+  "visual": "Inside yurt: eight empty sleeping places, folded blankets covered in dust",
+  "vo": "Үйде сегіз төсек. Сегізі де суық.",
+  "voice": "НАРРАТОР",
+  "sfx": "Felt creaking"
+ },
+ {
+  "n": 11,
+  "t": 55,
+  "visual": "Medium shot: Ernazar by fire, his wife staring into the embers, eyes glassy",
+  "vo": "— Тағы күтесің бе?",
+  "voice": "ЕР",
+  "sfx": "Fire crackle"
+ },
+ {
+  "n": 12,
+  "t": 58,
+  "visual": "Close on wife's face, lips barely moving",
+  "vo": "— Күтпеймін. Шақырамын.",
+  "voice": "ӘЙЕЛ",
+  "sfx": "Silence under voice"
+ },
+ {
+  "n": 13,
+  "t": 62,
+  "visual": "Ernazar turns slowly toward her, uneasy",
+  "vo": "Шал ол сөздің мәнін сол түні ұқпады.",
+  "voice": "НАРРАТОР",
+  "sfx": "Low drone swells"
+ },
+ {
+  "n": 14,
+  "t": 67,
+  "visual": "Night exterior: the wife walks alone toward the dead mare left at the edge of the aul, lantern swinging",
+  "vo": "Ауылдың шетінде қыстан шықпай өлген бие жатқан. Кемпір соған барды. Жалғыз. Түн ортасында.",
+  "voice": "НАРРАТОР",
+  "sfx": "Footsteps crunching snow, lantern squeak"
+ },
+ {
+  "n": 15,
+  "t": 77,
+  "visual": "Low angle: knife glint, the mare's eye still open, frost on lashes (no gore, cut away)",
+  "vo": "— Маған бала керек. Кім болсаң да.",
+  "voice": "ӘЙЕЛ",
+  "sfx": "Wind dies, single drip"
+ },
+ {
+  "n": 16,
+  "t": 83,
+  "visual": "Cut back to yurt: Ernazar wakes, the wife's place empty, door flap swaying",
+  "vo": "Ерназар оянғанда, кемпір отқа қарап отыр екен. Аузы қып-қызыл. Жымиып отыр.",
+  "voice": "НАРРАТОР",
+  "sfx": "Heartbeat (slow, low)"
+ },
+ {
+  "n": 17,
+  "t": 93,
+  "visual": "Extreme close-up: a single horse hair caught between her teeth",
+  "vo": "Ертегіде бұл бір-ақ сөйлем: «Кемпір бие төстігін жеп, жүкті болды». [ҮЗІЛІС 2 сек] Бірақ төстікті кім әкелді — ол жағы айтылмайды.",
+  "voice": "НАРРАТОР",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 18,
+  "t": 100,
+  "visual": "Time-lapse feel: wife's belly growing under robe, shadows moving fast across yurt wall",
+  "vo": "Құрсақ айлап емес, күндеп өсті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Low pulsing drone"
+ },
+ {
+  "n": 19,
+  "t": 107,
+  "visual": "Exterior: horses in the corral backing away from the yurt, eyes white",
+  "vo": "Жылқылар үйге жоламай қойды. Түнде кермеден үзіліп қашатын болды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Real horses snorting, panicked hooves"
+ },
+ {
+  "n": 20,
+  "t": 115,
+  "visual": "Birth night: yurt glowing from inside, old women outside whispering, one clutching a knife at the threshold",
+  "vo": "Ырым бойынша босағаға пышақ қойды. Пышақ кешке дейін тат басып кетті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind, muffled moaning (non-graphic, distant)"
+ },
+ {
+  "n": 21,
+  "t": 125,
+  "visual": "Interior, tight: midwife's hands lift a baby; it does not cry; it looks around calmly",
+  "vo": "— Неге жыламайды?..",
+  "voice": "ӘЖЕ",
+  "sfx": "Fire crackle, then [ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 22,
+  "t": 130,
+  "visual": "Close-up: baby turns its head toward the old woman, as if it understood",
+  "vo": "— Жыламасын. Ол жыламайды. Ол — тоқ.",
+  "voice": "ӘЙЕЛ",
+  "sfx": "Faint wet breathing"
+ },
+ {
+  "n": 23,
+  "t": 136,
+  "visual": "Wide exterior: nine dogs stand up together, then lie down flat, silent",
+  "vo": "Төстіктен туған соң — Төстік деп атады.",
+  "voice": "НАРРАТОР",
+  "sfx": "Dogs' single whimper, silence"
+ },
+ {
+  "n": 24,
+  "t": 144,
+  "visual": "Cradle shot from above, the baby's hands grip the wooden bars",
+  "vo": "Ертегі айтады: ол «күнде елі, айда құлаш» өсті. Бұл мақтау сияқты естіледі.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wood creaks rhythmically"
+ },
+ {
+  "n": 25,
+  "t": 153,
+  "visual": "Morning: cradle bars cracked; baby too big for it after three days",
+  "vo": "Үшінші күні бесікке сыймай қалды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wood cracking"
+ },
+ {
+  "n": 26,
+  "t": 159,
+  "visual": "Ernazar crouching at a lamb pen, counting; one lamb missing, only a scrap of wool",
+  "vo": "— Бір қозы... Тағы бір қозы жоқ...",
+  "voice": "ЕР",
+  "sfx": "Real sheep bleating, wind"
+ },
+ {
+  "n": 27,
+  "t": 166,
+  "visual": "Inside: boy (looks 3, after a week) sleeping with a smile, a white tuft of wool on his lips",
+  "vo": "Шал ұлының бетіне ұзақ қарады. Сосын үндеместен сыртқа шығып кетті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Boy's slow breathing"
+ },
+ {
+  "n": 28,
+  "t": 175,
+  "visual": "Ernazar outside under stars, whispering a prayer, breath freezing",
+  "vo": "— Бұл кімнің баласы?..",
+  "voice": "ЕР",
+  "sfx": "Distant wolf howl, cut off mid-howl"
+ },
+ {
+  "n": 29,
+  "t": 182,
+  "visual": "Hold on stars, one dims",
+  "vo": "Ол сұрақтың жауабын келесі қыста естиді. Құдықтан.",
+  "voice": "НАРРАТОР",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 30,
+  "t": 190,
+  "visual": "Bright cold day, children playing асық on frozen ground, Tostik (looks 10, after one month) towering among them",
+  "vo": "Бір айда он жастағы баладай болды. Балалармен асық ойнады.",
+  "voice": "НАРРАТОР",
+  "sfx": "Real children laughing, bones clicking"
+ },
+ {
+  "n": 31,
+  "t": 198,
+  "visual": "Close-up: his сақа hits; another child's asyq cracks in half",
+  "vo": "Ол ұтылмайтын. Оның сақасы тигенде, асық емес — қолдағы сүйек сырқырайтын.",
+  "voice": "НАРРАТОР",
+  "sfx": "Bone click, child's sharp cry"
+ },
+ {
+  "n": 32,
+  "t": 207,
+  "visual": "A boy clutching his hand, backing away",
+  "vo": "— Сен адам емессің!..",
+  "voice": "БАЛА",
+  "sfx": "Crying fades"
+ },
+ {
+  "n": 33,
+  "t": 210,
+  "visual": "Old woman (ӘЖЕ) stepping between, pointing a staff",
+  "vo": "Сонда бір кемпір оған ертегідегі сол сөзді айтты:",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind gust"
+ },
+ {
+  "n": 34,
+  "t": 214,
+  "visual": "Close on ӘЖЕ's face, fearful but brave",
+  "vo": "— Күшің көп болса, мұнда бала шошытпа. Барып жоғалған сегіз ағаңды тап!",
+  "voice": "ӘЖЕ",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 35,
+  "t": 221,
+  "visual": "Tostik freezes; slow push-in on his face, expression empty",
+  "vo": "Ол ағаларының барын бұрын естімеген еді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Low tone rises"
+ },
+ {
+  "n": 36,
+  "t": 227,
+  "visual": "Interior: mother roasting wheat (қуырылған бидай) in a hot pan, steam",
+  "vo": "Үйге келді. Анасы қазанда бидай қуырып отыр екен.",
+  "voice": "НАРРАТОР",
+  "sfx": "Sizzling grain, fire"
+ },
+ {
+  "n": 37,
+  "t": 233,
+  "visual": "Tostik grabs his mother's hand and presses it down into the hot pan; shot on HIS calm eyes, her hand out of frame",
+  "vo": "— Ағаларым қайда?",
+  "voice": "БАЛА (тым сабырлы)",
+  "sfx": "Sizzle louder, woman's stifled gasp"
+ },
+ {
+  "n": 38,
+  "t": 238,
+  "visual": "Mother's face, tears, yet a strange pride",
+  "vo": "Ертегіде бұл — ерлік. Ыстық бидаймен ананың қолын басып тұрып, шындықты айтқызу.",
+  "voice": "НАРРАТОР",
+  "sfx": "Sizzle continues under"
+ },
+ {
+  "n": 39,
+  "t": 246,
+  "visual": "Same shot held",
+  "vo": "— Айт, апа. Қолың күйсе — қайта өседі. Менікі секілді.",
+  "voice": "БАЛА",
+  "sfx": "Heartbeat"
+ },
+ {
+  "n": 40,
+  "t": 252,
+  "visual": "Mother whispers, hand trembling",
+  "vo": "— Сегіз ағаң малмен кетті... Батысқа... Қайтпады.",
+  "voice": "ӘЙЕЛ",
+  "sfx": "Sizzle stops, [ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 41,
+  "t": 259,
+  "visual": "Tostik lets go; he looks at his own palm, unburned though he touched the pan too",
+  "vo": "Ол қолын жіберді. Өз алақанына қарады. Онда бір дақ та жоқ еді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Low drone"
+ },
+ {
+  "n": 42,
+  "t": 268,
+  "visual": "Night: in the corral a grey horse with a strange tail stands still while others panic",
+  "vo": "Сол түні жылқының ішінен біреуі ғана қашпады. Шалқұйрық.",
+  "voice": "НАРРАТОР",
+  "sfx": "Horses panicking, one calm breath"
+ },
+ {
+  "n": 43,
+  "t": 275,
+  "visual": "Horse's eye close-up, reflecting Tostik approaching",
+  "vo": "Ол иесін күтіп тұрған сияқты еді. Немесе — қожайынын.",
+  "voice": "НАРРАТОР",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 44,
+  "t": 280,
+  "visual": "Tostik rides into a snowstorm, wide shot, tiny figure",
+  "vo": "Ол жолға шықты. Шалқұйрық жерге тимей шапқандай.",
+  "voice": "НАРРАТОР",
+  "sfx": "Storm wind, hooves muffled"
+ },
+ {
+  "n": 45,
+  "t": 287,
+  "visual": "Horse turning its head mid-gallop toward rider",
+  "vo": "— Сен оларды не үшін іздейсің, Төстік?",
+  "voice": "CREATURE (Шалқұйрық, сыбыр)",
+  "sfx": "Wind cut low under voice"
+ },
+ {
+  "n": 46,
+  "t": 292,
+  "visual": "Tostik, face hidden by hood",
+  "vo": "— Анам сегіз төсекті күтті. Мен оларды толтырамын.",
+  "voice": "БАЛА → тереңірек",
+  "sfx": "Wind"
+ },
+ {
+  "n": 47,
+  "t": 298,
+  "visual": "Distant valley: a herd of horses, eight riders standing motionless, snow on their shoulders",
+  "vo": "Ертегі айтады: ол ағаларын тауып, елге қайтарды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Herd breathing, no movement sounds"
+ },
+ {
+  "n": 48,
+  "t": 306,
+  "visual": "Closer: brothers' faces pale, frost on eyelashes, eyes not blinking",
+  "vo": "Бірақ ертегі олардың не дегенін айтпайды. Себебі олар ештеңе демеді.",
+  "voice": "НАРРАТОР",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 49,
+  "t": 314,
+  "visual": "Riding home in line; low sun throws Tostik's long shadow, the brothers cast none",
+  "vo": "Төстіктің көлеңкесі ұзын. Ағаларынікі — жоқ.",
+  "voice": "НАРРАТОР",
+  "sfx": "Hooves on frozen ground, wind"
+ },
+ {
+  "n": 50,
+  "t": 322,
+  "visual": "Aul at dusk: mother runs out, stops, smile fading",
+  "vo": "Ана сегіз ұлына қарсы жүгірді. Сосын тоқтады.",
+  "voice": "НАРРАТОР",
+  "sfx": "Real dog starts barking, chokes off"
+ },
+ {
+  "n": 51,
+  "t": 328,
+  "visual": "Close on mother",
+  "vo": "— Бұлар... менің балаларым ба?",
+  "voice": "ӘЙЕЛ",
+  "sfx": "Wind"
+ },
+ {
+  "n": 52,
+  "t": 332,
+  "visual": "Tostik dismounts, calm",
+  "vo": "— Сен оларды шақырдың ғой, апа. Мен әкелдім.",
+  "voice": "БАЛА",
+  "sfx": "Low drone"
+ },
+ {
+  "n": 53,
+  "t": 338,
+  "visual": "Interior: eight brothers lying on the eight beds, open eyes in the dark",
+  "vo": "Сол түні сегіз төсек толды. Ешкім ұйықтамады. Әсіресе Ерназар.",
+  "voice": "НАРРАТОР",
+  "sfx": "Eight slow breaths, overlapping"
+ },
+ {
+  "n": 54,
+  "t": 348,
+  "visual": "Ernazar sitting up, sweat, staring at the door",
+  "vo": "Таң алдында ол үйден шығып, құдыққа жүрді. Ертегіде осы құдық бар. Шал оны есінен шығармай кетті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Footsteps, wind returns"
+ },
+ {
+  "n": 55,
+  "t": 360,
+  "visual": "Old stone well in pre-dawn fog; Ernazar leans over, lowering a bucket",
+  "vo": "Ол су ішпек болып еңкейді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Rope creak, water drip deep below"
+ },
+ {
+  "n": 56,
+  "t": 366,
+  "visual": "POV from inside the well looking up at his face; a long grey hand rises into frame",
+  "vo": "[ТЫНЫШТЫҚ]",
+  "voice": "—",
+  "sfx": "Silence"
+ },
+ {
+  "n": 57,
+  "t": 369,
+  "visual": "Hand seizes his beard; he jerks but can't pull away",
+  "vo": "Түбінен бір қол шығып, сақалынан ұстай алды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Sharp gasp, rope snaps"
+ },
+ {
+  "n": 58,
+  "t": 373,
+  "visual": "Darkness of well, two pale eyes, voice echoes",
+  "vo": "— Ерназар... Маған не берерсің?",
+  "voice": "CREATURE (Жалмауыз)",
+  "sfx": "Echoing, wet breath"
+ },
+ {
+  "n": 59,
+  "t": 378,
+  "visual": "Ernazar's terrified face, beard pulled taut",
+  "vo": "Ертегіде Жалмауыз кемпір ұлын сұрайды. Шал үйге барғанда алдынан бірінші кім шықса, соны беремін дейді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Heartbeat"
+ },
+ {
+  "n": 60,
+  "t": 387,
+  "visual": "Ernazar",
+  "vo": "— Бәрін ал... Малымды ал...",
+  "voice": "ЕР",
+  "sfx": "Trembling breath"
+ },
+ {
+  "n": 61,
+  "t": 390,
+  "visual": "Eyes come closer in the dark",
+  "vo": "— Малыңды қайтемін. Менің төстігімді қайтар.",
+  "voice": "CREATURE",
+  "sfx": "Low growl, [ҮЗІЛІС 2 сек]"
+ },
+ {
+  "n": 62,
+  "t": 396,
+  "visual": "Ernazar frozen, realization",
+  "vo": "— ...Төстігіңді?..",
+  "voice": "ЕР",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 63,
+  "t": 399,
+  "visual": "Flash: the dead mare at the aul's edge; the knife; the wife's red smile",
+  "vo": "— Мен оны қыс бойы баптадым. Жылы құрсақ іздедім. Кемпірің өзі келді.",
+  "voice": "CREATURE",
+  "sfx": "Distorted whisper layers"
+ },
+ {
+  "n": 64,
+  "t": 408,
+  "visual": "Ernazar weeping",
+  "vo": "— Ол... кім?!",
+  "voice": "ЕР",
+  "sfx": "Wind roars"
+ },
+ {
+  "n": 65,
+  "t": 411,
+  "visual": "The hand slowly lets go; the eyes withdraw; water ripples",
+  "vo": "— Ол менікі еді. Енді мен одан қорқамын. Бер оны, шал. Әйтпесе өз үйіңді өзі жейді.",
+  "voice": "CREATURE",
+  "sfx": "Water bubbling, retreating echo"
+ },
+ {
+  "n": 66,
+  "t": 420,
+  "visual": "Ernazar alone at well; behind him on the hill, Tostik's silhouette already watching",
+  "vo": "Шал артына бұрылды. Алдынан бірінші шыққан — Төстік еді.",
+  "voice": "НАРРАТОР",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 67,
+  "t": 430,
+  "visual": "Tostik and Ernazar face each other in fog",
+  "vo": "— Ол сені шақырды ма, көке?",
+  "voice": "БАЛА (терең)",
+  "sfx": "Wind"
+ },
+ {
+  "n": 68,
+  "t": 434,
+  "visual": "Ernazar can't answer",
+  "vo": "Шал үндемеді. Төстікке жауаптың керегі жоқ еді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Silence"
+ },
+ {
+  "n": 69,
+  "t": 439,
+  "visual": "Tostik rides away; Kenzhekey (young woman, his wife) at yurt door watching",
+  "vo": "Осы кезде оның қасында Кенжекей бар еді. Ақылды жары. Ол ештеңе сұрамады. Тек қолына бір уыс жүн берді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Felt door flap"
+ },
+ {
+  "n": 70,
+  "t": 448,
+  "visual": "Kenzhekey close-up",
+  "vo": "— Қайтып келсең, осы жүнді маған көрсет. Келген сен екеніңді сосын білемін.",
+  "voice": "ӘЙЕЛ (Кенжекей)",
+  "sfx": "Wind, horse snort"
+ },
+ {
+  "n": 71,
+  "t": 455,
+  "visual": "Chase sequence: shadows behind the rider, a long-armed shape running on all fours far behind",
+  "vo": "Жалмауыз оның соңынан қуды. Ертегіде ол Шалқұйрықтан құтыла алмайды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Hooves, scraping run, harsh breath"
+ },
+ {
+  "n": 72,
+  "t": 463,
+  "visual": "The ground opens: a black hole in the steppe; horse and rider plunge in",
+  "vo": "Сосын жер айырылды. Төстік жер астына түсті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Deep rumble, falling wind"
+ },
+ {
+  "n": 73,
+  "t": 468,
+  "visual": "Underworld: dim red-black cavern, roots hanging like hair, figures standing in fog",
+  "vo": "Ертегінің ең қараңғы бөлігі — осы. Жер асты елі.",
+  "voice": "НАРРАТОР",
+  "sfx": "Low drone, dripping, distant moans (wind-like)"
+ },
+ {
+  "n": 74,
+  "t": 476,
+  "visual": "A huge figure with iron ears sitting on a throne of stones: Шойынқұлақ",
+  "vo": "Мұнда Шойынқұлақ билейтін. Оның жаны денесінде емес еді. Басқа жерде сақтаулы болатын.",
+  "voice": "НАРРАТОР",
+  "sfx": "Metal groan"
+ },
+ {
+  "n": 75,
+  "t": 485,
+  "visual": "Shoyinkulak leans forward, sniffing the air toward Tostik",
+  "vo": "— Сенің исің таныс. Сен бізденсің ғой.",
+  "voice": "CREATURE (Шойынқұлақ)",
+  "sfx": "Heavy breathing"
+ },
+ {
+  "n": 76,
+  "t": 490,
+  "visual": "Tostik unmoved",
+  "vo": "— Мен ешкімдікі емеспін.",
+  "voice": "БАЛА (терең)",
+  "sfx": "[ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 77,
+  "t": 494,
+  "visual": "Montage: Tostik finding a hidden chest in dark water, the giant's eyes widening",
+  "vo": "Ертегі бойынша батыр жауды жанын тауып жеңеді. Біз тек біреуін ғана білеміз: жер астынан Шойынқұлақ емес, Төстік шықты.",
+  "voice": "НАРРАТОР",
+  "sfx": "Water, a crack, giant's roar cut to silence"
+ },
+ {
+  "n": 78,
+  "t": 505,
+  "visual": "Giant eagle nest; Samruk chicks; huge bird lands, wings blotting out light",
+  "vo": "Самұрық құс оны жоғары шығаруға келісті. Тек бір шартпен: жол бойы қарны ашпасын.",
+  "voice": "НАРРАТОР",
+  "sfx": "Massive wingbeats, wind"
+ },
+ {
+  "n": 79,
+  "t": 513,
+  "visual": "Flight upward through darkness; Tostik feeding the bird; meat runs out; he draws a knife toward his own leg — cut to black before contact",
+  "vo": "Ет таусылды. Ал Төстік тоқтамады. [ҮЗІЛІС 2 сек]",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind, then [ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 80,
+  "t": 522,
+  "visual": "Light breaks; they burst onto the steppe at dawn",
+  "vo": "Ол өзінен кесіп берді. Ауырмады. Бұл ауыр болмас деп білген. Себебі ол өзі де — бір кездегі ет еді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind, dawn birds (real)"
+ },
+ {
+  "n": 81,
+  "t": 530,
+  "visual": "The aul years later: yurts older, Kenzhekey with grey strands at temples, still waiting at door",
+  "vo": "Жылдар өтті. Кенжекей күтті.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind, felt flapping"
+ },
+ {
+  "n": 82,
+  "t": 537,
+  "visual": "A rider approaches through heat haze; horse with strange tail",
+  "vo": "Бір күні Шалқұйрық қайтып келді. Үстінде — Төстік.",
+  "voice": "НАРРАТОР",
+  "sfx": "Real hooves, dogs start barking"
+ },
+ {
+  "n": 83,
+  "t": 543,
+  "visual": "Dogs suddenly silent, lying flat",
+  "vo": "Иттер тағы да үнсіз қалды.",
+  "voice": "НАРРАТОР",
+  "sfx": "Barking cuts to [ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 84,
+  "t": 547,
+  "visual": "Kenzhekey steps forward",
+  "vo": "— Жүнді көрсет.",
+  "voice": "ӘЙЕЛ (Кенжекей)",
+  "sfx": "Wind"
+ },
+ {
+  "n": 85,
+  "t": 550,
+  "visual": "Tostik opens his palm: empty",
+  "vo": "— Жоғалттым. Бірақ мен келдім ғой.",
+  "voice": "БАЛА (терең, тым жылы)",
+  "sfx": "Low drone"
+ },
+ {
+  "n": 86,
+  "t": 555,
+  "visual": "Kenzhekey looks at his leg: whole, unscarred, though he cut it",
+  "vo": "Ол Самұрыққа кесіп берген аяғына қарады. Тыртық жоқ еді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Heartbeat"
+ },
+ {
+  "n": 87,
+  "t": 562,
+  "visual": "Ernazar's old yurt: eight beds with eight figures, unchanged, eyes open, dust on them",
+  "vo": "Ерназар мен кемпірі содан бері көрінбеді деседі. Сегіз ағасы сегіз төсекте жатыр еді. Әлі де.",
+  "voice": "НАРРАТОР",
+  "sfx": "Eight breaths, out of sync"
+ },
+ {
+  "n": 88,
+  "t": 572,
+  "visual": "ӘЖЕ (very old now) watching from far yurt, closing her door",
+  "vo": "— Ертегі «мұратына жетті» деп бітеді. Кімнің мұраты екенін ешкім сұрамады.",
+  "voice": "ӘЖЕ",
+  "sfx": "Door creak, latch"
+ },
+ {
+  "n": 89,
+  "t": 580,
+  "visual": "Night: a cradle in Kenzhekey's yurt; it rocks; no one is beside it",
+  "vo": "[ТЫНЫШТЫҚ]",
+  "voice": "—",
+  "sfx": "One creak, then silence"
+ },
+ {
+  "n": 90,
+  "t": 590,
+  "visual": "Documentary style: paper texture, old ink illustrations of a hero on horseback, slow parallax",
+  "vo": "Енді — шындық. Ер Төстік — қазақ ертегілерінің ішіндегі ең ұзын, ең көне қиял-ғажайып шығармалардың бірі. Ол — жамандық емес, жақсылықтың батыры.",
+  "voice": "НАРРАТОР (ашық, сабырлы)",
+  "sfx": "Low room tone, soft wind"
+ },
+ {
+  "n": 91,
+  "t": 600,
+  "visual": "Map of Central Asia, Kazakh and Kyrgyz lands highlighted",
+  "vo": "Бұл сюжет қырғыздарда да бар: «Эр Төштүк». Оны 1885 жылы Василий Радлов жазып алған.",
+  "voice": "НАРРАТОР",
+  "sfx": "Paper rustle"
+ },
+ {
+  "n": 92,
+  "t": 609,
+  "visual": "Illustration: woman, a horse brisket, a cradle",
+  "vo": "Мал етінен немесе кереметпен туу — көптеген түркі аңыздарында кездесетін ғажайып туу мотиві. Ол батырдың ерекше тағдырын білдірген.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind"
+ },
+ {
+  "n": 93,
+  "t": 619,
+  "visual": "Illustration: a hole into the earth, a world tree with eagle at top, serpents at roots",
+  "vo": "Жер астына түсу, Самұрық құсқа мініп қайту — көне түсінікте жер асты, жер үсті, көк әлемі бар. Батыр сол әлемдердің арасынан өтеді.",
+  "voice": "НАРРАТОР",
+  "sfx": "Distant eagle cry (real)"
+ },
+ {
+  "n": 94,
+  "t": 631,
+  "visual": "Return to the dark yurt image",
+  "vo": "Біз бүгін сол ертегінің артындағы бір ғана сұрақты айттық. Ертегіде жауабы жоқ сұрақты.",
+  "voice": "НАРРАТОР",
+  "sfx": "Drone returns faintly"
+ },
+ {
+  "n": 95,
+  "t": 640,
+  "visual": "Extreme close-up: baby in cradle, eyes open, not crying; a white tuft of horse hair on its lips",
+  "vo": "Келесі жолы бала жыламаса, қуанба. [ҮЗІЛІС 2 сек] Оның тоқ екенін ғана біл.",
+  "voice": "НАРРАТОР (сыбыр)",
+  "sfx": "Cradle creak, [ТЫНЫШТЫҚ]"
+ },
+ {
+  "n": 96,
+  "t": 648,
+  "visual": "Black screen, channel name «ҮРЕЙ» in burned felt texture",
+  "vo": "ҮРЕЙ арнасына тіркел. Сен қалай ойлайсың: жер астынан шыққан — Төстік пе, әлде басқа біреу ме? Пікірге жаз.",
+  "voice": "НАРРАТОР",
+  "sfx": "Wind fades to silence"
+ },
+ {
+  "n": 97,
+  "t": 658,
+  "visual": "Black",
+  "vo": "[ТЫНЫШТЫҚ]",
+  "voice": "—",
+  "sfx": "Single distant dog bark, cut off"
+ }
+]

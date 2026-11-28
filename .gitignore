@@ -1,0 +1,5 @@
+razgon-2d-studio/node_modules/
+razgon-2d-studio/projects/*/build/
+razgon-2d-studio/projects/*/input/
+razgon-2d-studio/projects/*/out/
+__pycache__/

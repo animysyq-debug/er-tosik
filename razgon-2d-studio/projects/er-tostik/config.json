@@ -1,0 +1,23 @@
+{
+ "title": "\u0415\u0420 \u0422\u04e8\u0421\u0422\u0406\u041a",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "zhumbaq",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 554.755,
+ "captions": false,
+ "bars": 72,
+ "fadeIn": 0,
+ "fadeOut": 1.0,
+ "music": {
+  "enabled": true,
+  "gainDb": -17
+ },
+ "sfx": {
+  "enabled": true,
+  "gainDb": -6
+ },
+ "loudness": -14
+}

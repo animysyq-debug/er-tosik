@@ -1,0 +1,714 @@
+{"verdict":"allow","rev":7,"data":{"rev":7,"xml":"ЕР ТӨСТІК — ҮРЕЙ сценарийі (≈11 мин)
+ · 
+Қазақ ертегісіндегі жақсы батыр Ер Төстікті қараңғы, қорқынышты қырынан бұрмалап көрсететін 11 минуттық анимациялық сценарий.
+Атаулар
+ЕР ТӨСТІКТІ ҚАЗАҚТАР НЕГЕ ТҮНДЕ АТАМАҒАН?
+★ ЕР ТӨСТІК: БИЕНІҢ ТӨСТІГІНЕН ТУҒАН БАЛА...
+ЕРНАЗАРДЫҢ КЕМПІРІ НЕНІ ЖЕДІ?
+ЕР ТӨСТІК: ЖЕР АСТЫНАН КІМ ОРАЛДЫ...
+ЖАЛМАУЫЗ ЕР ТӨСТІКТЕН НЕГЕ ҚОРЫҚТЫ?
+★ Бала кезден таныс есім мен «жылқы етінен туған бала» деген бейне қатар тартады. Бұл ертегідегі нақты мотив, бірақ көрермен оны ешқашан қорқынышты жағынан ойламаған.
+Кейіпкерлер
+Кейіпкер
+Дауыс
+Сипаты
+НАРРАТОР
+НАРРАТОР
+Төмен, баяу ер дауысы. Әңгімені түнгі от басында сыбырлап айтып отырғандай.
+ЕРНАЗАР
+ЕР
+Сегіз ұлы малмен кетіп, қайтпай қалған кәрі шал. Шаршаған, кінәлі, қорқақ.
+КЕМПІР (Төстіктің анасы)
+ӘЙЕЛ
+Баласыз қалған, сағынышы ақылынан асқан кәрі ана. Бие төстігін жалғыз жеген осы.
+ТӨСТІК
+БАЛА → CREATURE
+Тым тез өседі, жыламайды, ит оны көргенде үнсіз қалады. Дауысы бала кезде тым сабырлы, ер жеткенде тым терең.
+ӘЖЕ
+ӘЖЕ
+Ауылдың кәрі әжесі. «Ағаларыңды тап» деп айтқан осы. Балада бір сұмдық барын бірінші сезеді.
+БАЛА
+БАЛА
+Төстікпен асық ойнаған ауыл баласы.
+ЖАЛМАУЫЗ КЕМПІР
+CREATURE
+Құдық түбінен Ерназардың сақалынан ұстайды. Бұл нұсқада Төстікті аулап жүрген жоқ, өзінікін қайтарып алғысы келеді.
+ШАЛҚҰЙРЫҚ
+CREATURE (жылқы, сыбыр)
+Сөйлейтін тұлпар. Иесінің кім екенін біледі, бірақ айтпайды.
+ШОЙЫНҚҰЛАҚ
+CREATURE
+Жер асты елінің иесі. Жаны денесінде емес, басқа жерде сақтаулы.
+КЕНЖЕКЕЙ
+ӘЙЕЛ (жас)
+Төстіктің ақылды жары. Оны жылдар бойы күткен, бірақ қайтып келген кісіні танымайды.
+Түпнұсқадан алынғандар: Ерназар, сегіз ұлдың малмен кетіп қайтпауы, бие төстігі, тез өсу, асық пен «ағаларыңды тап», ыстық бидай, Шалқұйрық, Кенжекей, Жалмауыздың баласын сұрауы, жер асты, Шойынқұлақ, Самұрық. Бұрмаланған қараңғы интерпретация: баланың «кім» екені, ағалардың өзгеріп оралуы, Жалмауыздың ниеті, соңындағы оралу.
+Хук варианттары
+А — тыйым: «Түнде мал төстігін жалғыз жеме. [ҮЗІЛІС 2 сек] Әсіресе құрсағың бос болса. [ҮЗІЛІС 2 сек] Ерназардың кемпірі бұны білмеді...»
+Б — сахнаның ортасынан: «Бала туды. [ҮЗІЛІС 1 сек] Жыламады. [ҮЗІЛІС 2 сек] Ауылдағы тоғыз ит бірдей үнсіз қалды. Сол түні аналарының бірі ғана күлді...»
+В — сұрақ: «Ер Төстікті бәріміз батыр деп білеміз. [ҮЗІЛІС 2 сек] Ал оның әкесі кім еді? [ҮЗІЛІС 2 сек] Ертегі бұл туралы бір ауыз сөз айтпайды.»
+Таңдалғаны: А + Б. Тыйым бірден ережені ұсынады, ал жыламаған бала көз алдына сурет боп келеді. Сценарийде екеуі бір хукқа біріктірілген.
+Сценарий
+1. ХУК (0:00–0:35)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+1
+0:00
+Extreme close-up: old wrinkled hands unwrapping a cloth in darkness, raw horse brisket glistening, single ember light, shallow focus
+Түнде мал төстігін жалғыз жеме. [ҮЗІЛІС 2 сек]
+НАРРАТОР
+Wind through felt, low drone starts
+2
+0:04
+Over-the-shoulder: old woman in yurt, back to camera, chewing slowly; fire nearly dead
+Әсіресе құрсағың бос болса.
+НАРРАТОР
+Wet chewing (subtle), ember crackle
+3
+0:08
+Black frame, then a cradle (бесік) rocking by itself in moonlight
+[ТЫНЫШТЫҚ]
+—
+Silence, one cradle creak
+4
+0:12
+Wide: lonely yurt on frozen steppe, nine dogs lying in a ring around it, all heads turned to the door
+Бала туды. [ҮЗІЛІС 1 сек] Жыламады.
+НАРРАТОР
+Real dogs whining, then cut to silence
+5
+0:17
+Slow push-in on the door flap (есік) moving slightly from inside
+Ауылдағы иттер бір мезетте үнсіз қалды.
+НАРРАТОР
+Wind stops abruptly
+6
+0:22
+Close-up: baby's eye opening in darkness, reflecting fire like an animal's
+Біз оны ертегідегі батыр деп білеміз. Ер Төстік.
+НАРРАТОР
+Low sub-bass pulse
+7
+0:28
+Title card burned into felt texture: «ЕР ТӨСТІК»
+Ал ертегінің соңында оның кім болғаны айтылмайды. [ҮЗІЛІС 2 сек] Соңына дейін көріңіз. Шындығы — сонда.
+НАРРАТОР
+Deep boom, then [ТЫНЫШТЫҚ]
+2. ТҮН ТҮСЕДІ (0:35–1:40)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+8
+0:35
+Aerial drift over empty winter pastures, hoof tracks leading away and vanishing in snow
+Ерназар деген шалдың сегіз ұлы болыпты. Бір күзде сегізі де жылқыны айдап, жайылым іздеп кетті.
+НАРРАТОР
+Steppe wind, distant crow
+9
+0:44
+Old man Ernazar standing on a hill at dusk, silhouette, staring at horizon
+Содан бері — бір хабар жоқ. Не сүйек, не сөз.
+НАРРАТОР
+Wind gusts
+10
+0:50
+Inside yurt: eight empty sleeping places, folded blankets covered in dust
+Үйде сегіз төсек. Сегізі де суық.
+НАРРАТОР
+Felt creaking
+11
+0:55
+Medium shot: Ernazar by fire, his wife staring into the embers, eyes glassy
+— Тағы күтесің бе?
+ЕР
+Fire crackle
+12
+0:58
+Close on wife's face, lips barely moving
+— Күтпеймін. Шақырамын.
+ӘЙЕЛ
+Silence under voice
+13
+1:02
+Ernazar turns slowly toward her, uneasy
+Шал ол сөздің мәнін сол түні ұқпады.
+НАРРАТОР
+Low drone swells
+14
+1:07
+Night exterior: the wife walks alone toward the dead mare left at the edge of the aul, lantern swinging
+Ауылдың шетінде қыстан шықпай өлген бие жатқан. Кемпір соған барды. Жалғыз. Түн ортасында.
+НАРРАТОР
+Footsteps crunching snow, lantern squeak
+15
+1:17
+Low angle: knife glint, the mare's eye still open, frost on lashes (no gore, cut away)
+— Маған бала керек. Кім болсаң да.
+ӘЙЕЛ
+Wind dies, single drip
+16
+1:23
+Cut back to yurt: Ernazar wakes, the wife's place empty, door flap swaying
+Ерназар оянғанда, кемпір отқа қарап отыр екен. Аузы қып-қызыл. Жымиып отыр.
+НАРРАТОР
+Heartbeat (slow, low)
+17
+1:33
+Extreme close-up: a single horse hair caught between her teeth
+Ертегіде бұл бір-ақ сөйлем: «Кемпір бие төстігін жеп, жүкті болды». [ҮЗІЛІС 2 сек] Бірақ төстікті кім әкелді — ол жағы айтылмайды.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+3. АЛҒАШҚЫ БЕЛГІ (1:40–3:10)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+18
+1:40
+Time-lapse feel: wife's belly growing under robe, shadows moving fast across yurt wall
+Құрсақ айлап емес, күндеп өсті.
+НАРРАТОР
+Low pulsing drone
+19
+1:47
+Exterior: horses in the corral backing away from the yurt, eyes white
+Жылқылар үйге жоламай қойды. Түнде кермеден үзіліп қашатын болды.
+НАРРАТОР
+Real horses snorting, panicked hooves
+20
+1:55
+Birth night: yurt glowing from inside, old women outside whispering, one clutching a knife at the threshold
+Ырым бойынша босағаға пышақ қойды. Пышақ кешке дейін тат басып кетті.
+НАРРАТОР
+Wind, muffled moaning (non-graphic, distant)
+21
+2:05
+Interior, tight: midwife's hands lift a baby; it does not cry; it looks around calmly
+— Неге жыламайды?..
+ӘЖЕ
+Fire crackle, then [ТЫНЫШТЫҚ]
+22
+2:10
+Close-up: baby turns its head toward the old woman, as if it understood
+— Жыламасын. Ол жыламайды. Ол — тоқ.
+ӘЙЕЛ
+Faint wet breathing
+23
+2:16
+Wide exterior: nine dogs stand up together, then lie down flat, silent
+Төстіктен туған соң — Төстік деп атады.
+НАРРАТОР
+Dogs' single whimper, silence
+24
+2:24
+Cradle shot from above, the baby's hands grip the wooden bars
+Ертегі айтады: ол «күнде елі, айда құлаш» өсті. Бұл мақтау сияқты естіледі.
+НАРРАТОР
+Wood creaks rhythmically
+25
+2:33
+Morning: cradle bars cracked; baby too big for it after three days
+Үшінші күні бесікке сыймай қалды.
+НАРРАТОР
+Wood cracking
+26
+2:39
+Ernazar crouching at a lamb pen, counting; one lamb missing, only a scrap of wool
+— Бір қозы... Тағы бір қозы жоқ...
+ЕР
+Real sheep bleating, wind
+27
+2:46
+Inside: boy (looks 3, after a week) sleeping with a smile, a white tuft of wool on his lips
+Шал ұлының бетіне ұзақ қарады. Сосын үндеместен сыртқа шығып кетті.
+НАРРАТОР
+Boy's slow breathing
+28
+2:55
+Ernazar outside under stars, whispering a prayer, breath freezing
+— Бұл кімнің баласы?..
+ЕР
+Distant wolf howl, cut off mid-howl
+29
+3:02
+Hold on stars, one dims
+Ол сұрақтың жауабын келесі қыста естиді. Құдықтан.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+4. ӨРШУ (3:10–4:40)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+30
+3:10
+Bright cold day, children playing асық on frozen ground, Tostik (looks 10, after one month) towering among them
+Бір айда он жастағы баладай болды. Балалармен асық ойнады.
+НАРРАТОР
+Real children laughing, bones clicking
+31
+3:18
+Close-up: his сақа hits; another child's asyq cracks in half
+Ол ұтылмайтын. Оның сақасы тигенде, асық емес — қолдағы сүйек сырқырайтын.
+НАРРАТОР
+Bone click, child's sharp cry
+32
+3:27
+A boy clutching his hand, backing away
+— Сен адам емессің!..
+БАЛА
+Crying fades
+33
+3:30
+Old woman (ӘЖЕ) stepping between, pointing a staff
+Сонда бір кемпір оған ертегідегі сол сөзді айтты:
+НАРРАТОР
+Wind gust
+34
+3:34
+Close on ӘЖЕ's face, fearful but brave
+— Күшің көп болса, мұнда бала шошытпа. Барып жоғалған сегіз ағаңды тап!
+ӘЖЕ
+[ТЫНЫШТЫҚ]
+35
+3:41
+Tostik freezes; slow push-in on his face, expression empty
+Ол ағаларының барын бұрын естімеген еді.
+НАРРАТОР
+Low tone rises
+36
+3:47
+Interior: mother roasting wheat (қуырылған бидай) in a hot pan, steam
+Үйге келді. Анасы қазанда бидай қуырып отыр екен.
+НАРРАТОР
+Sizzling grain, fire
+37
+3:53
+Tostik grabs his mother's hand and presses it down into the hot pan; shot on HIS calm eyes, her hand out of frame
+— Ағаларым қайда?
+БАЛА (тым сабырлы)
+Sizzle louder, woman's stifled gasp
+38
+3:58
+Mother's face, tears, yet a strange pride
+Ертегіде бұл — ерлік. Ыстық бидаймен ананың қолын басып тұрып, шындықты айтқызу.
+НАРРАТОР
+Sizzle continues under
+39
+4:06
+Same shot held
+— Айт, апа. Қолың күйсе — қайта өседі. Менікі секілді.
+БАЛА
+Heartbeat
+40
+4:12
+Mother whispers, hand trembling
+— Сегіз ағаң малмен кетті... Батысқа... Қайтпады.
+ӘЙЕЛ
+Sizzle stops, [ТЫНЫШТЫҚ]
+41
+4:19
+Tostik lets go; he looks at his own palm, unburned though he touched the pan too
+Ол қолын жіберді. Өз алақанына қарады. Онда бір дақ та жоқ еді.
+НАРРАТОР
+Low drone
+42
+4:28
+Night: in the corral a grey horse with a strange tail stands still while others panic
+Сол түні жылқының ішінен біреуі ғана қашпады. Шалқұйрық.
+НАРРАТОР
+Horses panicking, one calm breath
+43
+4:35
+Horse's eye close-up, reflecting Tostik approaching
+Ол иесін күтіп тұрған сияқты еді. Немесе — қожайынын.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+5. АҒАЛАРЫ (4:40–6:00)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+44
+4:40
+Tostik rides into a snowstorm, wide shot, tiny figure
+Ол жолға шықты. Шалқұйрық жерге тимей шапқандай.
+НАРРАТОР
+Storm wind, hooves muffled
+45
+4:47
+Horse turning its head mid-gallop toward rider
+— Сен оларды не үшін іздейсің, Төстік?
+CREATURE (Шалқұйрық, сыбыр)
+Wind cut low under voice
+46
+4:52
+Tostik, face hidden by hood
+— Анам сегіз төсекті күтті. Мен оларды толтырамын.
+БАЛА → тереңірек
+Wind
+47
+4:58
+Distant valley: a herd of horses, eight riders standing motionless, snow on their shoulders
+Ертегі айтады: ол ағаларын тауып, елге қайтарды.
+НАРРАТОР
+Herd breathing, no movement sounds
+48
+5:06
+Closer: brothers' faces pale, frost on eyelashes, eyes not blinking
+Бірақ ертегі олардың не дегенін айтпайды. Себебі олар ештеңе демеді.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+49
+5:14
+Riding home in line; low sun throws Tostik's long shadow, the brothers cast none
+Төстіктің көлеңкесі ұзын. Ағаларынікі — жоқ.
+НАРРАТОР
+Hooves on frozen ground, wind
+50
+5:22
+Aul at dusk: mother runs out, stops, smile fading
+Ана сегіз ұлына қарсы жүгірді. Сосын тоқтады.
+НАРРАТОР
+Real dog starts barking, chokes off
+51
+5:28
+Close on mother
+— Бұлар... менің балаларым ба?
+ӘЙЕЛ
+Wind
+52
+5:32
+Tostik dismounts, calm
+— Сен оларды шақырдың ғой, апа. Мен әкелдім.
+БАЛА
+Low drone
+53
+5:38
+Interior: eight brothers lying on the eight beds, open eyes in the dark
+Сол түні сегіз төсек толды. Ешкім ұйықтамады. Әсіресе Ерназар.
+НАРРАТОР
+Eight slow breaths, overlapping
+54
+5:48
+Ernazar sitting up, sweat, staring at the door
+Таң алдында ол үйден шығып, құдыққа жүрді. Ертегіде осы құдық бар. Шал оны есінен шығармай кетті.
+НАРРАТОР
+Footsteps, wind returns
+6. ЖАЛМАУЫЗ (6:00–7:10)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+55
+6:00
+Old stone well in pre-dawn fog; Ernazar leans over, lowering a bucket
+Ол су ішпек болып еңкейді.
+НАРРАТОР
+Rope creak, water drip deep below
+56
+6:06
+POV from inside the well looking up at his face; a long grey hand rises into frame
+[ТЫНЫШТЫҚ]
+—
+Silence
+57
+6:09
+Hand seizes his beard; he jerks but can't pull away
+Түбінен бір қол шығып, сақалынан ұстай алды.
+НАРРАТОР
+Sharp gasp, rope snaps
+58
+6:13
+Darkness of well, two pale eyes, voice echoes
+— Ерназар... Маған не берерсің?
+CREATURE (Жалмауыз)
+Echoing, wet breath
+59
+6:18
+Ernazar's terrified face, beard pulled taut
+Ертегіде Жалмауыз кемпір ұлын сұрайды. Шал үйге барғанда алдынан бірінші кім шықса, соны беремін дейді.
+НАРРАТОР
+Heartbeat
+60
+6:27
+Ernazar
+— Бәрін ал... Малымды ал...
+ЕР
+Trembling breath
+61
+6:30
+Eyes come closer in the dark
+— Малыңды қайтемін. Менің төстігімді қайтар.
+CREATURE
+Low growl, [ҮЗІЛІС 2 сек]
+62
+6:36
+Ernazar frozen, realization
+— ...Төстігіңді?..
+ЕР
+[ТЫНЫШТЫҚ]
+63
+6:39
+Flash: the dead mare at the aul's edge; the knife; the wife's red smile
+— Мен оны қыс бойы баптадым. Жылы құрсақ іздедім. Кемпірің өзі келді.
+CREATURE
+Distorted whisper layers
+64
+6:48
+Ernazar weeping
+— Ол... кім?!
+ЕР
+Wind roars
+65
+6:51
+The hand slowly lets go; the eyes withdraw; water ripples
+— Ол менікі еді. Енді мен одан қорқамын. Бер оны, шал. Әйтпесе өз үйіңді өзі жейді.
+CREATURE
+Water bubbling, retreating echo
+66
+7:00
+Ernazar alone at well; behind him on the hill, Tostik's silhouette already watching
+Шал артына бұрылды. Алдынан бірінші шыққан — Төстік еді.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+7. ШАРЫҚТАУ — ЖЕР АСТЫ (7:10–8:50)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+67
+7:10
+Tostik and Ernazar face each other in fog
+— Ол сені шақырды ма, көке?
+БАЛА (терең)
+Wind
+68
+7:14
+Ernazar can't answer
+Шал үндемеді. Төстікке жауаптың керегі жоқ еді.
+НАРРАТОР
+Silence
+69
+7:19
+Tostik rides away; Kenzhekey (young woman, his wife) at yurt door watching
+Осы кезде оның қасында Кенжекей бар еді. Ақылды жары. Ол ештеңе сұрамады. Тек қолына бір уыс жүн берді.
+НАРРАТОР
+Felt door flap
+70
+7:28
+Kenzhekey close-up
+— Қайтып келсең, осы жүнді маған көрсет. Келген сен екеніңді сосын білемін.
+ӘЙЕЛ (Кенжекей)
+Wind, horse snort
+71
+7:35
+Chase sequence: shadows behind the rider, a long-armed shape running on all fours far behind
+Жалмауыз оның соңынан қуды. Ертегіде ол Шалқұйрықтан құтыла алмайды.
+НАРРАТОР
+Hooves, scraping run, harsh breath
+72
+7:43
+The ground opens: a black hole in the steppe; horse and rider plunge in
+Сосын жер айырылды. Төстік жер астына түсті.
+НАРРАТОР
+Deep rumble, falling wind
+73
+7:48
+Underworld: dim red-black cavern, roots hanging like hair, figures standing in fog
+Ертегінің ең қараңғы бөлігі — осы. Жер асты елі.
+НАРРАТОР
+Low drone, dripping, distant moans (wind-like)
+74
+7:56
+A huge figure with iron ears sitting on a throne of stones: Шойынқұлақ
+Мұнда Шойынқұлақ билейтін. Оның жаны денесінде емес еді. Басқа жерде сақтаулы болатын.
+НАРРАТОР
+Metal groan
+75
+8:05
+Shoyinkulak leans forward, sniffing the air toward Tostik
+— Сенің исің таныс. Сен бізденсің ғой.
+CREATURE (Шойынқұлақ)
+Heavy breathing
+76
+8:10
+Tostik unmoved
+— Мен ешкімдікі емеспін.
+БАЛА (терең)
+[ТЫНЫШТЫҚ]
+77
+8:14
+Montage: Tostik finding a hidden chest in dark water, the giant's eyes widening
+Ертегі бойынша батыр жауды жанын тауып жеңеді. Біз тек біреуін ғана білеміз: жер астынан Шойынқұлақ емес, Төстік шықты.
+НАРРАТОР
+Water, a crack, giant's roar cut to silence
+78
+8:25
+Giant eagle nest; Samruk chicks; huge bird lands, wings blotting out light
+Самұрық құс оны жоғары шығаруға келісті. Тек бір шартпен: жол бойы қарны ашпасын.
+НАРРАТОР
+Massive wingbeats, wind
+79
+8:33
+Flight upward through darkness; Tostik feeding the bird; meat runs out; he draws a knife toward his own leg — cut to black before contact
+Ет таусылды. Ал Төстік тоқтамады. [ҮЗІЛІС 2 сек]
+НАРРАТОР
+Wind, then [ТЫНЫШТЫҚ]
+80
+8:42
+Light breaks; they burst onto the steppe at dawn
+Ол өзінен кесіп берді. Ауырмады. Бұл ауыр болмас деп білген. Себебі ол өзі де — бір кездегі ет еді.
+НАРРАТОР
+Wind, dawn birds (real)
+8. САЛДАРЫ (8:50–9:50)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+81
+8:50
+The aul years later: yurts older, Kenzhekey with grey strands at temples, still waiting at door
+Жылдар өтті. Кенжекей күтті.
+НАРРАТОР
+Wind, felt flapping
+82
+8:57
+A rider approaches through heat haze; horse with strange tail
+Бір күні Шалқұйрық қайтып келді. Үстінде — Төстік.
+НАРРАТОР
+Real hooves, dogs start barking
+83
+9:03
+Dogs suddenly silent, lying flat
+Иттер тағы да үнсіз қалды.
+НАРРАТОР
+Barking cuts to [ТЫНЫШТЫҚ]
+84
+9:07
+Kenzhekey steps forward
+— Жүнді көрсет.
+ӘЙЕЛ (Кенжекей)
+Wind
+85
+9:10
+Tostik opens his palm: empty
+— Жоғалттым. Бірақ мен келдім ғой.
+БАЛА (терең, тым жылы)
+Low drone
+86
+9:15
+Kenzhekey looks at his leg: whole, unscarred, though he cut it
+Ол Самұрыққа кесіп берген аяғына қарады. Тыртық жоқ еді.
+НАРРАТОР
+Heartbeat
+87
+9:22
+Ernazar's old yurt: eight beds with eight figures, unchanged, eyes open, dust on them
+Ерназар мен кемпірі содан бері көрінбеді деседі. Сегіз ағасы сегіз төсекте жатыр еді. Әлі де.
+НАРРАТОР
+Eight breaths, out of sync
+88
+9:32
+ӘЖЕ (very old now) watching from far yurt, closing her door
+— Ертегі «мұратына жетті» деп бітеді. Кімнің мұраты екенін ешкім сұрамады.
+ӘЖЕ
+Door creak, latch
+89
+9:40
+Night: a cradle in Kenzhekey's yurt; it rocks; no one is beside it
+[ТЫНЫШТЫҚ]
+—
+One creak, then silence
+9. ШЫНДЫҒЫ (9:50–10:40)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+90
+9:50
+Documentary style: paper texture, old ink illustrations of a hero on horseback, slow parallax
+Енді — шындық. Ер Төстік — қазақ ертегілерінің ішіндегі ең ұзын, ең көне қиял-ғажайып шығармалардың бірі. Ол — жамандық емес, жақсылықтың батыры.
+НАРРАТОР (ашық, сабырлы)
+Low room tone, soft wind
+91
+10:00
+Map of Central Asia, Kazakh and Kyrgyz lands highlighted
+Бұл сюжет қырғыздарда да бар: «Эр Төштүк». Оны 1885 жылы Василий Радлов жазып алған.
+НАРРАТОР
+Paper rustle
+92
+10:09
+Illustration: woman, a horse brisket, a cradle
+Мал етінен немесе кереметпен туу — көптеген түркі аңыздарында кездесетін ғажайып туу мотиві. Ол батырдың ерекше тағдырын білдірген.
+НАРРАТОР
+Wind
+93
+10:19
+Illustration: a hole into the earth, a world tree with eagle at top, serpents at roots
+Жер астына түсу, Самұрық құсқа мініп қайту — көне түсінікте жер асты, жер үсті, көк әлемі бар. Батыр сол әлемдердің арасынан өтеді.
+НАРРАТОР
+Distant eagle cry (real)
+94
+10:31
+Return to the dark yurt image
+Біз бүгін сол ертегінің артындағы бір ғана сұрақты айттық. Ертегіде жауабы жоқ сұрақты.
+НАРРАТОР
+Drone returns faintly
+10. ФИНАЛ + CTA (10:40–11:00)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+95
+10:40
+Extreme close-up: baby in cradle, eyes open, not crying; a white tuft of horse hair on its lips
+Келесі жолы бала жыламаса, қуанба. [ҮЗІЛІС 2 сек] Оның тоқ екенін ғана біл.
+НАРРАТОР (сыбыр)
+Cradle creak, [ТЫНЫШТЫҚ]
+96
+10:48
+Black screen, channel name «ҮРЕЙ» in burned felt texture
+ҮРЕЙ арнасына тіркел. Сен қалай ойлайсың: жер астынан шыққан — Төстік пе, әлде басқа біреу ме? Пікірге жаз.
+НАРРАТОР
+Wind fades to silence
+97
+10:58
+Black
+[ТЫНЫШТЫҚ]
+—
+Single distant dog bark, cut off
+Дыбыс және ескерту
+Әуен мүлде жоқ. Тек жел, киіздің сықыры, тыныс, төмен дрон және тыныштық. Ит, жылқы, қой, бала және бүркіт дыбыстары нақты жазбалардан алынады.
+YouTube ережелері: зорлық көрсетілмейді. Күйік, пышақ және Самұрыққа ет кесу кадрдан тыс қалады.
+Бие төстігі, ыстық бидай және құдық эпизодтарының толық мәтіні табылған дереккөздерде жоқ. Жариялау алдында ертегінің кітап нұсқасымен салыстырыңыз.
+Дереккөздер
+qazaqculture.com — Ер Төстік
+Wikipedia — Er Töshtük
+Wikisource — Қазақ халық ертегілері
+Караван — Ер Төстік туралы
+","complete":true},"frame":{"slug":"6d2a2b1f-302d-486c-a0ea-f767f14e5e24","url":"https://claude.ai/artifact/EUr9AYgcoV4fQXMoWBJ7Zd","artifactUrl":"https://claude.ai/artifact/EUr9AYgcoV4fQXMoWBJ7Zd"}}
+This doc takes suggestions. Rewording what is already here ("tighten", "improve", "review", "clean up", "this is clunky") → lay the changes in the doc as suggestions: guide( items = ["topic.index", "topic.suggestions"] ) first. Small fixes met on the way (a typo) go in as suggestions with them. The same when asked to suggest, propose or mark up, when the person wants to look before it goes in, and for a question that invites changes ("Any suggestions?", "What would you change?"): suggestions in the doc on this reply, not a list in chat and not comments. An ask for only an exact fix (a typo, a stated fact), new content, a delete or a move → save the edit as usual; the same in a doc you made in this chat, for a rewrite of the whole doc, when told to edit directly, and on an unattended run. While the person is in Suggesting mode, lay it as a suggestion. The person tells you in chat to go ahead with suggestions you laid on an earlier reply ("go ahead", "do the second one") → accept the ones they mean, one call each (topic.suggestions), rather than write the change again. Any other question about the doc → answer in chat.

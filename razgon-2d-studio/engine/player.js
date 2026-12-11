@@ -18,7 +18,8 @@ async function loadFonts() {
   for (const sub of ['cyrillic', 'cyrillic-ext', 'latin']) {
     F.push(['PT Serif', '400', `pt-serif/files/pt-serif-${sub}-400-normal.woff2`], ['PT Serif', '700', `pt-serif/files/pt-serif-${sub}-700-normal.woff2`],
       ['PT Serif', '400', `pt-serif/files/pt-serif-${sub}-400-italic.woff2`, 'italic'], ['PT Serif', '700', `pt-serif/files/pt-serif-${sub}-700-italic.woff2`, 'italic'],
-      ['Rubik', '900', `rubik/files/rubik-${sub}-900-normal.woff2`], ['Rubik', '700', `rubik/files/rubik-${sub}-700-normal.woff2`]);
+      ['Rubik', '900', `rubik/files/rubik-${sub}-900-normal.woff2`], ['Rubik', '700', `rubik/files/rubik-${sub}-700-normal.woff2`],
+      ['EB Garamond', '400', `eb-garamond/files/eb-garamond-${sub}-400-normal.woff2`], ['EB Garamond', '500', `eb-garamond/files/eb-garamond-${sub}-500-normal.woff2`]);
   }
   const UR = { 'cyrillic-ext': 'U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F', 'cyrillic': 'U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116', 'latin': 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD' };
   for (const [fam, w, file, style] of F) { const sub = (file.match(/-(cyrillic-ext|cyrillic|latin)-\d/) || [])[1]; try { const ff = new FontFace(fam, `url(/node_modules/@fontsource/${file})`, { weight: w, style: style || 'normal', ...(sub && fam !== 'Fredoka' && fam !== 'Nunito' && fam !== 'Playfair Display' ? { unicodeRange: UR[sub] } : {}) }); await ff.load(); document.fonts.add(ff); } catch (e) { console.log('font missing', fam, w); } }

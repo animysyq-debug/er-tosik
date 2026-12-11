@@ -1,0 +1,8759 @@
+{
+"duration": 628.441,
+"shots": [
+{
+"id": "s001",
+"start": 0.0,
+"end": 0.848,
+"row": 1,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "EWS",
+"move": "creep",
+"foc": "body",
+"snowCover": 0.3,
+"mode": "petro"
+}
+},
+{
+"id": "s002",
+"start": 0.848,
+"end": 1.696,
+"row": 1,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "WS",
+"move": "push",
+"ang": "high",
+"snowCover": 0.3,
+"dx": -200,
+"mode": "petro"
+}
+},
+{
+"id": "s003",
+"start": 1.696,
+"end": 2.7,
+"row": 1,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 5,
+"seed": 3,
+"move": "panL",
+"mode": "petro"
+}
+},
+{
+"id": "s004",
+"start": 2.7,
+"end": 3.47,
+"row": 1,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "FS",
+"move": "orbitL",
+"snowCover": 0.3,
+"f": -1,
+"mode": "petro"
+}
+},
+{
+"id": "s005",
+"start": 3.47,
+"end": 4.24,
+"row": 1,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "MS",
+"move": "tiltU",
+"foc": "body",
+"snowCover": 0.3,
+"mode": "petro",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s006",
+"start": 4.24,
+"end": 5.02,
+"row": 2,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "sitter",
+"fr": "MWS",
+"move": "push",
+"ang": "low",
+"snowCover": 0.5
+}
+},
+{
+"id": "s007",
+"start": 5.02,
+"end": 5.9,
+"row": 2,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 4,
+"seed": 11,
+"size": 0.9
+}
+},
+{
+"id": "s008",
+"start": 5.9,
+"end": 6.685,
+"row": 2,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "sitter",
+"fr": "FS",
+"move": "crane",
+"foc": "body",
+"yaw": -0.6
+}
+},
+{
+"id": "s009",
+"start": 6.685,
+"end": 7.47,
+"row": 2,
+"params": {
+"tpl": "holes",
+"v": "sky",
+"n": 3,
+"seed": 12,
+"size": 1.2,
+"move": "push"
+}
+},
+{
+"id": "s010",
+"start": 7.47,
+"end": 8.255,
+"row": 2,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "tree",
+"act": "sitter",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"yaw": 0.9
+}
+},
+{
+"id": "s011",
+"start": 8.255,
+"end": 9.04,
+"row": 2,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "sitter",
+"fr": "EWS",
+"move": "creep",
+"ang": "high",
+"snowCover": 0.5,
+"seed": 20,
+"foc": "body"
+}
+},
+{
+"id": "s012",
+"start": 9.040000000000001,
+"end": 9.82,
+"row": 3,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "whiteout",
+"yaw": 0.9,
+"lit": 0.35,
+"smile": 1,
+"frost": 1,
+"snowFace": 1,
+"noBlink": true,
+"dark": 0.15
+}
+},
+{
+"id": "s013",
+"start": 9.82,
+"end": 10.63,
+"row": 3,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw0": 1,
+"yaw1": 0.7,
+"lit": 0.25,
+"smile": 1,
+"frost": 1,
+"snowFace": 1
+}
+},
+{
+"id": "s014",
+"start": 10.63,
+"end": 11.44,
+"row": 3,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 1,
+"size": 2.2,
+"seed": 14
+}
+},
+{
+"id": "s015",
+"start": 11.440000000000001,
+"end": 12.22,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 9,
+"seed": 21,
+"move": "panR"
+}
+},
+{
+"id": "s016",
+"start": 12.22,
+"end": 12.88,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 3,
+"seed": 22,
+"size": 1.1,
+"red": 0.5,
+"redAt": 0.25
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s017",
+"start": 12.88,
+"end": 13.84,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 12,
+"seed": 23,
+"size": 0.6,
+"move": "pull"
+}
+},
+{
+"id": "s018",
+"start": 13.84,
+"end": 14.56,
+"row": 4,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "push"
+}
+},
+{
+"id": "s019",
+"start": 14.56,
+"end": 15.5,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "fingers",
+"n": 4,
+"seed": 24
+}
+},
+{
+"id": "s020",
+"start": 15.5,
+"end": 16.26,
+"row": 4,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "white",
+"act": "aldarStop",
+"fr": "FS",
+"move": "pushHard",
+"foc": "body",
+"eyes": 1
+}
+},
+{
+"id": "s021",
+"start": 16.26,
+"end": 16.76,
+"row": 4,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "emptyRoad",
+"fr": "EWS",
+"move": "panL"
+}
+},
+{
+"id": "s022",
+"start": 16.76,
+"end": 17.516,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 4,
+"seed": 25,
+"whisper": 1
+}
+},
+{
+"id": "s023",
+"start": 17.516,
+"end": 18.272,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "sky",
+"n": 6,
+"seed": 26,
+"size": 0.7,
+"move": "tiltD"
+}
+},
+{
+"id": "s024",
+"start": 18.272,
+"end": 18.86,
+"row": 4,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "sitter",
+"fr": "CU",
+"move": "push",
+"foc": "head",
+"yaw": 0.2,
+"lit": 0.05
+}
+},
+{
+"id": "s025",
+"start": 18.86,
+"end": 19.7,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 11,
+"seed": 160,
+"move": "crane",
+"size": 0.85
+}
+},
+{
+"id": "s026",
+"start": 19.7,
+"end": 20.54,
+"row": 4,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 5,
+"seed": 167,
+"size": 0.94,
+"red": 0.5,
+"redAt": 0.25,
+"move": "creep"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s027",
+"start": 20.54,
+"end": 21.32,
+"row": 5,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "aldarFar",
+"fr": "EWS",
+"move": "creep",
+"storm": 1.3
+}
+},
+{
+"id": "s028",
+"start": 21.32,
+"end": 22.06,
+"row": 5,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarWalk",
+"fr": "FS",
+"move": "panR",
+"sing": 1,
+"lit": 0.05
+}
+},
+{
+"id": "s029",
+"start": 22.06,
+"end": 22.74,
+"row": 5,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "dark",
+"yaw": 0.2,
+"lit": 0.2,
+"smile": 1,
+"sing": 1,
+"flicker": 1
+}
+},
+{
+"id": "s030",
+"start": 22.74,
+"end": 23.34,
+"row": 5,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 6,
+"seed": 31,
+"stagger": 0.08
+}
+},
+{
+"id": "s031",
+"start": 23.34,
+"end": 23.9,
+"row": 5,
+"params": {
+"tpl": "scare",
+"v": "eyes",
+"n": 30,
+"red": 0
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s032",
+"start": 23.9,
+"end": 24.71,
+"row": 5,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТАМА",
+"#FF3D2A",
+150
+]
+],
+"tmode": "slam",
+"c0": "#2a3248",
+"c1": "#05070c",
+"glitch": 0.6
+}
+},
+{
+"id": "s033",
+"start": 24.71,
+"end": 25.52,
+"row": 5,
+"params": {
+"tpl": "scare",
+"v": "claws",
+"red": 0.9
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s034",
+"start": 25.52,
+"end": 26.33,
+"row": 5,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "aldarFar",
+"fr": "MS",
+"move": "tiltU",
+"storm": 1.3,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s035",
+"start": 26.33,
+"end": 27.14,
+"row": 5,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarWalk",
+"fr": "MWS",
+"move": "crane",
+"sing": 1,
+"lit": 0.05,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s036",
+"start": 27.14,
+"end": 27.95,
+"row": 5,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.2,
+"lit": 0.2,
+"smile": 1,
+"sing": 1,
+"flicker": 1,
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s037",
+"start": 27.95,
+"end": 28.76,
+"row": 5,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 8,
+"seed": 230,
+"stagger": 0.08,
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s038",
+"start": 28.759999999999998,
+"end": 29.606,
+"row": 6,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "aldarWalk",
+"fr": "WS",
+"move": "panL",
+"f": -1,
+"sing": 1
+}
+},
+{
+"id": "s039",
+"start": 29.606,
+"end": 30.452,
+"row": 6,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 7,
+"seed": 41,
+"size": 0.7,
+"move": "panL"
+}
+},
+{
+"id": "s040",
+"start": 30.452,
+"end": 31.16,
+"row": 6,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "tree",
+"act": "aldarWalk",
+"fr": "MS",
+"move": "handheld",
+"foc": "head",
+"sing": 1,
+"yaw": 0.5
+}
+},
+{
+"id": "s041",
+"start": 31.16,
+"end": 32.08,
+"row": 6,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "skulls",
+"yaw0": -0.6,
+"yaw1": 0,
+"lit": 0.4,
+"smile": 1,
+"sing": 1,
+"eyes": "red",
+"red": 0.6,
+"redAt": 0.6
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s042",
+"start": 32.08,
+"end": 32.99,
+"row": 6,
+"params": {
+"tpl": "scare",
+"v": "demon",
+"hitAt": 0.05
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s043",
+"start": 32.99,
+"end": 34.02,
+"row": 7,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "red",
+"act": "aldarArms",
+"fr": "FS",
+"move": "pull",
+"eyes": 1,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s044",
+"start": 34.02,
+"end": 35.02,
+"row": 7,
+"params": {
+"tpl": "title",
+"sub": "ҮРЕЙ",
+"hitAt": 0.12,
+"nocap": 1
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s045",
+"start": 35.02,
+"end": 35.79,
+"row": 7,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "crowdLaugh",
+"fr": "WS",
+"move": "push",
+"so": {
+"laugh": 1
+},
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s046",
+"start": 35.79,
+"end": 36.3,
+"row": 7,
+"params": {
+"tpl": "feastDetail",
+"v": "laughFaces",
+"move": "pull",
+"mode": "engr"
+}
+},
+{
+"id": "s047",
+"start": 36.3,
+"end": 37.08,
+"row": 7,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 1,
+"size": 2.6,
+"seed": 71,
+"move": "pushHard"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s048",
+"start": 37.08,
+"end": 37.96,
+"row": 7,
+"params": {
+"tpl": "scare",
+"v": "coatOpen",
+"hitAt": 0.15
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s049",
+"start": 37.96,
+"end": 38.66,
+"row": 7,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 3,
+"seed": 72,
+"whisper": 1,
+"lunge": 0.3,
+"scream": 1
+}
+},
+{
+"id": "s050",
+"start": 38.66,
+"end": 39.445,
+"row": 7,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "red",
+"act": "aldarArms",
+"fr": "MWS",
+"move": "orbitL",
+"eyes": 1,
+"mode": "engr",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s051",
+"start": 39.445,
+"end": 40.23,
+"row": 7,
+"params": {
+"tpl": "title",
+"sub": "ҮРЕЙ",
+"hitAt": 0.12,
+"nocap": 1,
+"seed": 20,
+"ang": "high",
+"move": "creep"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s052",
+"start": 40.23,
+"end": 41.015,
+"row": 7,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "crowdLaugh",
+"fr": "FS",
+"move": "creep",
+"so": {
+"laugh": 1
+},
+"mode": "engr",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s053",
+"start": 41.015,
+"end": 41.8,
+"row": 7,
+"params": {
+"tpl": "feastDetail",
+"v": "laughFaces",
+"move": "orbitL",
+"mode": "engr",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s054",
+"start": 41.800000000000004,
+"end": 42.609,
+"row": 8,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "crowdLaugh",
+"fr": "EWS",
+"move": "crane",
+"so": {
+"laugh": 1
+}
+},
+"in": {
+"type": "dip",
+"dur": 0.5
+}
+},
+{
+"id": "s055",
+"start": 42.609,
+"end": 43.14,
+"row": 8,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "tiltD"
+}
+},
+{
+"id": "s056",
+"start": 43.14,
+"end": 43.9,
+"row": 8,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "WS",
+"move": "panR",
+"laugh": 1
+}
+},
+{
+"id": "s057",
+"start": 43.9,
+"end": 44.62,
+"row": 8,
+"params": {
+"tpl": "feastDetail",
+"v": "kese"
+}
+},
+{
+"id": "s058",
+"start": 44.62,
+"end": 45.33,
+"row": 8,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "crowdLaugh",
+"fr": "MS",
+"move": "push",
+"so": {
+"laugh": 1
+},
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s059",
+"start": 45.33,
+"end": 46.04,
+"row": 8,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "panL",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s060",
+"start": 46.04,
+"end": 46.75,
+"row": 8,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "FS",
+"move": "crane",
+"laugh": 1,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s061",
+"start": 46.75,
+"end": 47.46,
+"row": 8,
+"params": {
+"tpl": "feastDetail",
+"v": "kese",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+}
+},
+{
+"id": "s062",
+"start": 47.46,
+"end": 48.22,
+"row": 9,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s063",
+"start": 48.22,
+"end": 49.06,
+"row": 9,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "feast",
+"yaw": 0.4,
+"lit": 0.9,
+"smile": 0.6,
+"flush": 1,
+"key": "#FFB060",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s064",
+"start": 49.06,
+"end": 49.64,
+"row": 9,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "panL",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s065",
+"start": 49.64,
+"end": 50.22,
+"row": 9,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "MWS",
+"move": "orbitR",
+"ang": "low",
+"foc": "hand",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s066",
+"start": 50.22,
+"end": 51.05,
+"row": 9,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "MCU",
+"move": "creep",
+"foc": "head",
+"seed": 20,
+"ang": "high",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s067",
+"start": 51.05,
+"end": 52.02,
+"row": 9,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "feast",
+"yaw": -0.4,
+"lit": 0.9,
+"smile": 0.6,
+"flush": 1,
+"key": "#FFB060",
+"seed": 20,
+"move": "creep",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s068",
+"start": 52.02,
+"end": 53.04,
+"row": 9,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "orbitR",
+"seed": 20,
+"ang": "high",
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s069",
+"start": 53.04,
+"end": 53.54,
+"row": 9,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "EWS",
+"move": "handheld",
+"ang": "high",
+"foc": "hand",
+"seed": 20,
+"spk": [
+"sary",
+47.58,
+53.66
+]
+}
+},
+{
+"id": "s070",
+"start": 53.54,
+"end": 54.26,
+"row": 10,
+"params": {
+"tpl": "feastDetail",
+"v": "laughFaces"
+}
+},
+{
+"id": "s071",
+"start": 54.26,
+"end": 55.0,
+"row": 10,
+"params": {
+"tpl": "feastDetail",
+"v": "eyesGlint",
+"move": "panR"
+}
+},
+{
+"id": "s072",
+"start": 55.0,
+"end": 55.62,
+"row": 10,
+"params": {
+"tpl": "feastDetail",
+"v": "ajeCorner",
+"move": "push"
+}
+},
+{
+"id": "s073",
+"start": 55.62,
+"end": 56.44,
+"row": 10,
+"params": {
+"tpl": "face",
+"who": "aje",
+"fr": "CU",
+"set": "feast",
+"yaw": -0.4,
+"lit": 0.6,
+"key": "#FFB060",
+"look": [
+-0.6,
+0
+],
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s074",
+"start": 56.44,
+"end": 57.15,
+"row": 10,
+"params": {
+"tpl": "feastDetail",
+"v": "laughFaces",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s075",
+"start": 57.15,
+"end": 57.96,
+"row": 10,
+"params": {
+"tpl": "feastDetail",
+"v": "eyesGlint",
+"move": "crane",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s076",
+"start": 57.96,
+"end": 58.54,
+"row": 11,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeDoor",
+"fr": "FS",
+"move": "push",
+"so": {
+"night": 0,
+"fire": 0.4,
+"door": true,
+"doorX": 0.3
+},
+"mode": "engr",
+"spk": [
+"wife",
+58.08,
+62.64
+]
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s077",
+"start": 58.54,
+"end": 59.3,
+"row": 11,
+"params": {
+"tpl": "face",
+"who": "wife",
+"fr": "CU",
+"set": "home",
+"yaw": 0.4,
+"lit": 0.6,
+"key": "#e8dcc0",
+"fear": 0.4,
+"mode": "engr",
+"spk": [
+"wife",
+58.08,
+62.64
+]
+}
+},
+{
+"id": "s078",
+"start": 59.3,
+"end": 60.0,
+"row": 11,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "emptyRoad",
+"fr": "EWS",
+"move": "tiltD",
+"storm": 1.4,
+"mode": "engr",
+"spk": [
+"wife",
+58.08,
+62.64
+]
+}
+},
+{
+"id": "s079",
+"start": 60.0,
+"end": 60.7,
+"row": 11,
+"params": {
+"tpl": "face",
+"who": "wife",
+"fr": "MCU",
+"set": "home",
+"yaw0": 0.6,
+"yaw1": 0,
+"lit": 0.55,
+"key": "#e8dcc0",
+"mode": "engr",
+"spk": [
+"wife",
+58.08,
+62.64
+]
+}
+},
+{
+"id": "s080",
+"start": 60.7,
+"end": 61.7,
+"row": 11,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeDoor",
+"fr": "MWS",
+"move": "creep",
+"so": {
+"night": 0,
+"fire": 0.4,
+"door": true,
+"doorX": 0.3
+},
+"mode": "engr",
+"seed": 20,
+"foc": "body",
+"ang": "high",
+"spk": [
+"wife",
+58.08,
+62.64
+]
+}
+},
+{
+"id": "s081",
+"start": 61.7,
+"end": 62.64,
+"row": 11,
+"params": {
+"tpl": "face",
+"who": "wife",
+"fr": "ECU",
+"set": "home",
+"yaw": -0.4,
+"lit": 0.6,
+"key": "#e8dcc0",
+"fear": 0.4,
+"mode": "engr",
+"seed": 20,
+"move": "creep",
+"spk": [
+"wife",
+58.08,
+62.64
+]
+}
+},
+{
+"id": "s082",
+"start": 62.64,
+"end": 63.46,
+"row": 12,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "MWS",
+"move": "pull",
+"stand": 1,
+"laugh": 1,
+"dx": 100
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s083",
+"start": 63.46,
+"end": 64.04,
+"row": 12,
+"params": {
+"tpl": "feastDetail",
+"v": "kese",
+"move": "crash"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": -1
+}
+},
+{
+"id": "s084",
+"start": 64.04,
+"end": 64.84,
+"row": 12,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "FS",
+"move": "panL",
+"stand": 1,
+"laugh": 1,
+"f": -1
+}
+},
+{
+"id": "s085",
+"start": 64.84,
+"end": 65.4,
+"row": 12,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "feastFur",
+"fr": "EWS",
+"move": "orbitL",
+"stand": 1,
+"laugh": 1,
+"dx": 100,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s086",
+"start": 65.4,
+"end": 66.26,
+"row": 12,
+"params": {
+"tpl": "feastDetail",
+"v": "kese",
+"move": "push",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s087",
+"start": 66.25999999999999,
+"end": 68.1,
+"row": 13,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "ajeGrab",
+"fr": "MWS",
+"move": "push",
+"foc": "hand",
+"spk": [
+"aje",
+66.38,
+74.02
+]
+}
+},
+{
+"id": "s088",
+"start": 68.1,
+"end": 70.46,
+"row": 13,
+"params": {
+"tpl": "hands",
+"v": "grabSleeve",
+"set": "feast",
+"key": "#FFB060",
+"spk": [
+"aje",
+66.38,
+74.02
+]
+}
+},
+{
+"id": "s089",
+"start": 70.46,
+"end": 72.24,
+"row": 13,
+"params": {
+"tpl": "face",
+"who": "aje",
+"fr": "ECU",
+"set": "feast",
+"yaw": 0.3,
+"lit": 0.7,
+"key": "#FFB060",
+"spk": [
+"aje",
+66.38,
+74.02
+]
+}
+},
+{
+"id": "s090",
+"start": 72.24,
+"end": 73.58,
+"row": 13,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "ajeGrab",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"spk": [
+"aje",
+66.38,
+74.02
+]
+}
+},
+{
+"id": "s091",
+"start": 73.58,
+"end": 75.42,
+"row": 13,
+"params": {
+"tpl": "face",
+"who": "aje",
+"fr": "CU",
+"set": "feast",
+"yaw0": 0.5,
+"yaw1": 0.1,
+"lit": 0.6,
+"key": "#FFB060",
+"flicker": 0.6,
+"spk": [
+"aje",
+66.38,
+74.02
+]
+}
+},
+{
+"id": "s092",
+"start": 75.42,
+"end": 76.42,
+"row": 13,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "ajeGrab",
+"fr": "EWS",
+"move": "creep",
+"foc": "hand",
+"seed": 20,
+"ang": "high",
+"spk": [
+"aje",
+66.38,
+74.02
+]
+}
+},
+{
+"id": "s093",
+"start": 76.42,
+"end": 78.18,
+"row": 14,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "feast",
+"yaw": -0.5,
+"lit": 0.8,
+"smile": 0.5,
+"key": "#FFB060",
+"coat": "fur",
+"spk": [
+"sary",
+76.54,
+80.62
+]
+}
+},
+{
+"id": "s094",
+"start": 78.18,
+"end": 79.72,
+"row": 14,
+"params": {
+"tpl": "hands",
+"v": "sleevePull",
+"set": "feast",
+"key": "#FFB060",
+"spk": [
+"sary",
+76.54,
+80.62
+]
+}
+},
+{
+"id": "s095",
+"start": 79.72,
+"end": 81.577,
+"row": 14,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "saryMount",
+"fr": "WS",
+"move": "panR",
+"spk": [
+"sary",
+76.54,
+80.62
+]
+}
+},
+{
+"id": "s096",
+"start": 81.577,
+"end": 83.433,
+"row": 14,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "saryMount",
+"fr": "MS",
+"move": "push",
+"foc": "horseHead",
+"spk": [
+"sary",
+76.54,
+80.62
+]
+}
+},
+{
+"id": "s097",
+"start": 83.433,
+"end": 85.29,
+"row": 14,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "feast",
+"yaw": 0.5,
+"lit": 0.8,
+"smile": 0.5,
+"key": "#FFB060",
+"coat": "fur",
+"seed": 20,
+"move": "creep",
+"spk": [
+"sary",
+76.54,
+80.62
+]
+}
+},
+{
+"id": "s098",
+"start": 85.28999999999999,
+"end": 87.12,
+"row": 15,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "saryRide",
+"fr": "EWS",
+"move": "pull",
+"speed": 110,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s099",
+"start": 87.12,
+"end": 89.16,
+"row": 15,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "aul",
+"act": "saryRide",
+"fr": "WS",
+"move": "panR",
+"speed": 80,
+"mode": "petro"
+}
+},
+{
+"id": "s100",
+"start": 89.16,
+"end": 90.8,
+"row": 16,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "dogRun",
+"fr": "WS",
+"move": "panR",
+"f": 1
+}
+},
+{
+"id": "s101",
+"start": 90.8,
+"end": 92.405,
+"row": 16,
+"params": {
+"tpl": "scene",
+"set": "yurtExt",
+"act": "dogRun",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"f": 1
+}
+},
+{
+"id": "s102",
+"start": 92.405,
+"end": 94.01,
+"row": 16,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "saryRide",
+"fr": "MWS",
+"move": "handheld",
+"ang": "low",
+"speed": 90,
+"dx": 300
+}
+},
+{
+"id": "s103",
+"start": 94.00999999999999,
+"end": 95.91,
+"row": 17,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "dogRun",
+"fr": "MS",
+"move": "crash",
+"foc": "head",
+"stop": 1,
+"stopAt": 0.1
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": -1
+}
+},
+{
+"id": "s104",
+"start": 95.91,
+"end": 98.26,
+"row": 18,
+"params": {
+"tpl": "cradle",
+"cry": 1,
+"mother": 1
+}
+},
+{
+"id": "s105",
+"start": 98.26,
+"end": 99.88,
+"row": 18,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeWait",
+"fr": "WS",
+"move": "push",
+"so": {
+"night": 1,
+"fire": 0.5,
+"cradle": true,
+"cry": 1,
+"doorWind": 1
+}
+}
+},
+{
+"id": "s106",
+"start": 99.88,
+"end": 102.01,
+"row": 18,
+"params": {
+"tpl": "cradle",
+"cry": 1,
+"big": 1,
+"move": "crash"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s107",
+"start": 102.00999999999999,
+"end": 103.6,
+"row": 19,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryRide",
+"fr": "EWS",
+"move": "creep",
+"speed": 40,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s108",
+"start": 103.6,
+"end": 105.26,
+"row": 19,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "dogRun",
+"fr": "FS",
+"move": "pull",
+"foc": "body",
+"stop": 1,
+"stopAt": 0,
+"mode": "petro"
+}
+},
+{
+"id": "s109",
+"start": 105.26,
+"end": 106.63,
+"row": 19,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryRide",
+"fr": "FS",
+"move": "pull",
+"foc": "body",
+"f": -1,
+"ang": "high",
+"mode": "petro"
+}
+},
+{
+"id": "s110",
+"start": 106.63,
+"end": 108.0,
+"row": 19,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "saryRide",
+"fr": "WS",
+"move": "push",
+"dx": -200,
+"mode": "petro"
+}
+},
+{
+"id": "s111",
+"start": 108.0,
+"end": 109.86,
+"row": 20,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryRide",
+"fr": "WS",
+"move": "shake",
+"storm": 2,
+"headUp": -0.6,
+"shake": 12,
+"mode": "petro"
+},
+"in": {
+"type": "whip",
+"dur": 0.5
+}
+},
+{
+"id": "s112",
+"start": 109.86,
+"end": 112.16,
+"row": 20,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "saryRide",
+"fr": "MS",
+"move": "handheld",
+"storm": 1.8,
+"foc": "horseHead",
+"headUp": -0.7,
+"mode": "petro"
+}
+},
+{
+"id": "s113",
+"start": 112.16,
+"end": 114.04,
+"row": 20,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "emptyRoad",
+"fr": "EWS",
+"move": "tiltU",
+"storm": 2,
+"mode": "petro"
+}
+},
+{
+"id": "s114",
+"start": 114.03999999999999,
+"end": 116.18,
+"row": 21,
+"params": {
+"tpl": "hands",
+"v": "reins",
+"set": "bliz",
+"sv": "whiteout"
+}
+},
+{
+"id": "s115",
+"start": 116.18,
+"end": 118.08,
+"row": 21,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "whiteout",
+"yaw": 0.6,
+"lit": 0.5,
+"frost": 0.5,
+"coat": "fur",
+"breath": 1,
+"fear": 0.5
+}
+},
+{
+"id": "s116",
+"start": 118.08,
+"end": 119.7,
+"row": 22,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "drifts",
+"act": "horseStop",
+"fr": "MWS",
+"move": "crash",
+"foc": "horseHead"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s117",
+"start": 119.7,
+"end": 121.06,
+"row": 22,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "horseStop",
+"fr": "WS",
+"move": "hold",
+"storm": 1.5
+}
+},
+{
+"id": "s118",
+"start": 121.06,
+"end": 122.42,
+"row": 23,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "ravine",
+"yaw0": 0.7,
+"yaw1": -0.2,
+"lit": 0.5,
+"frost": 0.6,
+"breath": 1,
+"fear": 0.6
+}
+},
+{
+"id": "s119",
+"start": 122.42,
+"end": 123.98,
+"row": 23,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.3,
+"lit": 0.45,
+"frost": 0.6,
+"look": [
+-1,
+0
+]
+}
+},
+{
+"id": "s120",
+"start": 123.97999999999999,
+"end": 125.67,
+"row": 24,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "emptyRoad",
+"fr": "WS",
+"move": "creep",
+"storm": 1.6,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s121",
+"start": 125.67,
+"end": 126.76,
+"row": 24,
+"params": {
+"tpl": "holes",
+"v": "sky",
+"n": 2,
+"seed": 241,
+"size": 1.6,
+"move": "creep",
+"mode": "petro"
+}
+},
+{
+"id": "s122",
+"start": 126.76,
+"end": 128.6,
+"row": 24,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "emptyRoad",
+"fr": "FS",
+"move": "push",
+"storm": 1.2,
+"lx": 0.7,
+"mode": "petro"
+}
+},
+{
+"id": "s123",
+"start": 128.6,
+"end": 130.44,
+"row": 24,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "horseStop",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"mode": "petro"
+}
+},
+{
+"id": "s124",
+"start": 130.44,
+"end": 132.28,
+"row": 24,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "lantern",
+"yaw": 0.3,
+"lit": 0.4,
+"frost": 0.7,
+"breath": 1,
+"fear": 0.8,
+"coat": "fur"
+}
+},
+{
+"id": "s125",
+"start": 132.28,
+"end": 134.12,
+"row": 24,
+"params": {
+"tpl": "hands",
+"v": "mittStiff",
+"set": "bliz",
+"sv": "whiteout",
+"move": "creep",
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s126",
+"start": 134.12,
+"end": 136.06,
+"row": 25,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "drifts",
+"yaw": 0,
+"lit": 0.5,
+"frost": 0.7,
+"fear": 1,
+"breath": 1,
+"coat": "fur",
+"kick": 0.05,
+"spk": [
+"sary",
+134.24,
+135.22
+]
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s127",
+"start": 136.06,
+"end": 138.0,
+"row": 25,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "horseStop",
+"fr": "FS",
+"move": "pushHard",
+"rear": 1,
+"spk": [
+"sary",
+134.24,
+135.22
+]
+}
+},
+{
+"id": "s128",
+"start": 138.0,
+"end": 139.54,
+"row": 26,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarEmerge",
+"fr": "WS",
+"move": "creep",
+"f": -1,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s129",
+"start": 139.54,
+"end": 140.62,
+"row": 26,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarEmerge",
+"fr": "FS",
+"move": "push",
+"f": -1,
+"dx": 200,
+"mode": "petro"
+}
+},
+{
+"id": "s130",
+"start": 140.62,
+"end": 142.64,
+"row": 27,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "aldarWalk",
+"fr": "MWS",
+"move": "panL",
+"f": -1,
+"sing": 0.5
+}
+},
+{
+"id": "s131",
+"start": 142.64,
+"end": 144.84,
+"row": 27,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 8,
+"seed": 271,
+"move": "panR"
+}
+},
+{
+"id": "s132",
+"start": 144.84,
+"end": 146.72,
+"row": 27,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 6,
+"seed": 272,
+"size": 0.9
+}
+},
+{
+"id": "s133",
+"start": 146.72,
+"end": 148.7,
+"row": 28,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "whiteout",
+"yaw0": -0.7,
+"yaw1": 0,
+"lit": 0.7,
+"key": "#d8e4ff",
+"smile": 0.6,
+"snowFace": 1
+}
+},
+{
+"id": "s134",
+"start": 148.7,
+"end": 150.63,
+"row": 28,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "dark",
+"yaw": 0.1,
+"lit": 0.6,
+"smile": 0.5,
+"snowFace": 1,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s135",
+"start": 150.63,
+"end": 152.5,
+"row": 28,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": -0.4,
+"lit": 0.5,
+"snowFace": 1,
+"coat": "rags"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s136",
+"start": 152.5,
+"end": 154.12,
+"row": 29,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "whiteout",
+"yaw": 0.6,
+"lit": 0.7,
+"snowFace": 1,
+"smile": 0.7,
+"noBlink": true
+}
+},
+{
+"id": "s137",
+"start": 154.12,
+"end": 156.28,
+"row": 29,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "lake",
+"yaw": 0.6,
+"lit": 0.75,
+"snowFace": 1,
+"frost": 1,
+"noBlink": true
+}
+},
+{
+"id": "s138",
+"start": 156.28,
+"end": 158.08,
+"row": 30,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "moon",
+"yaw": 0.3,
+"lit": 0.6,
+"smile": 1,
+"sing": 1,
+"snowFace": 1,
+"breath": 0
+}
+},
+{
+"id": "s139",
+"start": 158.08,
+"end": 159.44,
+"row": 30,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarWalk",
+"fr": "FS",
+"move": "panR",
+"f": -1,
+"sing": 1,
+"foc": "head"
+}
+},
+{
+"id": "s140",
+"start": 159.44,
+"end": 161.84,
+"row": 30,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "duoRide",
+"fr": "WS",
+"move": "push",
+"sing": 1,
+"gait": "walk"
+}
+},
+{
+"id": "s141",
+"start": 161.84,
+"end": 163.88,
+"row": 31,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "drifts",
+"act": "duoRide",
+"fr": "WS",
+"move": "panR",
+"gait": "trot",
+"speed": 120,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s142",
+"start": 163.88,
+"end": 166.06,
+"row": 31,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "duoRide",
+"fr": "MWS",
+"move": "handheld",
+"gait": "trot",
+"foc": "horseHead",
+"mode": "petro"
+}
+},
+{
+"id": "s143",
+"start": 166.06,
+"end": 167.9,
+"row": 31,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "duoRide",
+"fr": "FS",
+"move": "orbitR",
+"gait": "trot",
+"foc": "body",
+"ang": "low",
+"mode": "petro"
+}
+},
+{
+"id": "s144",
+"start": 167.9,
+"end": 169.98,
+"row": 32,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "duoRide",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"aldarLook": 0.9,
+"spk": [
+"aldar",
+168.02,
+170.6
+]
+}
+},
+{
+"id": "s145",
+"start": 169.98,
+"end": 171.64,
+"row": 32,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "moon",
+"yaw0": 0.2,
+"yaw1": -0.8,
+"lit": 0.6,
+"smile": 1,
+"seed": 20,
+"yaw": -0.3,
+"move": "creep",
+"spk": [
+"aldar",
+168.02,
+170.6
+]
+}
+},
+{
+"id": "s146",
+"start": 171.64,
+"end": 173.22,
+"row": 33,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "drifts",
+"yaw": 0.2,
+"lit": 0.4,
+"frost": 0.8,
+"fear": 1,
+"breath": 1,
+"noBlink": true,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s147",
+"start": 173.22,
+"end": 175.24,
+"row": 33,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "ravine",
+"yaw": -0.2,
+"lit": 0.4,
+"frost": 0.8,
+"fear": 1,
+"look": [
+0.8,
+0
+],
+"mode": "engr"
+}
+},
+{
+"id": "s148",
+"start": 175.24,
+"end": 176.98,
+"row": 33,
+"params": {
+"tpl": "hands",
+"v": "reins",
+"set": "bliz",
+"sv": "ravine",
+"tremble": 8,
+"mode": "engr"
+}
+},
+{
+"id": "s149",
+"start": 176.98,
+"end": 178.58,
+"row": 33,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeDoor",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"so": {
+"night": 0,
+"fire": 0.4,
+"doorX": 0.3
+},
+"mode": "engr"
+}
+},
+{
+"id": "s150",
+"start": 178.58,
+"end": 180.28,
+"row": 33,
+"params": {
+"tpl": "face",
+"who": "wife",
+"fr": "ECUm",
+"set": "home",
+"yaw": -0.1,
+"lit": 0.6,
+"key": "#e8dcc0",
+"mode": "engr",
+"seed": 33,
+"move": "crane"
+}
+},
+{
+"id": "s151",
+"start": 180.28,
+"end": 182.4,
+"row": 33,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.5,
+"lit": 0.35,
+"frost": 0.9,
+"fear": 1,
+"coat": "fur",
+"breath": 1,
+"mode": "engr"
+}
+},
+{
+"id": "s152",
+"start": 182.4,
+"end": 184.287,
+"row": 34,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "duoRide",
+"fr": "MWS",
+"move": "push",
+"gait": "walk",
+"foc": "body",
+"spk": [
+"sary",
+182.52,
+183.96
+]
+},
+"in": {
+"type": "fade",
+"dur": 0.5
+}
+},
+{
+"id": "s153",
+"start": 184.287,
+"end": 186.173,
+"row": 34,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "moon",
+"yaw": 0.8,
+"lit": 0.55,
+"frost": 0.8,
+"fear": 0.8,
+"coat": "fur",
+"spk": [
+"sary",
+182.52,
+183.96
+]
+}
+},
+{
+"id": "s154",
+"start": 186.173,
+"end": 188.06,
+"row": 34,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "duoRide",
+"fr": "EWS",
+"move": "creep",
+"gait": "walk",
+"foc": "body",
+"seed": 20,
+"ang": "high",
+"spk": [
+"sary",
+182.52,
+183.96
+]
+}
+},
+{
+"id": "s155",
+"start": 188.06,
+"end": 189.76,
+"row": 35,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.7,
+"lit": 0.55,
+"smile": 1,
+"coat": "rags",
+"seed": 20,
+"move": "creep",
+"spk": [
+"aldar",
+188.18,
+195.0
+]
+}
+},
+{
+"id": "s156",
+"start": 189.76,
+"end": 191.12,
+"row": 35,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "duoRide",
+"fr": "MS",
+"move": "orbitL",
+"foc": "head",
+"gait": "walk",
+"spk": [
+"aldar",
+188.18,
+195.0
+]
+}
+},
+{
+"id": "s157",
+"start": 191.12,
+"end": 192.38,
+"row": 35,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "skulls",
+"yaw": 0.5,
+"lit": 0.6,
+"smile": 1,
+"eyes": "void",
+"seed": 20,
+"move": "creep",
+"spk": [
+"aldar",
+188.18,
+195.0
+]
+}
+},
+{
+"id": "s158",
+"start": 192.38,
+"end": 193.79,
+"row": 35,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "tree",
+"act": "duoRide",
+"fr": "WS",
+"move": "panR",
+"gait": "walk",
+"spk": [
+"aldar",
+188.18,
+195.0
+]
+}
+},
+{
+"id": "s159",
+"start": 193.79,
+"end": 195.24,
+"row": 35,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "tree",
+"yaw": 0.7,
+"lit": 0.55,
+"smile": 1,
+"coat": "rags",
+"seed": 33,
+"move": "crane",
+"spk": [
+"aldar",
+188.18,
+195.0
+]
+}
+},
+{
+"id": "s160",
+"start": 195.24,
+"end": 197.0,
+"row": 36,
+"params": {
+"tpl": "holes",
+"v": "warm",
+"n": 5,
+"seed": 361,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s161",
+"start": 197.0,
+"end": 198.24,
+"row": 36,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "aul",
+"act": "duoRide",
+"fr": "WS",
+"move": "crane",
+"gait": "walk",
+"mode": "petro",
+"so": {
+"v": "whiteout"
+}
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s162",
+"start": 198.24,
+"end": 200.0,
+"row": 36,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.5,
+"lit": 0.5,
+"frostGrow": 1,
+"fear": 0.5,
+"hand": 1,
+"handAt": 0.2,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s163",
+"start": 200.0,
+"end": 202.2,
+"row": 36,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "crowdLaugh",
+"fr": "MWS",
+"move": "panL",
+"so": {
+"laugh": 1
+},
+"mode": "engr"
+}
+},
+{
+"id": "s164",
+"start": 202.2,
+"end": 203.54,
+"row": 36,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "drifts",
+"act": "duoRide",
+"fr": "FS",
+"move": "pull",
+"gait": "walk",
+"foc": "body",
+"mode": "engr"
+}
+},
+{
+"id": "s165",
+"start": 203.54,
+"end": 205.19,
+"row": 36,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "moon",
+"yaw": 0.4,
+"lit": 0.5,
+"frost": 1,
+"mode": "engr"
+}
+},
+{
+"id": "s166",
+"start": 205.19,
+"end": 206.84,
+"row": 36,
+"params": {
+"tpl": "holes",
+"v": "warm",
+"n": 7,
+"seed": 2540,
+"mode": "engr",
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s167",
+"start": 206.84,
+"end": 209.14,
+"row": 37,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "skulls",
+"yaw": 0.7,
+"lit": 0.5,
+"frost": 0.9,
+"fear": 0.6,
+"coat": "fur",
+"breath": 1,
+"spk": [
+"sary",
+206.96,
+213.68
+]
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s168",
+"start": 209.14,
+"end": 210.28,
+"row": 37,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "duoRide",
+"fr": "MS",
+"move": "creep",
+"foc": "body",
+"gait": "walk",
+"spk": [
+"sary",
+206.96,
+213.68
+]
+}
+},
+{
+"id": "s169",
+"start": 210.28,
+"end": 212.78,
+"row": 37,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 5,
+"seed": 371,
+"size": 1.1,
+"move": "crane",
+"spk": [
+"sary",
+206.96,
+213.68
+]
+}
+},
+{
+"id": "s170",
+"start": 212.78,
+"end": 214.18,
+"row": 38,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarArms",
+"fr": "FS",
+"move": "push",
+"spk": [
+"aldar",
+212.9,
+222.3
+]
+}
+},
+{
+"id": "s171",
+"start": 214.18,
+"end": 216.2,
+"row": 38,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 10,
+"seed": 381,
+"size": 0.6,
+"move": "panR",
+"spk": [
+"aldar",
+212.9,
+222.3
+]
+}
+},
+{
+"id": "s172",
+"start": 216.2,
+"end": 217.44,
+"row": 38,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarArms",
+"fr": "MWS",
+"move": "orbitL",
+"ang": "low",
+"spk": [
+"aldar",
+212.9,
+222.3
+]
+}
+},
+{
+"id": "s173",
+"start": 217.44,
+"end": 219.32,
+"row": 38,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "drifts",
+"yaw": 0.3,
+"lit": 0.6,
+"smile": 1,
+"mouth": 0.2,
+"seed": 33,
+"move": "crane",
+"spk": [
+"aldar",
+212.9,
+222.3
+]
+}
+},
+{
+"id": "s174",
+"start": 219.32,
+"end": 221.04,
+"row": 38,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarArms",
+"fr": "WS",
+"move": "pull",
+"spk": [
+"aldar",
+212.9,
+222.3
+]
+}
+},
+{
+"id": "s175",
+"start": 221.04,
+"end": 222.56,
+"row": 38,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarArms",
+"fr": "MWS",
+"move": "creep",
+"seed": 20,
+"foc": "body",
+"ang": "high",
+"spk": [
+"aldar",
+212.9,
+222.3
+]
+}
+},
+{
+"id": "s176",
+"start": 222.56,
+"end": 224.24,
+"row": 39,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "moon",
+"yaw": -0.2,
+"lit": 0.55,
+"frost": 0.8,
+"look": [
+0.6,
+0.1
+],
+"mode": "engr",
+"seed": 20,
+"move": "creep"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s177",
+"start": 224.24,
+"end": 226.0,
+"row": 39,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "push",
+"mode": "petro"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s178",
+"start": 226.0,
+"end": 227.88,
+"row": 39,
+"params": {
+"tpl": "scene",
+"set": "feast",
+"act": "crowdLaugh",
+"fr": "WS",
+"move": "pull",
+"so": {
+"laugh": 1
+},
+"mode": "petro"
+}
+},
+{
+"id": "s179",
+"start": 227.88,
+"end": 229.76,
+"row": 39,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.2,
+"lit": 0.55,
+"frost": 0.8,
+"look": [
+0.6,
+0.1
+],
+"mode": "engr",
+"seed": 33,
+"move": "crane"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s180",
+"start": 229.76,
+"end": 231.38,
+"row": 40,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "tree",
+"yaw": -0.3,
+"lit": 0.5,
+"eyes": "void",
+"noBlink": true,
+"seed": 59,
+"move": "panL"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s181",
+"start": 231.38,
+"end": 233.13,
+"row": 40,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "drifts",
+"yaw": -0.2,
+"lit": 0.55,
+"eyes": "void",
+"smile": 0.7,
+"seed": 46,
+"move": "handheld"
+}
+},
+{
+"id": "s182",
+"start": 233.13,
+"end": 234.87,
+"row": 40,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "aldarStop",
+"fr": "FS",
+"move": "creep",
+"foc": "body",
+"eyes": 1
+}
+},
+{
+"id": "s183",
+"start": 234.87,
+"end": 236.42,
+"row": 40,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 2,
+"seed": 401,
+"size": 1.4,
+"move": "creep"
+}
+},
+{
+"id": "s184",
+"start": 236.42,
+"end": 238.11,
+"row": 40,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "skulls",
+"yaw": -0.2,
+"lit": 0.45,
+"eyes": "red",
+"red": 0.5,
+"redAt": 1.2,
+"coat": "rags",
+"holeEyes": 1
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s185",
+"start": 238.11,
+"end": 239.8,
+"row": 40,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "tree",
+"yaw": -0.3,
+"lit": 0.5,
+"eyes": "void",
+"noBlink": true,
+"seed": 72,
+"move": "orbitL"
+}
+},
+{
+"id": "s186",
+"start": 239.79999999999998,
+"end": 241.4,
+"row": 41,
+"params": {
+"tpl": "hands",
+"v": "mittStiff",
+"set": "bliz",
+"sv": "ravine"
+}
+},
+{
+"id": "s187",
+"start": 241.4,
+"end": 243.12,
+"row": 41,
+"params": {
+"tpl": "hands",
+"v": "fingersNumb",
+"set": "bliz"
+}
+},
+{
+"id": "s188",
+"start": 243.12,
+"end": 244.44,
+"row": 41,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "ravine",
+"yaw": 0.4,
+"lit": 0.45,
+"frostGrow": 1,
+"coat": "fur",
+"breath": 1
+}
+},
+{
+"id": "s189",
+"start": 244.44,
+"end": 246.48,
+"row": 41,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 4,
+"seed": 411,
+"size": 1.2,
+"move": "push"
+}
+},
+{
+"id": "s190",
+"start": 246.48,
+"end": 247.97,
+"row": 41,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "duoRide",
+"fr": "FS",
+"move": "creep",
+"gait": "stand",
+"foc": "head"
+}
+},
+{
+"id": "s191",
+"start": 247.97,
+"end": 249.46,
+"row": 41,
+"params": {
+"tpl": "hands",
+"v": "mittStiff",
+"set": "bliz",
+"sv": "ravine",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+}
+},
+{
+"id": "s192",
+"start": 249.46,
+"end": 251.18,
+"row": 42,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarCircle",
+"fr": "WS",
+"move": "crane",
+"ang": "high",
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s193",
+"start": 251.18,
+"end": 252.94,
+"row": 42,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "aldarCircle",
+"fr": "MWS",
+"move": "orbitR",
+"a0": 1.5,
+"mode": "petro"
+}
+},
+{
+"id": "s194",
+"start": 252.94,
+"end": 254.42,
+"row": 42,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarCircle",
+"fr": "MS",
+"move": "handheld",
+"foc": "horseHead",
+"a0": 3,
+"mode": "petro"
+}
+},
+{
+"id": "s195",
+"start": 254.42,
+"end": 255.92,
+"row": 42,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarCircle",
+"fr": "FS",
+"move": "push",
+"ang": "high",
+"mode": "petro",
+"seed": 20,
+"foc": "body"
+}
+},
+{
+"id": "s196",
+"start": 255.92000000000002,
+"end": 257.24,
+"row": 43,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarStroke",
+"fr": "MS",
+"move": "push",
+"foc": "hand",
+"spk": [
+"aldar",
+256.04,
+258.76
+]
+}
+},
+{
+"id": "s197",
+"start": 257.24,
+"end": 259.05,
+"row": 43,
+"params": {
+"tpl": "hands",
+"v": "strokeNeck",
+"set": "bliz",
+"sv": "moon",
+"spk": [
+"aldar",
+256.04,
+258.76
+]
+}
+},
+{
+"id": "s198",
+"start": 259.05,
+"end": 260.86,
+"row": 43,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.6,
+"lit": 0.55,
+"smile": 1,
+"seed": 20,
+"move": "creep",
+"spk": [
+"aldar",
+256.04,
+258.76
+]
+}
+},
+{
+"id": "s199",
+"start": 260.86,
+"end": 262.04,
+"row": 44,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "lake",
+"yaw": 0.6,
+"lit": 0.5,
+"frost": 0.9,
+"fear": 1,
+"breath": 1,
+"tear": 1,
+"spk": [
+"sary",
+260.98,
+263.94
+]
+}
+},
+{
+"id": "s200",
+"start": 262.04,
+"end": 263.98,
+"row": 44,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "aldarStroke",
+"fr": "FS",
+"move": "creep",
+"foc": "body",
+"spk": [
+"sary",
+260.98,
+263.94
+]
+}
+},
+{
+"id": "s201",
+"start": 263.98,
+"end": 266.02,
+"row": 45,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "aldarLean",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"spk": [
+"aldar",
+264.1,
+268.86
+]
+}
+},
+{
+"id": "s202",
+"start": 266.02,
+"end": 268.06,
+"row": 45,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "tree",
+"yaw": 0.8,
+"lit": 0.45,
+"smile": 0.8,
+"dark": 0.2,
+"seed": 85,
+"move": "tiltU",
+"spk": [
+"aldar",
+264.1,
+268.86
+]
+}
+},
+{
+"id": "s203",
+"start": 268.06,
+"end": 270.08,
+"row": 45,
+"params": {
+"tpl": "holes",
+"v": "warm",
+"n": 3,
+"seed": 451,
+"size": 1.3,
+"move": "push",
+"spk": [
+"aldar",
+264.1,
+268.86
+]
+}
+},
+{
+"id": "s204",
+"start": 270.08,
+"end": 271.46,
+"row": 46,
+"params": {
+"tpl": "holes",
+"v": "dark",
+"n": 1,
+"size": 2.4,
+"seed": 461,
+"move": "pushHard"
+}
+},
+{
+"id": "s205",
+"start": 271.46,
+"end": 273.2,
+"row": 46,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 1,
+"size": 2.8,
+"seed": 462,
+"move": "creep",
+"flicker": 1
+}
+},
+{
+"id": "s206",
+"start": 273.2,
+"end": 274.48,
+"row": 46,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 1,
+"size": 2.6,
+"seed": 463,
+"move": "creep",
+"whisper": 1
+}
+},
+{
+"id": "s207",
+"start": 274.48,
+"end": 276.4,
+"row": 46,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.2,
+"lit": 0.5,
+"look": [
+0.4,
+0.5
+],
+"frost": 1,
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s208",
+"start": 276.4,
+"end": 278.14,
+"row": 47,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "ravine",
+"yaw0": 0.5,
+"yaw1": -0.5,
+"lit": 0.5,
+"frost": 1,
+"coat": "fur",
+"seed": 20,
+"yaw": -0.3,
+"move": "creep"
+}
+},
+{
+"id": "s209",
+"start": 278.14,
+"end": 279.85,
+"row": 47,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "lake",
+"yaw0": -0.4,
+"yaw1": 0.4,
+"lit": 0.5,
+"frost": 1,
+"kick": 0.6,
+"seed": 20,
+"yaw": -0.3,
+"move": "creep"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": -1
+}
+},
+{
+"id": "s210",
+"start": 279.85,
+"end": 281.06,
+"row": 47,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "duoRide",
+"fr": "MWS",
+"move": "pull",
+"gait": "stand"
+}
+},
+{
+"id": "s211",
+"start": 281.06,
+"end": 282.81,
+"row": 47,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "lantern",
+"yaw0": 0.5,
+"yaw1": -0.5,
+"lit": 0.5,
+"frost": 1,
+"coat": "fur",
+"seed": 33,
+"yaw": -0.3,
+"move": "crane"
+}
+},
+{
+"id": "s212",
+"start": 282.81,
+"end": 284.56,
+"row": 47,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "lantern",
+"yaw0": -0.4,
+"yaw1": 0.4,
+"lit": 0.5,
+"frost": 1,
+"kick": 0.6,
+"seed": 72,
+"yaw": -0.3,
+"move": "orbitL"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s213",
+"start": 284.56,
+"end": 286.61,
+"row": 48,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarAway",
+"fr": "FS",
+"move": "push",
+"f": -1,
+"spk": [
+"aldar",
+284.68,
+287.34
+]
+}
+},
+{
+"id": "s214",
+"start": 286.61,
+"end": 288.275,
+"row": 48,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "moon",
+"yaw": -0.7,
+"lit": 0.55,
+"smile": 1,
+"coat": "rags",
+"spk": [
+"aldar",
+284.68,
+287.34
+]
+}
+},
+{
+"id": "s215",
+"start": 288.275,
+"end": 289.94,
+"row": 48,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "aldarAway",
+"fr": "WS",
+"move": "creep",
+"f": -1,
+"yaw": -1,
+"spk": [
+"aldar",
+284.68,
+287.34
+]
+}
+},
+{
+"id": "s216",
+"start": 289.94,
+"end": 291.76,
+"row": 49,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarAway",
+"fr": "EWS",
+"move": "creep",
+"f": -1,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s217",
+"start": 291.76,
+"end": 293.69,
+"row": 49,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "horseStop",
+"fr": "FS",
+"move": "creep",
+"foc": "body",
+"mode": "petro"
+}
+},
+{
+"id": "s218",
+"start": 293.69,
+"end": 295.6,
+"row": 49,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.5,
+"lit": 0.4,
+"frost": 1,
+"fear": 0.8,
+"breath": 1
+}
+},
+{
+"id": "s219",
+"start": 295.6,
+"end": 297.77,
+"row": 49,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "aldarAway",
+"fr": "MWS",
+"move": "pull",
+"f": -1,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s220",
+"start": 297.77000000000004,
+"end": 300.04,
+"row": 50,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": -0.3,
+"lit": 0.5,
+"frost": 1,
+"fear": 0.5,
+"kick": 0.0,
+"seed": 33,
+"move": "crane",
+"spk": [
+"sary",
+297.89000000000004,
+298.34
+]
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s221",
+"start": 300.04,
+"end": 301.81,
+"row": 51,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarStop",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"f": -1,
+"yaw": -1
+},
+"in": {
+"type": "dip",
+"dur": 0.5
+}
+},
+{
+"id": "s222",
+"start": 301.81,
+"end": 303.627,
+"row": 51,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarStop",
+"fr": "WS",
+"move": "push",
+"f": -1,
+"yaw": -1
+}
+},
+{
+"id": "s223",
+"start": 303.627,
+"end": 305.64,
+"row": 51,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "whiteout",
+"yaw": 1,
+"lit": 0.4,
+"smile": 1,
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s224",
+"start": 305.64,
+"end": 306.72,
+"row": 51,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarStop",
+"fr": "MWS",
+"move": "orbitL",
+"f": -1,
+"yaw": -1,
+"ang": "low"
+}
+},
+{
+"id": "s225",
+"start": 306.72,
+"end": 309.08,
+"row": 51,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarStop",
+"fr": "MCU",
+"move": "tiltU",
+"foc": "head",
+"f": -1,
+"yaw": -1,
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s226",
+"start": 309.08,
+"end": 311.5,
+"row": 52,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.3,
+"lit": 0.6,
+"frost": 1,
+"angry": 1,
+"coat": "fur",
+"spk": [
+"sary",
+309.2,
+311.68
+]
+}
+},
+{
+"id": "s227",
+"start": 311.5,
+"end": 313.12,
+"row": 52,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "standoff",
+"fr": "WS",
+"move": "push",
+"spk": [
+"sary",
+309.2,
+311.68
+]
+}
+},
+{
+"id": "s228",
+"start": 313.12,
+"end": 315.47,
+"row": 53,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarTurn",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"spk": [
+"aldar",
+313.24,
+318.16
+]
+}
+},
+{
+"id": "s229",
+"start": 315.47,
+"end": 316.96,
+"row": 53,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "dark",
+"yaw0": -1,
+"yaw1": -0.3,
+"lit": 0.65,
+"smile": 0.8,
+"seed": 46,
+"yaw": -0.3,
+"move": "handheld",
+"spk": [
+"aldar",
+313.24,
+318.16
+]
+}
+},
+{
+"id": "s230",
+"start": 316.96,
+"end": 318.82,
+"row": 53,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "standoff",
+"fr": "MWS",
+"move": "orbitR",
+"foc": "head",
+"spk": [
+"aldar",
+313.24,
+318.16
+]
+}
+},
+{
+"id": "s231",
+"start": 318.82,
+"end": 320.17,
+"row": 54,
+"params": {
+"tpl": "hands",
+"v": "tiesTear",
+"set": "bliz",
+"sv": "skulls",
+"spk": [
+"sary",
+318.94,
+321.72
+]
+}
+},
+{
+"id": "s232",
+"start": 320.17,
+"end": 321.78,
+"row": 54,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "saryTear",
+"fr": "MS",
+"move": "handheld",
+"foc": "body",
+"spk": [
+"sary",
+318.94,
+321.72
+]
+}
+},
+{
+"id": "s233",
+"start": 321.78,
+"end": 323.58,
+"row": 55,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "lake",
+"yaw": -0.4,
+"lit": 0.6,
+"smile": 0.7,
+"look": [
+0.6,
+0.2,
+-0.8
+],
+"coat": "rags",
+"spk": [
+"aldar",
+321.9,
+327.18
+]
+}
+},
+{
+"id": "s234",
+"start": 323.58,
+"end": 325.0,
+"row": 55,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "standoff",
+"fr": "FS",
+"move": "panL",
+"offer": 1,
+"spk": [
+"aldar",
+321.9,
+327.18
+]
+}
+},
+{
+"id": "s235",
+"start": 325.0,
+"end": 327.06,
+"row": 55,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "horseStop",
+"fr": "MS",
+"move": "push",
+"foc": "horseHead",
+"spk": [
+"aldar",
+321.9,
+327.18
+]
+}
+},
+{
+"id": "s236",
+"start": 327.06,
+"end": 328.98,
+"row": 56,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "drifts",
+"yaw": -0.4,
+"lit": 0.6,
+"frost": 1,
+"fear": 1,
+"coat": "fur",
+"tear": 1,
+"seed": 20,
+"move": "creep",
+"spk": [
+"sary",
+327.18,
+330.24
+]
+}
+},
+{
+"id": "s237",
+"start": 328.98,
+"end": 330.913,
+"row": 56,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "drifts",
+"act": "horseStop",
+"fr": "FS",
+"move": "pushHard",
+"rear": 1,
+"spk": [
+"sary",
+327.18,
+330.24
+]
+}
+},
+{
+"id": "s238",
+"start": 330.913,
+"end": 332.847,
+"row": 56,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "moon",
+"yaw": -0.4,
+"lit": 0.6,
+"frost": 1,
+"fear": 1,
+"coat": "fur",
+"tear": 1,
+"seed": 33,
+"move": "crane",
+"spk": [
+"sary",
+327.18,
+330.24
+]
+}
+},
+{
+"id": "s239",
+"start": 332.847,
+"end": 334.78,
+"row": 56,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "drifts",
+"act": "horseStop",
+"fr": "MWS",
+"move": "push",
+"rear": 1,
+"seed": 20,
+"foc": "body",
+"ang": "high",
+"spk": [
+"sary",
+327.18,
+330.24
+]
+}
+},
+{
+"id": "s240",
+"start": 334.78,
+"end": 336.7,
+"row": 57,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "dark",
+"yaw": 0,
+"lit": 0.6,
+"smile": 1.2,
+"mouth": 0.15,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s241",
+"start": 336.7,
+"end": 338.54,
+"row": 57,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "standoff",
+"fr": "WS",
+"move": "crane",
+"offer": 1,
+"coatOut": 1,
+"mode": "engr"
+}
+},
+{
+"id": "s242",
+"start": 338.54,
+"end": 340.2,
+"row": 57,
+"params": {
+"tpl": "hands",
+"v": "grabSleeve",
+"set": "bliz",
+"sv": "dark",
+"mode": "engr"
+}
+},
+{
+"id": "s243",
+"start": 340.2,
+"end": 342.12,
+"row": 57,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.4,
+"lit": 0.5,
+"smile": 1.2,
+"eyes": "red",
+"redAt": 2.5,
+"red": 0.5,
+"mode": "engr"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s244",
+"start": 342.12,
+"end": 344.07,
+"row": 57,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.3,
+"lit": 0.6,
+"smile": 1.2,
+"mouth": 0.15,
+"mode": "engr",
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s245",
+"start": 344.07,
+"end": 346.02,
+"row": 57,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "standoff",
+"fr": "FS",
+"move": "push",
+"offer": 1,
+"coatOut": 1,
+"mode": "engr",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s246",
+"start": 346.02,
+"end": 347.52,
+"row": 58,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "coatOff",
+"fr": "FS",
+"move": "creep"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s247",
+"start": 347.52,
+"end": 349.14,
+"row": 58,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 4,
+"seed": 581,
+"size": 0.9,
+"move": "creep"
+}
+},
+{
+"id": "s248",
+"start": 349.14,
+"end": 350.44,
+"row": 58,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "coatOff",
+"fr": "MS",
+"move": "push",
+"foc": "head"
+}
+},
+{
+"id": "s249",
+"start": 350.44,
+"end": 352.42,
+"row": 58,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "tree",
+"yaw": -0.8,
+"lit": 0.45,
+"look": [
+-1,
+0.3
+],
+"fear": 1,
+"noBlink": true,
+"seed": 59,
+"move": "panL"
+}
+},
+{
+"id": "s250",
+"start": 352.42,
+"end": 353.96,
+"row": 59,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "furOn",
+"fr": "FS",
+"move": "pull"
+}
+},
+{
+"id": "s251",
+"start": 353.96,
+"end": 355.26,
+"row": 59,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "moon",
+"yaw": -0.3,
+"lit": 0.65,
+"smile": 1,
+"coat": "fur",
+"key": "#ffd9a0",
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s252",
+"start": 355.26,
+"end": 356.92,
+"row": 59,
+"params": {
+"tpl": "feastDetail",
+"v": "furPole",
+"move": "creep",
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s253",
+"start": 356.92,
+"end": 358.38,
+"row": 60,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "ragsOn",
+"fr": "FS",
+"move": "push"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s254",
+"start": 358.38,
+"end": 359.74,
+"row": 60,
+"params": {
+"tpl": "hands",
+"v": "coatHand",
+"set": "bliz",
+"sv": "kurgan"
+}
+},
+{
+"id": "s255",
+"start": 359.74,
+"end": 360.96,
+"row": 61,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": 0.4,
+"lit": 0.6,
+"frost": 0.6,
+"smile": 0.3,
+"coat": "rags",
+"breath": 1
+}
+},
+{
+"id": "s256",
+"start": 360.96,
+"end": 362.44,
+"row": 61,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "ragsOn",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"yaw": 0.6
+}
+},
+{
+"id": "s257",
+"start": 362.44,
+"end": 364.3,
+"row": 62,
+"params": {
+"tpl": "holes",
+"v": "warm",
+"n": 4,
+"seed": 621,
+"size": 1.2,
+"move": "push"
+}
+},
+{
+"id": "s258",
+"start": 364.3,
+"end": 365.72,
+"row": 62,
+"params": {
+"tpl": "holes",
+"v": "warm",
+"n": 1,
+"size": 2.6,
+"seed": 622,
+"move": "creep"
+}
+},
+{
+"id": "s259",
+"start": 365.72,
+"end": 367.78,
+"row": 62,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "moon",
+"yaw": -0.2,
+"lit": 0.6,
+"frost": 0.5,
+"smile": 0.2,
+"coat": "rags",
+"holeEyes": 1,
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s260",
+"start": 367.78,
+"end": 369.54,
+"row": 62,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 2,
+"seed": 623,
+"size": 1.4,
+"whisper": 0,
+"flicker": 0.4
+}
+},
+{
+"id": "s261",
+"start": 369.54,
+"end": 371.4,
+"row": 62,
+"params": {
+"tpl": "holes",
+"v": "warm",
+"n": 6,
+"seed": 4360,
+"size": 1.02,
+"move": "creep"
+}
+},
+{
+"id": "s262",
+"start": 371.4,
+"end": 373.34,
+"row": 63,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarMount",
+"fr": "WS",
+"move": "push"
+}
+},
+{
+"id": "s263",
+"start": 373.34,
+"end": 374.36,
+"row": 63,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarMount",
+"fr": "MS",
+"move": "creep",
+"foc": "horseHead"
+}
+},
+{
+"id": "s264",
+"start": 374.36,
+"end": 375.86,
+"row": 63,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarMount",
+"fr": "FS",
+"move": "orbitL",
+"ang": "low"
+}
+},
+{
+"id": "s265",
+"start": 375.86,
+"end": 377.36,
+"row": 63,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarMount",
+"fr": "FS",
+"move": "creep",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s266",
+"start": 377.36,
+"end": 378.94,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarMount",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"yaw": -0.6,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s267",
+"start": 378.94,
+"end": 381.02,
+"row": 64,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "skulls",
+"yaw": 0.5,
+"lit": 0.6,
+"smile": 1,
+"coat": "fur",
+"key": "#ffd9a0",
+"look": [
+0,
+0.5
+],
+"seed": 202,
+"move": "panL",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s268",
+"start": 381.02,
+"end": 382.08,
+"row": 64,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "kurgan",
+"yaw": -0.5,
+"lit": 0.5,
+"look": [
+0,
+-0.5
+],
+"coat": "rags",
+"fear": 0.7,
+"seed": 98,
+"move": "push",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s269",
+"start": 382.08,
+"end": 383.854,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "aldarMount",
+"fr": "WS",
+"move": "pull",
+"gait": "walk",
+"sing": 1,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s270",
+"start": 383.854,
+"end": 385.628,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "aldarMount",
+"fr": "EWS",
+"move": "creep",
+"gait": "walk",
+"sing": 1,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s271",
+"start": 385.628,
+"end": 387.402,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "saryAlone",
+"fr": "MWS",
+"move": "push",
+"f": 1,
+"lit": 0.12,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s272",
+"start": 387.402,
+"end": 389.175,
+"row": 64,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 5,
+"seed": 4500,
+"whisper": 1,
+"move": "crane",
+"size": 0.85,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s273",
+"start": 389.175,
+"end": 390.949,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "riderLantern",
+"fr": "FS",
+"move": "panR",
+"near": 1,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s274",
+"start": 390.949,
+"end": 392.723,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "aldarMount",
+"fr": "FS",
+"move": "tiltU",
+"gait": "walk",
+"sing": 1,
+"mode": "petro",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s275",
+"start": 392.723,
+"end": 394.497,
+"row": 64,
+"params": {
+"tpl": "holes",
+"v": "sky",
+"n": 4,
+"seed": 642,
+"size": 0.9,
+"move": "panL",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s276",
+"start": 394.497,
+"end": 396.271,
+"row": 64,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "tree",
+"yaw": -0.3,
+"lit": 0.45,
+"look": [
+0.9,
+0
+],
+"frost": 0.6,
+"seed": 59,
+"move": "panL",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s277",
+"start": 396.271,
+"end": 398.045,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "riderLantern",
+"fr": "WS",
+"move": "creep",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s278",
+"start": 398.045,
+"end": 399.818,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "aldarMount",
+"fr": "MWS",
+"move": "handheld",
+"gait": "walk",
+"sing": 1,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s279",
+"start": 399.818,
+"end": 401.592,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lake",
+"act": "saryAlone",
+"fr": "WS",
+"move": "creep",
+"f": -1,
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s280",
+"start": 401.592,
+"end": 403.366,
+"row": 64,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 6,
+"seed": 643,
+"size": 0.8,
+"move": "push",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+}
+},
+{
+"id": "s281",
+"start": 403.366,
+"end": 405.14,
+"row": 64,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "tree",
+"act": "aldarMount",
+"fr": "WS",
+"move": "crane",
+"gait": "walk",
+"sing": 1,
+"mode": "engr",
+"spk": [
+"aldar",
+377.48,
+383.6
+]
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s282",
+"start": 405.14,
+"end": 407.12,
+"row": 65,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "riderLantern",
+"fr": "EWS",
+"move": "creep"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s283",
+"start": 407.12,
+"end": 408.56,
+"row": 65,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "tree",
+"yaw": -0.6,
+"lit": 0.45,
+"fear": 1,
+"frost": 0.8,
+"look": [
+1,
+0
+],
+"seed": 85,
+"move": "tiltU"
+}
+},
+{
+"id": "s284",
+"start": 408.56,
+"end": 410.3,
+"row": 65,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 1,
+"size": 2.2,
+"seed": 651,
+"whisper": 1,
+"move": "push"
+}
+},
+{
+"id": "s285",
+"start": 410.3,
+"end": 411.89,
+"row": 65,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarMount",
+"fr": "MS",
+"move": "pull",
+"gait": "walk",
+"sing": 1,
+"foc": "head"
+}
+},
+{
+"id": "s286",
+"start": 411.89,
+"end": 413.48,
+"row": 65,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "riderLantern",
+"fr": "MS",
+"move": "tiltU",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s287",
+"start": 413.48,
+"end": 415.28,
+"row": 66,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "white",
+"act": "saryAlone",
+"fr": "EWS",
+"move": "crane",
+"mode": "petro"
+},
+"in": {
+"type": "dipWhite",
+"dur": 0.5
+}
+},
+{
+"id": "s288",
+"start": 415.28,
+"end": 416.42,
+"row": 66,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "white",
+"act": "saryAlone",
+"fr": "FS",
+"move": "push",
+"mode": "petro"
+}
+},
+{
+"id": "s289",
+"start": 416.42,
+"end": 418.22,
+"row": 66,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryAlone",
+"fr": "WS",
+"move": "panL",
+"mode": "petro"
+}
+},
+{
+"id": "s290",
+"start": 418.21999999999997,
+"end": 420.46,
+"row": 67,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "whiteout",
+"yaw": -0.6,
+"lit": 0.5,
+"frostGrow": 1.2,
+"breath": 1,
+"breathPer": 1.2,
+"coat": "rags",
+"seed": 20,
+"move": "creep"
+}
+},
+{
+"id": "s291",
+"start": 420.46,
+"end": 421.08,
+"row": 68,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryAlone",
+"fr": "MS",
+"move": "handheld",
+"foc": "body",
+"storm": 2
+}
+},
+{
+"id": "s292",
+"start": 421.08,
+"end": 421.871,
+"row": 68,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 2,
+"seed": 681,
+"size": 1.6,
+"move": "panR"
+}
+},
+{
+"id": "s293",
+"start": 421.871,
+"end": 422.663,
+"row": 68,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 8,
+"seed": 4787,
+"size": 0.68,
+"move": "orbitR"
+}
+},
+{
+"id": "s294",
+"start": 422.663,
+"end": 423.52,
+"row": 68,
+"params": {
+"tpl": "holes",
+"v": "sky",
+"n": 5,
+"seed": 4794,
+"size": 1.02,
+"move": "push"
+}
+},
+{
+"id": "s295",
+"start": 423.52,
+"end": 424.295,
+"row": 68,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "white",
+"act": "saryAlone",
+"fr": "MWS",
+"move": "push",
+"storm": 2,
+"foc": "body"
+}
+},
+{
+"id": "s296",
+"start": 424.295,
+"end": 424.98,
+"row": 68,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 11,
+"seed": 684,
+"size": 0.55,
+"move": "push"
+}
+},
+{
+"id": "s297",
+"start": 424.98,
+"end": 425.7,
+"row": 68,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryAlone",
+"fr": "MCU",
+"move": "panR",
+"foc": "head",
+"storm": 2,
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s298",
+"start": 425.7,
+"end": 426.62,
+"row": 68,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 4,
+"seed": 4780,
+"size": 1.36,
+"move": "crane"
+}
+},
+{
+"id": "s299",
+"start": 426.62,
+"end": 427.24,
+"row": 69,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "whiteout",
+"yaw": 1,
+"lit": 0.5,
+"frost": 1
+}
+},
+{
+"id": "s300",
+"start": 427.24,
+"end": 428.1,
+"row": 69,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 7,
+"seed": 4863,
+"whisper": 1,
+"whisperText": "тоңып...",
+"size": 0.72,
+"move": "crane"
+}
+},
+{
+"id": "s301",
+"start": 428.1,
+"end": 428.86,
+"row": 69,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 5,
+"seed": 692,
+"stagger": 0.1,
+"whisper": 1
+}
+},
+{
+"id": "s302",
+"start": 428.86,
+"end": 429.36,
+"row": 69,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "drifts",
+"yaw": -1,
+"lit": 0.5,
+"frost": 1,
+"seed": 46,
+"move": "handheld"
+}
+},
+{
+"id": "s303",
+"start": 429.36,
+"end": 430.06,
+"row": 70,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "tree",
+"yaw": -0.2,
+"lit": 0.45,
+"frost": 1,
+"fear": 1,
+"noBlink": true,
+"seed": 98,
+"move": "push"
+}
+},
+{
+"id": "s304",
+"start": 430.06,
+"end": 430.856,
+"row": 70,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 1,
+"size": 2.4,
+"seed": 701,
+"whisper": 1,
+"flicker": 1
+}
+},
+{
+"id": "s305",
+"start": 430.856,
+"end": 431.652,
+"row": 70,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "CU",
+"set": "bliz",
+"sv": "skulls",
+"yaw": -0.2,
+"lit": 0.45,
+"frost": 1,
+"fear": 1,
+"noBlink": true,
+"seed": 111,
+"move": "panR"
+}
+},
+{
+"id": "s306",
+"start": 431.652,
+"end": 432.448,
+"row": 70,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 3,
+"size": 2.04,
+"seed": 4920,
+"whisper": 1,
+"flicker": 1,
+"move": "creep"
+}
+},
+{
+"id": "s307",
+"start": 432.448,
+"end": 433.244,
+"row": 70,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "skulls",
+"yaw": -0.2,
+"lit": 0.45,
+"frost": 1,
+"fear": 1,
+"noBlink": true,
+"seed": 124,
+"move": "orbitR"
+}
+},
+{
+"id": "s308",
+"start": 433.244,
+"end": 434.04,
+"row": 70,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 5,
+"size": 1.73,
+"seed": 4933,
+"whisper": 1,
+"flicker": 1,
+"move": "crane"
+}
+},
+{
+"id": "s309",
+"start": 434.04,
+"end": 434.86,
+"row": 71,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "saryAlone",
+"fr": "FS",
+"move": "whip",
+"f": -1,
+"foc": "body",
+"storm": 1.6
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": -1
+}
+},
+{
+"id": "s310",
+"start": 434.86,
+"end": 435.52,
+"row": 71,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "emptyRoad",
+"fr": "WS",
+"move": "panL",
+"storm": 1.8
+}
+},
+{
+"id": "s311",
+"start": 435.52,
+"end": 436.5,
+"row": 71,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "saryAlone",
+"fr": "MS",
+"move": "orbitR",
+"foc": "head",
+"f": 1
+}
+},
+{
+"id": "s312",
+"start": 436.5,
+"end": 437.348,
+"row": 71,
+"params": {
+"tpl": "scare",
+"v": "eyes",
+"n": 18,
+"red": 0.4,
+"bg": "#0b0f18",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s313",
+"start": 437.348,
+"end": 438.196,
+"row": 71,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 5,
+"seed": 711,
+"whisper": 1,
+"stagger": 0.1
+}
+},
+{
+"id": "s314",
+"start": 438.196,
+"end": 439.0,
+"row": 71,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "MCU",
+"set": "bliz",
+"sv": "lake",
+"yaw0": -0.8,
+"yaw1": 0.8,
+"turnDur": 0.5,
+"lit": 0.45,
+"fear": 1,
+"frost": 1,
+"seed": 33,
+"yaw": -0.3,
+"move": "crane"
+}
+},
+{
+"id": "s315",
+"start": 439.0,
+"end": 439.87,
+"row": 71,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "saryAlone",
+"fr": "MWS",
+"move": "push",
+"f": -1,
+"foc": "body",
+"storm": 1.6,
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s316",
+"start": 439.87,
+"end": 440.74,
+"row": 71,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "emptyRoad",
+"fr": "FS",
+"move": "orbitR",
+"storm": 1.8,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s317",
+"start": 440.74,
+"end": 441.72,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 1,
+"size": 2.3,
+"seed": 721,
+"who0": 0,
+"whisper": 1
+}
+},
+{
+"id": "s318",
+"start": 441.72,
+"end": 442.4,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 3,
+"size": 1.95,
+"seed": 5067,
+"who0": 1,
+"whisper": 1,
+"move": "orbitR"
+}
+},
+{
+"id": "s319",
+"start": 442.4,
+"end": 442.96,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 5,
+"size": 1.66,
+"seed": 5087,
+"who0": 2,
+"whisper": 1,
+"move": "tiltU"
+}
+},
+{
+"id": "s320",
+"start": 442.96,
+"end": 443.6,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 6,
+"seed": 5081,
+"whisper": 1,
+"stagger": 0.1,
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s321",
+"start": 443.6,
+"end": 444.36,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 7,
+"seed": 725,
+"whisper": 1
+}
+},
+{
+"id": "s322",
+"start": 444.36,
+"end": 445.15,
+"row": 72,
+"params": {
+"tpl": "face",
+"who": "ghostOld",
+"fr": "CU",
+"set": "bliz",
+"sv": "dark",
+"yaw": 0.3,
+"lit": 0.7,
+"mouth": 0.4,
+"flicker": 1
+}
+},
+{
+"id": "s323",
+"start": 445.15,
+"end": 445.94,
+"row": 72,
+"params": {
+"tpl": "face",
+"who": "ghostYoung",
+"fr": "CU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.3,
+"lit": 0.7,
+"mouth": 0.4
+}
+},
+{
+"id": "s324",
+"start": 445.94,
+"end": 446.73,
+"row": 72,
+"params": {
+"tpl": "face",
+"who": "ghostWoman",
+"fr": "CU",
+"set": "bliz",
+"sv": "dark",
+"yaw": 0.1,
+"lit": 0.7,
+"mouth": 0.4,
+"glitch": 0.5
+}
+},
+{
+"id": "s325",
+"start": 446.73,
+"end": 447.7,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 9,
+"seed": 726,
+"whisper": 1,
+"size": 0.7
+}
+},
+{
+"id": "s326",
+"start": 447.7,
+"end": 448.31,
+"row": 72,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 7,
+"size": 1.41,
+"seed": 5086,
+"who0": 0,
+"whisper": 1,
+"move": "handheld"
+}
+},
+{
+"id": "s327",
+"start": 448.31,
+"end": 449.28,
+"row": 73,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 6,
+"seed": 731,
+"whisper": 1,
+"lunge": 0.1,
+"whisperText": "тоқта деме"
+}
+},
+{
+"id": "s328",
+"start": 449.28,
+"end": 450.22,
+"row": 73,
+"params": {
+"tpl": "scare",
+"v": "ghost",
+"who": "ghostWoman",
+"scream": 0.6,
+"red": 0.6
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s329",
+"start": 450.22,
+"end": 451.16,
+"row": 73,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 10,
+"seed": 732,
+"whisper": 1,
+"size": 0.8
+}
+},
+{
+"id": "s330",
+"start": 451.16,
+"end": 452.1,
+"row": 73,
+"params": {
+"tpl": "scare",
+"v": "ghost",
+"who": "ghostOld",
+"scream": 0.8,
+"claws": 1,
+"red": 0.8
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s331",
+"start": 452.1,
+"end": 453.04,
+"row": 73,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 8,
+"seed": 5130,
+"whisper": 1,
+"lunge": 0.1,
+"whisperText": "тоқта деме",
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s332",
+"start": 453.04,
+"end": 453.86,
+"row": 74,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryTear",
+"fr": "MWS",
+"move": "handheld",
+"storm": 1.7
+}
+},
+{
+"id": "s333",
+"start": 453.86,
+"end": 454.56,
+"row": 74,
+"params": {
+"tpl": "hands",
+"v": "tiesFrozen",
+"set": "bliz"
+}
+},
+{
+"id": "s334",
+"start": 454.56,
+"end": 455.06,
+"row": 74,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "saryTear",
+"fr": "FS",
+"move": "crash",
+"fingers": 1
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s335",
+"start": 455.06,
+"end": 455.88,
+"row": 74,
+"params": {
+"tpl": "hands",
+"v": "tiesTear",
+"set": "bliz",
+"sv": "whiteout",
+"tremble": 9
+}
+},
+{
+"id": "s336",
+"start": 455.88,
+"end": 456.54,
+"row": 74,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "drifts",
+"yaw": -0.1,
+"lit": 0.5,
+"frost": 1,
+"fear": 1,
+"coat": "rags",
+"holeEyes": 1,
+"seed": 46,
+"move": "handheld"
+}
+},
+{
+"id": "s337",
+"start": 456.54,
+"end": 457.48,
+"row": 74,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "ravine",
+"act": "saryTear",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"eyes": 1
+}
+},
+{
+"id": "s338",
+"start": 457.48,
+"end": 458.36,
+"row": 74,
+"params": {
+"tpl": "hands",
+"v": "tiesFrozen",
+"set": "bliz",
+"move": "crash"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s339",
+"start": 458.36,
+"end": 459.24,
+"row": 74,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryTear",
+"fr": "EWS",
+"move": "panR",
+"storm": 1.7,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s340",
+"start": 459.24,
+"end": 460.023,
+"row": 75,
+"params": {
+"tpl": "hands",
+"v": "fingersNumb",
+"set": "bliz",
+"move": "push"
+}
+},
+{
+"id": "s341",
+"start": 460.023,
+"end": 460.807,
+"row": 75,
+"params": {
+"tpl": "hands",
+"v": "fingersNumb",
+"set": "bliz",
+"move": "pull",
+"seed": 9
+}
+},
+{
+"id": "s342",
+"start": 460.807,
+"end": 461.59,
+"row": 75,
+"params": {
+"tpl": "hands",
+"v": "coatHand",
+"set": "bliz",
+"sv": "dark"
+}
+},
+{
+"id": "s343",
+"start": 461.59,
+"end": 462.28,
+"row": 75,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "saryTear",
+"fr": "WS",
+"move": "creep",
+"eyes": 1
+}
+},
+{
+"id": "s344",
+"start": 462.28,
+"end": 463.11,
+"row": 75,
+"params": {
+"tpl": "holes",
+"v": "fingers",
+"n": 5,
+"seed": 751
+}
+},
+{
+"id": "s345",
+"start": 463.11,
+"end": 463.94,
+"row": 75,
+"params": {
+"tpl": "scene",
+"set": "void",
+"sv": "red",
+"act": "aldarArms",
+"fr": "MWS",
+"move": "push",
+"eyes": 1
+}
+},
+{
+"id": "s346",
+"start": 463.94,
+"end": 465.58,
+"row": 76,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "emptyRoad",
+"fr": "MS",
+"move": "creep",
+"storm": 1.2,
+"lx": 0.75,
+"mode": "petro",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s347",
+"start": 465.58,
+"end": 466.9,
+"row": 76,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryAlone",
+"fr": "FS",
+"move": "crane",
+"f": 1,
+"lx": 0.85,
+"mode": "petro",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s348",
+"start": 466.9,
+"end": 468.8,
+"row": 76,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "moon",
+"yaw": -0.5,
+"lit": 0.55,
+"frost": 1,
+"key": "#FFC46A",
+"look": [
+1,
+0
+],
+"seed": 124,
+"move": "orbitR"
+}
+},
+{
+"id": "s349",
+"start": 468.8,
+"end": 470.24,
+"row": 77,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryAlone",
+"fr": "MWS",
+"move": "creep",
+"f": 1,
+"lx": 0.8,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s350",
+"start": 470.24,
+"end": 472.08,
+"row": 77,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "drifts",
+"act": "saryAlone",
+"fr": "FS",
+"move": "pull",
+"so": {
+"v": "lantern",
+"lx": 0.9
+},
+"f": 1,
+"mode": "petro"
+}
+},
+{
+"id": "s351",
+"start": 472.08,
+"end": 473.94,
+"row": 77,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lantern",
+"act": "saryAlone",
+"fr": "EWS",
+"move": "crane",
+"f": 1,
+"lx": 0.6,
+"mode": "petro"
+}
+},
+{
+"id": "s352",
+"start": 473.94,
+"end": 475.9,
+"row": 78,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "riderLantern",
+"fr": "WS",
+"move": "push",
+"near": 0
+}
+},
+{
+"id": "s353",
+"start": 475.9,
+"end": 477.46,
+"row": 78,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "riderLantern",
+"fr": "MS",
+"move": "push",
+"near": 1,
+"foc": "head"
+}
+},
+{
+"id": "s354",
+"start": 477.46,
+"end": 479.14,
+"row": 78,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "MCU",
+"set": "bliz",
+"sv": "lantern",
+"yaw": -0.3,
+"lit": 0.65,
+"smile": 1,
+"sing": 1,
+"coat": "fur",
+"key": "#FFC46A"
+}
+},
+{
+"id": "s355",
+"start": 479.14,
+"end": 480.7,
+"row": 78,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "lantern",
+"act": "riderLantern",
+"fr": "FS",
+"move": "orbitL",
+"near": 1
+}
+},
+{
+"id": "s356",
+"start": 480.7,
+"end": 481.585,
+"row": 79,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "FS",
+"move": "crash",
+"foc": "body"
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": 1
+}
+},
+{
+"id": "s357",
+"start": 481.585,
+"end": 482.3,
+"row": 79,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "saryKneel",
+"fr": "WS",
+"move": "crane",
+"ang": "high"
+}
+},
+{
+"id": "s358",
+"start": 482.3,
+"end": 483.08,
+"row": 79,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.3,
+"lit": 0.5,
+"frost": 1,
+"coat": "rags",
+"tear": 1,
+"dy": 60,
+"seed": 124,
+"move": "orbitR"
+}
+},
+{
+"id": "s359",
+"start": 483.08,
+"end": 483.74,
+"row": 79,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "MWS",
+"move": "push",
+"foc": "body",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s360",
+"start": 483.74,
+"end": 484.24,
+"row": 79,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "saryKneel",
+"fr": "FS",
+"move": "push",
+"ang": "high",
+"seed": 20,
+"foc": "body"
+}
+},
+{
+"id": "s361",
+"start": 484.24,
+"end": 485.117,
+"row": 80,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "skulls",
+"yaw": -0.95,
+"lit": 0.45,
+"frost": 1,
+"sing": 0.6,
+"seed": 150,
+"move": "pull"
+}
+},
+{
+"id": "s362",
+"start": 485.117,
+"end": 485.994,
+"row": 80,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "saryKneel",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"humming": 1
+}
+},
+{
+"id": "s363",
+"start": 485.994,
+"end": 487.04,
+"row": 80,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "lake",
+"yaw": -0.9,
+"lit": 0.5,
+"frost": 1,
+"sing": 0.7,
+"seed": 345,
+"move": "panL"
+}
+},
+{
+"id": "s364",
+"start": 487.04,
+"end": 487.88,
+"row": 80,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 9,
+"seed": 5646,
+"whisper": 1,
+"move": "panL",
+"size": 0.61
+}
+},
+{
+"id": "s365",
+"start": 487.88,
+"end": 488.4,
+"row": 80,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "lantern",
+"yaw": -0.3,
+"lit": 0.6,
+"smile": 1,
+"sing": 1,
+"coat": "fur",
+"key": "#FFC46A",
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s366",
+"start": 488.4,
+"end": 489.39,
+"row": 80,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "saryKneel",
+"fr": "FS",
+"move": "orbitR",
+"humming": 1
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s367",
+"start": 489.39,
+"end": 490.38,
+"row": 80,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECU",
+"set": "bliz",
+"sv": "ravine",
+"yaw": -0.95,
+"lit": 0.45,
+"frost": 1,
+"sing": 0.6,
+"seed": 228,
+"move": "tiltU"
+}
+},
+{
+"id": "s368",
+"start": 490.38,
+"end": 491.36,
+"row": 81,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 7,
+"seed": 811,
+"frostCreep": 1,
+"move": "creep"
+}
+},
+{
+"id": "s369",
+"start": 491.36,
+"end": 492.26,
+"row": 81,
+"params": {
+"tpl": "holes",
+"v": "newhole",
+"n": 1,
+"size": 1.0,
+"seed": 812,
+"move": "push"
+}
+},
+{
+"id": "s370",
+"start": 492.26,
+"end": 493.09,
+"row": 81,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "MS",
+"move": "push",
+"foc": "body",
+"newHole": 1
+}
+},
+{
+"id": "s371",
+"start": 493.09,
+"end": 494.1,
+"row": 81,
+"params": {
+"tpl": "holes",
+"v": "newhole",
+"n": 3,
+"size": 0.85,
+"seed": 5704,
+"move": "push",
+"red": 0.4,
+"redAt": 1.2
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s372",
+"start": 494.1,
+"end": 494.9,
+"row": 81,
+"params": {
+"tpl": "face",
+"who": "sary",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "lantern",
+"yaw": -0.2,
+"lit": 0.4,
+"frost": 1,
+"coat": "rags",
+"holeEyes": 1,
+"noBlink": true,
+"seed": 436,
+"move": "pull"
+}
+},
+{
+"id": "s373",
+"start": 494.9,
+"end": 495.68,
+"row": 81,
+"params": {
+"tpl": "scare",
+"v": "coatOpen",
+"hitAt": 0.1,
+"red": 0.6,
+"seed": 20,
+"ang": "high",
+"move": "creep"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s374",
+"start": 495.68,
+"end": 496.485,
+"row": 81,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 9,
+"seed": 5690,
+"frostCreep": 1,
+"move": "tiltU",
+"size": 0.85
+}
+},
+{
+"id": "s375",
+"start": 496.485,
+"end": 497.29,
+"row": 81,
+"params": {
+"tpl": "holes",
+"v": "newhole",
+"n": 5,
+"size": 0.72,
+"seed": 5710,
+"move": "crane"
+}
+},
+{
+"id": "s376",
+"start": 497.29,
+"end": 498.095,
+"row": 81,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "MCU",
+"move": "creep",
+"foc": "head",
+"newHole": 1,
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s377",
+"start": 498.095,
+"end": 498.9,
+"row": 81,
+"params": {
+"tpl": "holes",
+"v": "newhole",
+"n": 7,
+"size": 0.61,
+"seed": 5730,
+"move": "push",
+"red": 0.4,
+"redAt": 1.2
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s378",
+"start": 498.9,
+"end": 499.92,
+"row": 82,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "WS",
+"move": "creep",
+"snowCover": 0.4,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s379",
+"start": 499.92,
+"end": 500.54,
+"row": 82,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "FS",
+"move": "pull",
+"snowCover": 0.7,
+"storm": 1.8,
+"mode": "petro"
+}
+},
+{
+"id": "s380",
+"start": 500.54,
+"end": 501.38,
+"row": 82,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "sitter",
+"fr": "EWS",
+"move": "crane",
+"snowCover": 1,
+"mode": "petro"
+}
+},
+{
+"id": "s381",
+"start": 501.38,
+"end": 502.24,
+"row": 82,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "FS",
+"move": "tiltU",
+"snowCover": 0.4,
+"mode": "petro",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s382",
+"start": 502.24,
+"end": 503.1,
+"row": 82,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "saryKneel",
+"fr": "MWS",
+"move": "orbitL",
+"snowCover": 0.7,
+"storm": 1.8,
+"mode": "petro",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s383",
+"start": 503.1,
+"end": 503.96,
+"row": 82,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "sitter",
+"fr": "MS",
+"move": "push",
+"snowCover": 1,
+"mode": "petro",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s384",
+"start": 503.96,
+"end": 504.98,
+"row": 83,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeWait",
+"fr": "FS",
+"move": "tiltU",
+"so": {
+"night": 0.7,
+"fire": 0.1
+},
+"seed": 20,
+"foc": "body",
+"ang": "high"
+},
+"in": {
+"type": "fade",
+"dur": 0.5
+}
+},
+{
+"id": "s385",
+"start": 504.98,
+"end": 506.66,
+"row": 83,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeWait",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"so": {
+"night": 0.8,
+"fire": 0.05
+}
+}
+},
+{
+"id": "s386",
+"start": 506.65999999999997,
+"end": 508.64,
+"row": 84,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "boyWake",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"so": {
+"night": 1,
+"fire": 0.05,
+"doorX": 0.12
+}
+}
+},
+{
+"id": "s387",
+"start": 508.64,
+"end": 510.7,
+"row": 85,
+"params": {
+"tpl": "face",
+"who": "boy",
+"fr": "MCU",
+"set": "home",
+"yaw": -0.6,
+"lit": 0.5,
+"key": "#cfe0ff",
+"fear": 0.4,
+"spk": [
+"boy",
+508.76,
+512.16
+]
+}
+},
+{
+"id": "s388",
+"start": 510.7,
+"end": 512.04,
+"row": 85,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "emptyRoad",
+"fr": "MS",
+"move": "push",
+"so": {
+"night": 1,
+"fire": 0,
+"doorX": 0.5,
+"doorGap": 1,
+"doorWind": 1
+},
+"spk": [
+"boy",
+508.76,
+512.16
+]
+}
+},
+{
+"id": "s389",
+"start": 512.04,
+"end": 513.54,
+"row": 86,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeHush",
+"fr": "MS",
+"move": "crash",
+"foc": "head",
+"spk": [
+"wife",
+512.16,
+514.14
+]
+},
+"in": {
+"type": "whip",
+"dur": 0.25,
+"dir": -1
+}
+},
+{
+"id": "s390",
+"start": 513.54,
+"end": 515.07,
+"row": 86,
+"params": {
+"tpl": "hands",
+"v": "hushMouth",
+"set": "home",
+"spk": [
+"wife",
+512.16,
+514.14
+]
+}
+},
+{
+"id": "s391",
+"start": 515.07,
+"end": 516.6,
+"row": 86,
+"params": {
+"tpl": "scene",
+"set": "home",
+"act": "wifeHush",
+"fr": "MCU",
+"move": "push",
+"foc": "head",
+"seed": 20,
+"ang": "high",
+"spk": [
+"wife",
+512.16,
+514.14
+]
+}
+},
+{
+"id": "s392",
+"start": 516.6,
+"end": 518.3,
+"row": 87,
+"params": {
+"tpl": "tracks",
+"v": "ring",
+"move": "crane",
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s393",
+"start": 518.3,
+"end": 519.88,
+"row": 87,
+"params": {
+"tpl": "scene",
+"set": "yurtExt",
+"act": "emptyRoad",
+"fr": "WS",
+"move": "crane",
+"so": {
+"ring": 1,
+"dawn": 1
+},
+"mode": "petro"
+}
+},
+{
+"id": "s394",
+"start": 519.88,
+"end": 521.61,
+"row": 87,
+"params": {
+"tpl": "tracks",
+"v": "ring",
+"move": "push",
+"seed": 9,
+"mode": "petro"
+}
+},
+{
+"id": "s395",
+"start": 521.61,
+"end": 522.72,
+"row": 87,
+"params": {
+"tpl": "scene",
+"set": "yurtExt",
+"act": "emptyRoad",
+"fr": "FS",
+"move": "panR",
+"so": {
+"ring": 1,
+"dawn": 1,
+"yx": 0.3
+},
+"mode": "petro"
+}
+},
+{
+"id": "s396",
+"start": 522.72,
+"end": 524.8,
+"row": 88,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "menFind",
+"fr": "WS",
+"move": "panR",
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s397",
+"start": 524.8,
+"end": 527.02,
+"row": 88,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "menFind",
+"fr": "EWS",
+"move": "crane",
+"mode": "engr"
+}
+},
+{
+"id": "s398",
+"start": 527.02,
+"end": 529.26,
+"row": 88,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "MS",
+"move": "push",
+"foc": "body",
+"lit": 0.15,
+"mode": "engr"
+}
+},
+{
+"id": "s399",
+"start": 529.26,
+"end": 531.08,
+"row": 89,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "wifeKneel",
+"fr": "MWS",
+"move": "push",
+"mode": "engr"
+}
+},
+{
+"id": "s400",
+"start": 531.08,
+"end": 533.56,
+"row": 89,
+"params": {
+"tpl": "face",
+"who": "wife",
+"fr": "CU",
+"set": "thaw",
+"yaw": 0.5,
+"lit": 0.75,
+"key": "#f2eee4",
+"tear": 1,
+"fear": 0.6,
+"mode": "engr"
+}
+},
+{
+"id": "s401",
+"start": 533.56,
+"end": 535.34,
+"row": 89,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "wifeKneel",
+"fr": "MS",
+"move": "creep",
+"foc": "hand",
+"mode": "engr"
+}
+},
+{
+"id": "s402",
+"start": 535.34,
+"end": 536.99,
+"row": 90,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "ajeArrive",
+"fr": "FS",
+"move": "push",
+"foc": "body",
+"spk": [
+"aje",
+535.46,
+536.98
+]
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s403",
+"start": 536.99,
+"end": 538.64,
+"row": 90,
+"params": {
+"tpl": "face",
+"who": "aje",
+"fr": "MCU",
+"set": "thaw",
+"yaw": -0.5,
+"lit": 0.75,
+"key": "#f2eee4",
+"spk": [
+"aje",
+535.46,
+536.98
+]
+}
+},
+{
+"id": "s404",
+"start": 538.64,
+"end": 540.9,
+"row": 91,
+"params": {
+"tpl": "hands",
+"v": "fingerCount",
+"set": "thaw",
+"key": "#f2eee4"
+}
+},
+{
+"id": "s405",
+"start": 540.9,
+"end": 543.06,
+"row": 91,
+"params": {
+"tpl": "holes",
+"v": "frost",
+"n": 12,
+"seed": 911,
+"size": 0.6,
+"key": "#f2eee4",
+"move": "panL",
+"stagger": 0.12
+}
+},
+{
+"id": "s406",
+"start": 543.06,
+"end": 545.06,
+"row": 92,
+"params": {
+"tpl": "face",
+"who": "aje",
+"fr": "CU",
+"set": "thaw",
+"yaw": -0.3,
+"lit": 0.7,
+"key": "#f2eee4",
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s407",
+"start": 545.06,
+"end": 547.04,
+"row": 92,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "ajeArrive",
+"fr": "MS",
+"move": "creep",
+"foc": "head",
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+}
+},
+{
+"id": "s408",
+"start": 547.04,
+"end": 548.64,
+"row": 92,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "aldarFar",
+"fr": "EWS",
+"move": "creep",
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+}
+},
+{
+"id": "s409",
+"start": 548.64,
+"end": 550.68,
+"row": 92,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "kurgan",
+"act": "aldarWalk",
+"fr": "FS",
+"move": "panR",
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+}
+},
+{
+"id": "s410",
+"start": 550.68,
+"end": 552.68,
+"row": 92,
+"params": {
+"tpl": "face",
+"who": "aje",
+"fr": "ECU",
+"set": "thaw",
+"yaw": -0.2,
+"lit": 0.7,
+"key": "#f2eee4",
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+}
+},
+{
+"id": "s411",
+"start": 552.68,
+"end": 554.38,
+"row": 92,
+"params": {
+"tpl": "face",
+"who": "ghostOld",
+"fr": "MCU",
+"set": "bliz",
+"sv": "dark",
+"yaw": 0.2,
+"lit": 0.6,
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+}
+},
+{
+"id": "s412",
+"start": 554.38,
+"end": 556.08,
+"row": 92,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "wifeKneel",
+"fr": "WS",
+"move": "pull",
+"mode": "engr",
+"spk": [
+"aje",
+543.18,
+556.08
+]
+}
+},
+{
+"id": "s413",
+"start": 556.08,
+"end": 557.84,
+"row": 93,
+"params": {
+"tpl": "hands",
+"v": "woodPile",
+"set": "thaw"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s414",
+"start": 557.84,
+"end": 559.0,
+"row": 93,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "pyre",
+"fr": "WS",
+"move": "push"
+}
+},
+{
+"id": "s415",
+"start": 559.0,
+"end": 560.88,
+"row": 94,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "ashEmpty",
+"fr": "WS",
+"move": "crane",
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s416",
+"start": 560.88,
+"end": 562.8,
+"row": 94,
+"params": {
+"tpl": "tracks",
+"v": "line",
+"move": "panR",
+"dawn": 1,
+"mode": "engr"
+}
+},
+{
+"id": "s417",
+"start": 562.8,
+"end": 564.64,
+"row": 94,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "ashEmpty",
+"fr": "MS",
+"move": "panR",
+"foc": "head",
+"mode": "engr"
+}
+},
+{
+"id": "s418",
+"start": 564.64,
+"end": 566.76,
+"row": 95,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "emptyRoad",
+"fr": "EWS",
+"move": "crane",
+"mode": "petro",
+"so": {
+"crows": 2
+}
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s419",
+"start": 566.76,
+"end": 568.7,
+"row": 95,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "aldarMount",
+"fr": "WS",
+"move": "panR",
+"gait": "walk",
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s420",
+"start": 568.7,
+"end": 570.72,
+"row": 95,
+"params": {
+"tpl": "scene",
+"set": "aul",
+"act": "aldarMount",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"gait": "walk",
+"mode": "engr"
+}
+},
+{
+"id": "s421",
+"start": 570.72,
+"end": 572.88,
+"row": 95,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "emptyRoad",
+"fr": "WS",
+"move": "pull",
+"so": {
+"crows": 9
+},
+"mode": "engr"
+}
+},
+{
+"id": "s422",
+"start": 572.88,
+"end": 573.68,
+"row": 96,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "FS",
+"move": "pushHard",
+"foc": "head",
+"f": -1,
+"yaw": 0,
+"lit": 0.05
+},
+"in": {
+"type": "dip",
+"dur": 0.5
+}
+},
+{
+"id": "s423",
+"start": 573.68,
+"end": 574.465,
+"row": 96,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "sitter",
+"fr": "MS",
+"move": "push",
+"foc": "head",
+"f": -1,
+"yaw": -0.1
+}
+},
+{
+"id": "s424",
+"start": 574.465,
+"end": 575.25,
+"row": 96,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 3,
+"size": 1.87,
+"seed": 6740,
+"move": "creep"
+}
+},
+{
+"id": "s425",
+"start": 575.25,
+"end": 576.28,
+"row": 96,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "WS",
+"move": "creep",
+"yaw": 0,
+"mode": "petro"
+},
+"in": {
+"type": "ember",
+"dur": 0.5
+}
+},
+{
+"id": "s426",
+"start": 576.28,
+"end": 577.02,
+"row": 96,
+"params": {
+"tpl": "scene",
+"set": "thaw",
+"act": "sitter",
+"fr": "MWS",
+"move": "push",
+"foc": "head",
+"f": -1,
+"yaw": 0,
+"lit": 0.05,
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s427",
+"start": 577.02,
+"end": 577.68,
+"row": 96,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "sitter",
+"fr": "MCU",
+"move": "creep",
+"foc": "head",
+"f": -1,
+"yaw": -0.1,
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s428",
+"start": 577.68,
+"end": 578.39,
+"row": 96,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 5,
+"size": 1.59,
+"seed": 6753,
+"move": "crane"
+}
+},
+{
+"id": "s429",
+"start": 578.39,
+"end": 579.2,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 6,
+"seed": 971,
+"size": 0.9
+}
+},
+{
+"id": "s430",
+"start": 579.2,
+"end": 580.2,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 3,
+"seed": 972,
+"size": 1.3,
+"move": "panL"
+}
+},
+{
+"id": "s431",
+"start": 580.2,
+"end": 580.97,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 8,
+"seed": 973,
+"size": 0.75,
+"whisper": 1
+}
+},
+{
+"id": "s432",
+"start": 580.97,
+"end": 581.92,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 11,
+"seed": 974,
+"size": 0.6,
+"move": "pull"
+}
+},
+{
+"id": "s433",
+"start": 581.92,
+"end": 582.86,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 8,
+"seed": 975,
+"whisper": 1
+}
+},
+{
+"id": "s434",
+"start": 582.86,
+"end": 583.72,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 1,
+"size": 2.5,
+"seed": 976,
+"who0": 2,
+"whisper": 1
+}
+},
+{
+"id": "s435",
+"start": 583.72,
+"end": 584.526,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 1,
+"size": 2.4,
+"seed": 977,
+"move": "pushHard"
+}
+},
+{
+"id": "s436",
+"start": 584.526,
+"end": 585.3,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 7,
+"seed": 6859,
+"whisper": 1,
+"lunge": 0.2,
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s437",
+"start": 585.3,
+"end": 586.18,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 8,
+"seed": 6810,
+"size": 0.77,
+"move": "creep"
+}
+},
+{
+"id": "s438",
+"start": 586.18,
+"end": 586.975,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 5,
+"seed": 6817,
+"size": 1.1,
+"move": "orbitR"
+}
+},
+{
+"id": "s439",
+"start": 586.975,
+"end": 587.77,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "face",
+"n": 10,
+"seed": 6824,
+"size": 0.64,
+"whisper": 1,
+"move": "creep"
+}
+},
+{
+"id": "s440",
+"start": 587.77,
+"end": 588.565,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "frostface",
+"n": 13,
+"seed": 6831,
+"size": 0.51,
+"move": "orbitL"
+}
+},
+{
+"id": "s441",
+"start": 588.565,
+"end": 589.36,
+"row": 97,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 10,
+"seed": 6838,
+"whisper": 1,
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s442",
+"start": 589.36,
+"end": 590.16,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "nextWinter",
+"fr": "WS",
+"move": "push",
+"storm": 1.6
+}
+},
+{
+"id": "s443",
+"start": 590.16,
+"end": 590.98,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "nextWinter",
+"fr": "MWS",
+"move": "creep"
+}
+},
+{
+"id": "s444",
+"start": 590.98,
+"end": 591.68,
+"row": 98,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 15,
+"seed": 981,
+"size": 0.5,
+"move": "push"
+}
+},
+{
+"id": "s445",
+"start": 591.68,
+"end": 592.58,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "nextWinter",
+"fr": "FS",
+"move": "pushHard"
+}
+},
+{
+"id": "s446",
+"start": 592.58,
+"end": 593.3,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "nextWinter",
+"fr": "MS",
+"move": "push",
+"foc": "head"
+}
+},
+{
+"id": "s447",
+"start": 593.3,
+"end": 594.04,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "nextWinter",
+"fr": "FS",
+"move": "creep",
+"storm": 1.6,
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s448",
+"start": 594.04,
+"end": 594.86,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "skulls",
+"act": "nextWinter",
+"fr": "EWS",
+"move": "tiltU",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s449",
+"start": 594.86,
+"end": 595.735,
+"row": 98,
+"params": {
+"tpl": "holes",
+"v": "wind",
+"n": 17,
+"seed": 6880,
+"size": 0.42,
+"move": "creep"
+}
+},
+{
+"id": "s450",
+"start": 595.735,
+"end": 596.56,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "moon",
+"act": "nextWinter",
+"fr": "MWS",
+"move": "push",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+}
+},
+{
+"id": "s451",
+"start": 596.56,
+"end": 597.46,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "dark",
+"act": "nextWinter",
+"fr": "MCU",
+"move": "creep",
+"foc": "head",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s452",
+"start": 597.46,
+"end": 598.36,
+"row": 98,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "nextWinter",
+"fr": "MWS",
+"move": "crane",
+"storm": 1.6,
+"seed": 33,
+"foc": "body",
+"ang": "dutch"
+}
+},
+{
+"id": "s453",
+"start": 598.36,
+"end": 599.203,
+"row": 99,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "dark",
+"yaw": -0.3,
+"lit": 0.7,
+"smile": 1.3,
+"noBlink": true,
+"seed": 111,
+"move": "panR",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+}
+},
+{
+"id": "s454",
+"start": 599.203,
+"end": 600.06,
+"row": 99,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECUm",
+"set": "bliz",
+"sv": "lake",
+"yaw": -0.3,
+"lit": 0.6,
+"smile": 1.3,
+"eyes": "red",
+"red": 0.7,
+"redAt": 0.1,
+"seed": 189,
+"move": "handheld",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s455",
+"start": 600.06,
+"end": 600.9,
+"row": 99,
+"params": {
+"tpl": "scare",
+"v": "demon",
+"hitAt": 0.05,
+"chatter": 1,
+"seed": 20,
+"ang": "high",
+"move": "creep",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s456",
+"start": 600.9,
+"end": 601.74,
+"row": 99,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "lake",
+"yaw": -0.3,
+"lit": 0.65,
+"smile": 1.4,
+"seed": 176,
+"move": "crane",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+}
+},
+{
+"id": "s457",
+"start": 601.74,
+"end": 602.58,
+"row": 99,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "CU",
+"set": "bliz",
+"sv": "ravine",
+"yaw": -0.3,
+"lit": 0.7,
+"smile": 1.3,
+"noBlink": true,
+"seed": 371,
+"move": "tiltU",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+}
+},
+{
+"id": "s458",
+"start": 602.58,
+"end": 603.42,
+"row": 99,
+"params": {
+"tpl": "face",
+"who": "aldar",
+"fr": "ECU",
+"set": "bliz",
+"sv": "ravine",
+"yaw": -0.3,
+"lit": 0.6,
+"smile": 1.3,
+"eyes": "red",
+"red": 0.7,
+"redAt": 0.1,
+"seed": 215,
+"move": "orbitL",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s459",
+"start": 603.42,
+"end": 604.26,
+"row": 99,
+"params": {
+"tpl": "scare",
+"v": "demon",
+"hitAt": 0.05,
+"chatter": 1,
+"seed": 33,
+"ang": "dutch",
+"move": "crane",
+"spk": [
+"aldar",
+598.48,
+603.77
+]
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s460",
+"start": 604.26,
+"end": 605.26,
+"row": 100,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТАМА",
+"#FF3D2A",
+150
+]
+],
+"c0": "#1e2638",
+"c1": "#04060a",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+}
+},
+{
+"id": "s461",
+"start": 605.26,
+"end": 605.98,
+"row": 100,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 9,
+"seed": 1001,
+"whisper": 1
+}
+},
+{
+"id": "s462",
+"start": 605.98,
+"end": 606.62,
+"row": 100,
+"params": {
+"tpl": "scare",
+"v": "eyes",
+"n": 40,
+"red": 0,
+"bg": "#0a0d14",
+"seed": 33,
+"ang": "dutch",
+"move": "crane"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s463",
+"start": 606.62,
+"end": 607.59,
+"row": 100,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТА",
+null,
+120
+],
+[
+"ДЕМЕ",
+"#FF3D2A",
+150
+]
+],
+"c0": "#20293d"
+}
+},
+{
+"id": "s464",
+"start": 607.59,
+"end": 608.449,
+"row": 100,
+"params": {
+"tpl": "scare",
+"v": "coatOpen",
+"hitAt": 0.05,
+"red": 0.8,
+"seed": 33,
+"ang": "dutch",
+"move": "crane"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s465",
+"start": 608.449,
+"end": 608.98,
+"row": 100,
+"params": {
+"tpl": "holes",
+"v": "newhole",
+"n": 1,
+"size": 1.2,
+"seed": 1002,
+"move": "pushHard"
+}
+},
+{
+"id": "s466",
+"start": 608.98,
+"end": 609.62,
+"row": 100,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"КЕЛЕСІ ТЕСІК —",
+null,
+96
+],
+[
+"СЕНІКІ",
+"#FF3D2A",
+160
+]
+],
+"c0": "#2a1010",
+"c1": "#050203",
+"glitch": 0.5
+}
+},
+{
+"id": "s467",
+"start": 609.62,
+"end": 610.34,
+"row": 100,
+"params": {
+"tpl": "scare",
+"v": "claws",
+"red": 0.9,
+"seed": 20,
+"ang": "high",
+"move": "creep"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s468",
+"start": 610.34,
+"end": 610.98,
+"row": 100,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 1,
+"size": 3,
+"seed": 1003,
+"move": "crash",
+"red": 0.5
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s469",
+"start": 610.98,
+"end": 611.94,
+"row": 100,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТАМА",
+"#FF3D2A",
+150
+]
+],
+"c0": "#1e2638",
+"c1": "#04060a",
+"seed": 33,
+"ang": "dutch",
+"move": "crane"
+}
+},
+{
+"id": "s470",
+"start": 611.94,
+"end": 612.785,
+"row": 100,
+"params": {
+"tpl": "holes",
+"v": "mix",
+"n": 11,
+"seed": 7020,
+"whisper": 1,
+"size": 0.85,
+"move": "creep"
+}
+},
+{
+"id": "s471",
+"start": 612.785,
+"end": 613.63,
+"row": 100,
+"params": {
+"tpl": "scare",
+"v": "eyes",
+"n": 40,
+"red": 0,
+"bg": "#0a0d14",
+"seed": 46,
+"ang": "eye",
+"move": "handheld"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s472",
+"start": 613.63,
+"end": 614.475,
+"row": 100,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТА",
+null,
+120
+],
+[
+"ДЕМЕ",
+"#FF3D2A",
+150
+]
+],
+"c0": "#20293d",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+}
+},
+{
+"id": "s473",
+"start": 614.475,
+"end": 615.32,
+"row": 100,
+"params": {
+"tpl": "scare",
+"v": "coatOpen",
+"hitAt": 0.05,
+"red": 0.8,
+"seed": 46,
+"ang": "eye",
+"move": "handheld"
+},
+"in": {
+"type": "smash",
+"dur": 0.3
+}
+},
+{
+"id": "s474",
+"start": 615.32,
+"end": 617.26,
+"row": 101,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ҮРЕЙ",
+"#e9f2fb",
+220
+]
+],
+"icon": "eye",
+"c0": "#1b2335"
+}
+},
+{
+"id": "s475",
+"start": 617.26,
+"end": 619.04,
+"row": 101,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТА",
+"#FF3D2A",
+150
+],
+[
+"ДЕР МЕ ЕДІҢ?",
+null,
+100
+]
+],
+"c0": "#1e2638"
+}
+},
+{
+"id": "s476",
+"start": 619.04,
+"end": 621.2,
+"row": 101,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "sitter",
+"fr": "EWS",
+"move": "creep",
+"snowCover": 1,
+"mode": "engr"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s477",
+"start": 621.2,
+"end": 623.01,
+"row": 101,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ПІКІРГЕ",
+null,
+110
+],
+[
+"ЖАЗ",
+"#FF3D2A",
+140
+]
+],
+"icon": "eye",
+"c0": "#1e2638",
+"nocap": 1
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+},
+{
+"id": "s478",
+"start": 623.01,
+"end": 624.821,
+"row": 101,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ҮРЕЙ",
+"#e9f2fb",
+220
+]
+],
+"icon": "eye",
+"c0": "#1b2335",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+}
+},
+{
+"id": "s479",
+"start": 624.821,
+"end": 626.631,
+"row": 101,
+"params": {
+"tpl": "card",
+"lines": [
+[
+"ТОҚТА",
+"#FF3D2A",
+150
+],
+[
+"ДЕР МЕ ЕДІҢ?",
+null,
+100
+]
+],
+"c0": "#1e2638",
+"seed": 20,
+"ang": "high",
+"move": "creep"
+}
+},
+{
+"id": "s480",
+"start": 626.631,
+"end": 628.441,
+"row": 101,
+"params": {
+"tpl": "scene",
+"set": "bliz",
+"sv": "whiteout",
+"act": "sitter",
+"fr": "MS",
+"move": "tiltU",
+"snowCover": 1,
+"mode": "engr",
+"seed": 20,
+"foc": "body",
+"ang": "high"
+},
+"in": {
+"type": "page",
+"dur": 0.55
+}
+}
+]
+}

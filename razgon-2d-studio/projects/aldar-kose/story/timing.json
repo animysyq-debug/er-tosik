@@ -1,0 +1,1750 @@
+{
+"rows": [
+{
+"n": 1,
+"s": 1.32,
+"e": 3.18,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "Көктемде қар ерідті. [ҮЗІЛІС 1 сек]",
+"visual": "Extreme wide: endless spring steppe, grey melting snow, a single dark figure sitting upright in the middle, tiny",
+"sfx": "Thin wind, dripping meltwater"
+},
+{
+"n": 2,
+"s": 4.36,
+"e": 6.66,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "Даланың ортасында бір адам отыр екен.",
+"visual": "Slow push-in on the figure from behind: a man in a ragged coat full of holes, wind moving through the holes",
+"sfx": "Wind whistling through fabric"
+},
+{
+"n": 3,
+"s": 9.16,
+"e": 10.18,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "[ҮЗІЛІС 2 сек] Күліп отыр.",
+"visual": "Close-up from side: frost-white cheek, the corner of a frozen smile (no gore, face mostly in shadow)",
+"sfx": "Low drone starts"
+},
+{
+"n": 4,
+"s": 11.56,
+"e": 19.16,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "Үстінде — мың тесік тон. Ал оның өз тоны... түлкі ішігі... жоқ. Аты да жоқ.",
+"visual": "Macro: the coat's holes, dozens of them, each edge stiff with frost",
+"sfx": "Fabric creak"
+},
+{
+"n": 5,
+"s": 20.66,
+"e": 25.09,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "Аязды түнде далада ән салып келе жатқан жолаушыға тоқтама. [ҮЗІЛІС 2 сек]",
+"visual": "Black frame",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 6,
+"s": 28.88,
+"e": 32.78,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "Әсіресе оның үстінде жыртық тон болса.",
+"visual": "Night blizzard, distant silhouette walking, faint cheerful singing carried by wind",
+"sfx": "Far-off male voice humming (no melody instrument), wind"
+},
+{
+"n": 7,
+"s": 33.11,
+"e": 39.42,
+"section": "1. ХУК (0:00–0:35)",
+"vo": "Бұл ертегіні бәріміз күліп тыңдадық. Ал тонды бұрын кім кигенін... соңында айтамын.",
+"visual": "Title burned into frosted felt: «АЛДАР КӨСЕ»",
+"sfx": "Deep boom, then [ТЫНЫШТЫҚ]"
+},
+{
+"n": 8,
+"s": 41.92,
+"e": 45.52,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Сол қыста Сарыбай көрші ауылдың тойында отырды.",
+"visual": "Warm interior of a feast yurt, oil lamps, guests laughing, a heavy fox-fur coat (түлкі ішік) hung in the place of honour",
+"sfx": "Real crowd murmur, fire, cups"
+},
+{
+"n": 9,
+"s": 47.58,
+"e": 53.66,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "— Бұл ішікті қырық түлкінің терісінен тіктірдім. Бұған аяз өтпейді!",
+"visual": "Medium: Sarybai, plump, red-cheeked, stroking the fur",
+"sfx": "Laughter"
+},
+{
+"n": 10,
+"s": 53.66,
+"e": 58.06,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Жұрт күлді. Тек бұрышта отырған кәрі әже ғана күлмеді.",
+"visual": "Guests' eyes glinting at the fur; one old woman in the corner not laughing",
+"sfx": "Laughter fades under"
+},
+{
+"n": 11,
+"s": 58.08,
+"e": 62.64,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "— Түнде жолға шықпа. Боран көтеріледі. Біреу атыңды атаса — жауап берме.",
+"visual": "Flashback, same morning: wife (байбіше) at their yurt door, worried",
+"sfx": "Wind outside, felt flap"
+},
+{
+"n": 12,
+"s": 62.76,
+"e": 66.14,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Сарыбай әйелінің сөзін тойдың шуымен бірге ұмытты.",
+"visual": "Back to feast: Sarybai stands, puts on the fur, laughs",
+"sfx": "Crowd noise"
+},
+{
+"n": 13,
+"s": 66.38,
+"e": 74.02,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "— Балам... жолда көсе кездессе, онымен саудаласпа. Сақалы жоқтың жасы жоқ.",
+"visual": "The old woman grabs his sleeve at the door, whispers",
+"sfx": "Wind gust as door opens"
+},
+{
+"n": 14,
+"s": 76.54,
+"e": 80.62,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "— Көседен мен қорықпаймын, әже. Менде ішік бар.",
+"visual": "Sarybai pulls his sleeve away, mounts a fine white horse (ақбоз ат)",
+"sfx": "Real horse snort, hooves on snow"
+},
+{
+"n": 15,
+"s": 85.41,
+"e": 88.64,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Ол түн ортасында жолға шықты. Жалғыз.",
+"visual": "Wide: rider leaving the glowing aul into dark steppe",
+"sfx": "Wind rising"
+},
+{
+"n": 16,
+"s": 89.28,
+"e": 91.96,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Ауылдың соңғы итері соңынан үріп шықты...",
+"visual": "Last yurt at the aul edge: a dog runs out barking after him",
+"sfx": "Real dog barking"
+},
+{
+"n": 17,
+"s": 94.13,
+"e": 95.54,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "...сосын кенет тоқтады.",
+"visual": "The dog stops dead, ears flat, staring past the rider into the dark",
+"sfx": "Barking cut off, [ТЫНЫШТЫҚ]"
+},
+{
+"n": 18,
+"s": 96.03,
+"e": 101.38,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Бір үйде бесіктегі сәби шырқырап жылап қоя берді.",
+"visual": "Inside a nearby yurt: a baby starts crying, mother rocks the cradle, looks toward the door",
+"sfx": "Real baby crying, cradle creak"
+},
+{
+"n": 19,
+"s": 102.13,
+"e": 106.14,
+"section": "2. ТҮН ТҮСЕДІ (0:35–1:50)",
+"vo": "Ит пен сәби оны көрді. Сарыбай көрмеді. Әзірге.",
+"visual": "Back on Sarybai from behind, small in the vast dark",
+"sfx": "Baby crying fades into wind"
+},
+{
+"n": 20,
+"s": 108.12,
+"e": 113.35,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Боран бір сәтте көтерілді. Жол жоғалды. Жұлдыз жоғалды.",
+"visual": "Blizzard hits: snow horizontal, horse lowering its head",
+"sfx": "Roaring wind"
+},
+{
+"n": 21,
+"s": 114.16,
+"e": 118.1,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Қырық түлкінің терісі... бірінші рет суық өткізді.",
+"visual": "Close-up: Sarybai's hands in fur mittens trembling on the reins",
+"sfx": "Teeth chattering"
+},
+{
+"n": 22,
+"s": 118.2,
+"e": 120.04,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Ақбоз ат тұрып қалды.",
+"visual": "Horse stops, ears forward, refusing to go",
+"sfx": "Horse snorting nervously"
+},
+{
+"n": 23,
+"s": 121.18,
+"e": 123.7,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Сосын Сарыбай оны естіді.",
+"visual": "Sarybai's face, listening",
+"sfx": "Wind drops slightly"
+},
+{
+"n": 24,
+"s": 124.1,
+"e": 127.2,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "[ТЫНЫШТЫҚ] ...әннің даусын.",
+"visual": "Dark snow wall, a faint human voice singing cheerfully somewhere in it",
+"sfx": "Distant cheerful male voice singing a cappella, words unclear"
+},
+{
+"n": 25,
+"s": 134.24,
+"e": 135.22,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "— Кім бар?!",
+"visual": "Sarybai",
+"sfx": "Wind swallows his shout"
+},
+{
+"n": 26,
+"s": 138.12,
+"e": 140.14,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Борандың ішінен жаяу адам шықты.",
+"visual": "A figure slowly appears through snow: on foot, thin, coat in tatters flapping, walking easily against the wind",
+"sfx": "Footsteps crunching, unhurried"
+},
+{
+"n": 27,
+"s": 140.74,
+"e": 146.58,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Үстінде тон деуге келмейтін бір жыртық киім. Тесігінен боран кіріп, тесігінен шығып жатыр.",
+"visual": "Medium: the stranger's coat — patched, torn, holes everywhere, snow blowing straight through it",
+"sfx": "Wind whistling through holes"
+},
+{
+"n": 28,
+"s": 146.84,
+"e": 152.22,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Бетінде бір тал сақал жоқ. Жасы — жиырма ма, алпыс па, айыру қиын.",
+"visual": "Close-up face, side lit by nothing: smooth, beardless, could be twenty or sixty",
+"sfx": "Low drone"
+},
+{
+"n": 29,
+"s": 152.62,
+"e": 154.86,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Бетіне қонған қар ерімейді.",
+"visual": "Macro: snowflakes landing on his cheek and lashes, NOT melting",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 30,
+"s": 156.4,
+"e": 160.74,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Ал өзі... жымиып, ән салып келеді. Тоңбайды.",
+"visual": "He smiles warmly, keeps singing",
+"sfx": "His humming, close and warm"
+},
+{
+"n": 31,
+"s": 161.96,
+"e": 167.84,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Ат желе жөнелді. Ол жаяу. Бірақ қалмай, қатар келе жатыр.",
+"visual": "Horse backs away; the stranger walks beside it, matching a trot while only walking",
+"sfx": "Hooves faster; his steps stay slow and even"
+},
+{
+"n": 32,
+"s": 168.02,
+"e": 170.6,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "— Сарыбай аға, тоңып келесіз бе?",
+"visual": "Stranger turns head to Sarybai, friendly",
+"sfx": "Wind cut low"
+},
+{
+"n": 33,
+"s": 171.76,
+"e": 180.64,
+"section": "3. БОРАНДАҒЫ ӘН (1:50–3:20)",
+"vo": "Сарыбай атын айтқан жоқ еді. [ҮЗІЛІС 2 сек] Байбішесінің сөзі есіне түсті. Бірақ кеш еді — ол жауап беріп қойған.",
+"visual": "Sarybai frozen in fear",
+"sfx": "Heartbeat, [ТЫНЫШТЫҚ]"
+},
+{
+"n": 34,
+"s": 182.52,
+"e": 183.96,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Сен... кімсің?",
+"visual": "Two-shot: rider and walker side by side in the blizzard, walker's tatters flapping",
+"sfx": "Wind"
+},
+{
+"n": 35,
+"s": 188.18,
+"e": 195.0,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Мені бәрі біледі, аға. Алдар деңіз. Көсе деңіз. Екеуі де дұрыс.",
+"visual": "Stranger laughs softly",
+"sfx": "Soft laugh, wind"
+},
+{
+"n": 36,
+"s": 195.36,
+"e": 205.04,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Сарыбай Алдар Көсе туралы ертегі естіген еді. Күлкілі ертегілер. Бірақ ешқайсысында Алдардың қыста жаяу жүретіні айтылмаған.",
+"visual": "Sarybai pulls the fur tighter; frost forms on his eyebrows",
+"sfx": "Teeth chattering"
+},
+{
+"n": 37,
+"s": 206.96,
+"e": 213.68,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Мына аязда... ана жыртық тонмен... қалай тоңбайсың?",
+"visual": "Sarybai",
+"sfx": "Shivering breath"
+},
+{
+"n": 38,
+"s": 212.9,
+"e": 222.3,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Е, аға! Бұл жай тон емес. Ғажайып тон! Жел бір тесігінен кіреді де, екінші тесігінен шығып кетеді. Ішінде ештеңе тұрмайды.",
+"visual": "Aldar spreads his arms, holes wide open to the wind, delighted",
+"sfx": "Wind howling through the coat like a flute"
+},
+{
+"n": 39,
+"s": 222.68,
+"e": 227.42,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Ертегіде бай бұған сенеді. Біз күлеміз: қандай ақымақ!",
+"visual": "Close on Sarybai's eyes: greed through fear",
+"sfx": "Low drone"
+},
+{
+"n": 40,
+"s": 229.88,
+"e": 236.98,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Бірақ ертегі бір нәрсені айтпайды. Аязда бәрі тоңады. Тоңбайтын — тірі емес.",
+"visual": "Close on Aldar's eyes: no reflection of the snow in them",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 41,
+"s": 239.92,
+"e": 247.42,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Сарыбайдың саусақтары сезімнен қалды. Қымбат ішік оны қорғамай тұр еді. Әлде... біреу қорғатпай тұр ма?",
+"visual": "Sarybai's fingers inside the mitten turning white (shown via mitten stiffening, no gore)",
+"sfx": "Ice crackling"
+},
+{
+"n": 42,
+"s": 249.58,
+"e": 254.92,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Алдар атты айнала жүрді. Ат оған бетін бұрып тұрды. Арқасын бермеді.",
+"visual": "Aldar walks a slow circle around the horse; the horse turns with him, wild-eyed",
+"sfx": "Horse whinny, nervous stamping"
+},
+{
+"n": 43,
+"s": 256.04,
+"e": 258.76,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Жақсы ат екен. Иесінен ақылды.",
+"visual": "Aldar strokes the horse's neck; it goes rigid and silent",
+"sfx": "Horse falls silent"
+},
+{
+"n": 44,
+"s": 260.98,
+"e": 263.94,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Сенің тоныңда... тағы не бар?",
+"visual": "Sarybai, voice breaking",
+"sfx": "Wind"
+},
+{
+"n": 45,
+"s": 264.1,
+"e": 268.86,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Жылу бар. Бұрынғы иелерінің жылуы. Бәрі осында қалды.",
+"visual": "Aldar leans close, whispering like a secret",
+"sfx": "Whisper with breath, very close"
+},
+{
+"n": 46,
+"s": 270.2,
+"e": 275.28,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Сарыбай тесікке қарады. Ішінде мата жоқ сияқты. Тек қараңғылық.",
+"visual": "Macro: inside one hole of the coat, darkness that seems deeper than cloth",
+"sfx": "Faint second whisper inside the wind, words unclear"
+},
+{
+"n": 47,
+"s": 276.52,
+"e": 282.58,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Ол бұл сөзді естімегенсіді. Аяз естігенін ұмыттырады.",
+"visual": "Sarybai shakes his head, the frost on his beard cracking",
+"sfx": "Ice cracking"
+},
+{
+"n": 48,
+"s": 284.68,
+"e": 287.34,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Жарайды, аға. Жолыңыз болсын. Мен кеттім.",
+"visual": "Aldar steps back, smiling, and starts to walk away into the storm",
+"sfx": "Footsteps moving away, his singing resumes"
+},
+{
+"n": 49,
+"s": 290.06,
+"e": 296.76,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "Ертегінің бәрі осы сәтте шешіледі. Алдар кетіп бара жатыр. Бай оны тоқтатпаса — тірі қалады.",
+"visual": "Sarybai alone, wind louder, the singing fading",
+"sfx": "Singing fading, [ҮЗІЛІС 2 сек]"
+},
+{
+"n": 50,
+"s": 297.89000000000004,
+"e": 298.34,
+"section": "4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)",
+"vo": "— Тоқта!",
+"visual": "Sarybai opens his mouth",
+"sfx": "Singing stops instantly, [ТЫНЫШТЫҚ]"
+},
+{
+"n": 51,
+"s": 300.16,
+"e": 306.96,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Алдар бұрылмады. Тек тоқтады. Ол бұл сөзді күтіп тұрған еді.",
+"visual": "The figure stops in the snow without turning around",
+"sfx": "Wind only"
+},
+{
+"n": 52,
+"s": 309.2,
+"e": 311.68,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "— Тоныңды сат. Маған бер!",
+"visual": "Sarybai",
+"sfx": "Shivering"
+},
+{
+"n": 53,
+"s": 313.24,
+"e": 318.16,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "— Сатпаймын, аға. Бұл тон мені жиырма қыстан аман алып шықты.",
+"visual": "Aldar turns slowly, face kind",
+"sfx": "Low drone"
+},
+{
+"n": 54,
+"s": 318.94,
+"e": 321.72,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "— Ішігімді берем! Түлкі ішік! Қырық түлкі!",
+"visual": "Sarybai tearing at his fur coat's ties with stiff hands",
+"sfx": "Leather ties creaking"
+},
+{
+"n": 55,
+"s": 321.9,
+"e": 327.18,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "— Ішік жылы ғой... Бірақ мен жаяумын. Тонсыз жаяу адам алысқа бармайды.",
+"visual": "Aldar looks at the fur, then at the horse",
+"sfx": "Horse snorts"
+},
+{
+"n": 56,
+"s": 327.18,
+"e": 330.24,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "— Атымды да ал! Ақбозды ал! Тек тоныңды бер!",
+"visual": "Sarybai",
+"sfx": "His voice cracking"
+},
+{
+"n": 57,
+"s": 334.9,
+"e": 342.38,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Ертегіде дәл осылай болды. Бай ішігін де, атын да өз қолымен берді. Ешкім тартып алған жоқ.",
+"visual": "Close on Aldar's mouth smiling",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 58,
+"s": 346.14,
+"e": 350.84,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Алдар жыртық тонын шешті. Сарыбай оның астына қарамауға тырысты.",
+"visual": "Aldar takes off the ragged coat; underneath, only shadow (we never see his body)",
+"sfx": "Fabric rustle, wind"
+},
+{
+"n": 59,
+"s": 352.54,
+"e": 355.92,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Түлкі ішік оған дәл келді. Өзіне тігілгендей.",
+"visual": "Aldar puts on the fox fur; it fits perfectly, as if sewn for him",
+"sfx": "Fur rustling, a satisfied sigh"
+},
+{
+"n": 60,
+"s": 357.04,
+"e": 358.84,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Сарыбай жыртық тонды киді.",
+"visual": "Sarybai pulls on the ragged coat",
+"sfx": "Heavy fabric"
+},
+{
+"n": 61,
+"s": 359.86,
+"e": 362.2,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Алғашқы минут... жылы болды.",
+"visual": "Sarybai's face relaxes in surprise",
+"sfx": "Wind drops, a strange warm hum"
+},
+{
+"n": 62,
+"s": 362.56,
+"e": 370.98,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Себебі ішінде біреудің жылуы қалған еді. [ҮЗІЛІС 2 сек] Алдардікі емес. Алдардың жылуы жоқ.",
+"visual": "Close-up on the coat's lining: warm, as if someone just took it off",
+"sfx": "Faint breathing that isn't Sarybai's"
+},
+{
+"n": 63,
+"s": 371.52,
+"e": 377.38,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Алдар ақбоз атқа мінді. Ат дыбыс шығармады.",
+"visual": "Aldar mounts the white horse; the horse obeys without a sound",
+"sfx": "Saddle creak, no horse sounds"
+},
+{
+"n": 64,
+"s": 377.48,
+"e": 383.6,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "— Рахмет, Сарыбай аға. Тоныма жақсы қараңыз. Ол сізді енді жібермейді.",
+"visual": "Aldar looks down, cheerful",
+"sfx": "Wind returns"
+},
+{
+"n": 65,
+"s": 405.26,
+"e": 411.6,
+"section": "5. ТОН АЙЫРБАС (5:10–6:40)",
+"vo": "Ол әндетіп кетті. Сарыбай сол әннің ішінен бір дауысты таныды. Өз дауысын.",
+"visual": "Aldar rides off into the storm, singing; the song now has Sarybai's voice in it, faintly",
+"sfx": "Singing with a second, familiar voice layered under, fading"
+},
+{
+"n": 66,
+"s": 413.6,
+"e": 417.39,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Енді Сарыбай жалғыз. Жаяу. Атсыз.",
+"visual": "Wide: Sarybai alone on foot in the white void, no horse, no tracks",
+"sfx": "Wind, his footsteps sinking in snow"
+},
+{
+"n": 67,
+"s": 418.34,
+"e": 419.86,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Бөтен жылу ұзаққа бармады.",
+"visual": "The warmth fades: his breath clouds thicken",
+"sfx": "Low drone drops"
+},
+{
+"n": 68,
+"s": 420.58,
+"e": 425.92,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Жел бір тесігінен кірді. Екінші тесігінен шықты. Алдар өтірік айтпаған екен.",
+"visual": "Wind hits; we see it enter one hole and leave through another, like a breath",
+"sfx": "Wind passing through, like an inhale and exhale"
+},
+{
+"n": 69,
+"s": 426.74,
+"e": 429.48,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Бірақ әр тесіктен шыққан жел... бос шықпады.",
+"visual": "Close-up: Sarybai's ear; the wind in the holes forms faint words",
+"sfx": "Whispered syllables in the wind"
+},
+{
+"n": 70,
+"s": 429.48,
+"e": 430.92,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "— Тоңып келесің бе, аға?..",
+"visual": "Sarybai freezes, listening",
+"sfx": "Whisper, very close, cold"
+},
+{
+"n": 71,
+"s": 434.16,
+"e": 439.4,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Ол артына бұрылды. Ешкім жоқ. Дауыс — тонның ішінде.",
+"visual": "He spins around: nobody",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 72,
+"s": 440.86,
+"e": 448.43,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Бір тесіктен — шал дауысы. Бір тесіктен — жас жігіт. Бірінен — әйел. Бәрі бір нәрсені қайталайды.",
+"visual": "Macro montage: hole after hole, each with a different whisper",
+"sfx": "Overlapping whispers"
+},
+{
+"n": 73,
+"s": 448.43,
+"e": 450.92,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "— Тоқта деме... Тоқта деме... Тоқта деме...",
+"visual": "Layered voices",
+"sfx": "Whispers swirling around stereo field"
+},
+{
+"n": 74,
+"s": 453.16,
+"e": 459.36,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Ол тонды шешпек болды. Байлауы шешілмеді. Ине мен жіп мұздай қатып қалған.",
+"visual": "Sarybai tears at the coat to take it off; the ties will not loosen, frozen solid",
+"sfx": "Ice cracking, frantic breathing"
+},
+{
+"n": 75,
+"s": 459.36,
+"e": 464.06,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Саусақтары тыңдамады. Тон оны жібермеді. Алдар айтқандай.",
+"visual": "Close-up hands (in shadow): fingers too numb to grip",
+"sfx": "Fabric tightening creak"
+},
+{
+"n": 76,
+"s": 464.06,
+"e": 468.92,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Алыстан от көрінді. Ауыл! Сарыбай соған қарай жүрді.",
+"visual": "Far away in the storm: a faint light, like a yurt's smoke hole glow",
+"sfx": "Wind, hopeful breath"
+},
+{
+"n": 77,
+"s": 468.92,
+"e": 473.71,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Жүрді. Жүрді. От жақындамады.",
+"visual": "He walks and walks; the light never comes closer",
+"sfx": "Footsteps slower, heavier"
+},
+{
+"n": 78,
+"s": 474.06,
+"e": 480.82,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Ол от емес еді. Ол — қолына шам ұстаған салт атты. Үстінде түлкі ішік. Әндетіп барады.",
+"visual": "Reveal: the light is a lantern carried by a rider in a fox fur coat, far ahead, singing",
+"sfx": "Distant singing returns"
+},
+{
+"n": 79,
+"s": 480.82,
+"e": 484.05,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Сарыбай тізерлеп отыра кетті.",
+"visual": "Sarybai drops to his knees in snow",
+"sfx": "Body falling into soft snow"
+},
+{
+"n": 80,
+"s": 484.36,
+"e": 490.5,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Сосын... ол да әндете бастады. Өзі қаламай.",
+"visual": "Close-up face in profile: he begins to hum the same song without wanting to",
+"sfx": "Sarybai's weak voice humming Aldar's tune"
+},
+{
+"n": 81,
+"s": 490.5,
+"e": 497.0,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Аяз тонның бетін жапты. Ал кеудесінің тұсында... жаңа бір тесік ашылды.",
+"visual": "Frost spreading over the coat; one NEW hole slowly opening in the fabric over his chest (no gore, only cloth)",
+"sfx": "Fabric tearing, slow, then [ТЫНЫШТЫҚ]"
+},
+{
+"n": 82,
+"s": 499.02,
+"e": 502.18,
+"section": "6. ЖЫРТЫҚ ТОН (6:40–8:40)",
+"vo": "Ән тоқтады. Боран тоқтамады.",
+"visual": "Hold on the sitting figure as snow covers him; humming stops",
+"sfx": "Wind only"
+},
+{
+"n": 83,
+"s": 504.08,
+"e": 506.78,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Байбіше қыс бойы күтті.",
+"visual": "Sarybai's yurt: wife sitting by a dead fire, waiting, the boy asleep",
+"sfx": "Fire embers, wind outside"
+},
+{
+"n": 84,
+"s": 506.78,
+"e": 508.76,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Бір түні баласы оянып кетті.",
+"visual": "Night: the boy wakes, looks at the door",
+"sfx": "Felt creak"
+},
+{
+"n": 85,
+"s": 508.76,
+"e": 512.16,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "— Апа... сыртта көкем ән салып тұр.",
+"visual": "Boy whispers",
+"sfx": "Faint humming outside the door"
+},
+{
+"n": 86,
+"s": 512.16,
+"e": 514.14,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "— Үндеме. Атыңды атаса да үндеме.",
+"visual": "Wife clamps her hand over his mouth, eyes on the door",
+"sfx": "[ТЫНЫШТЫҚ], then the humming moves around the yurt"
+},
+{
+"n": 87,
+"s": 516.72,
+"e": 522.42,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Таңертең киіз үйді айнала із жатты. Келген із жоқ. Кеткен із жоқ.",
+"visual": "Exterior: footprints around the yurt in a full circle, no tracks leading in or out",
+"sfx": "Wind"
+},
+{
+"n": 88,
+"s": 522.84,
+"e": 529.02,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Көктемде қар ерігенде оны тапты. Ауылдан бір көш жерде. Отырған қалпы.",
+"visual": "Spring thaw, men on horses find the sitting figure from the hook",
+"sfx": "Meltwater, real horses, men murmuring"
+},
+{
+"n": 89,
+"s": 529.38,
+"e": 534.86,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Байбіше күйеуін емес, алдымен тонды таныды. Ертегідегі тонды.",
+"visual": "Wife kneels before him; she touches the ragged coat",
+"sfx": "Wind through holes, faint"
+},
+{
+"n": 90,
+"s": 535.46,
+"e": 536.98,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "— Тесіктерін сана.",
+"visual": "The old woman from the feast arrives, leaning on her staff",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 91,
+"s": 538.76,
+"e": 543.1,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Бір... он... жиырма... Санап шыға алмады.",
+"visual": "Montage: wife's finger touching hole after hole",
+"sfx": "Soft counting whispers"
+},
+{
+"n": 92,
+"s": 543.18,
+"e": 556.08,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "— Менің әкем де бір қыста атсыз келген. Үстінде осындай тон. Сақалы жоқтың жасы жоқ, балам. Ол қартаймайды. Ол тек тон ауыстырады.",
+"visual": "ӘЖЕ close-up",
+"sfx": "Low drone"
+},
+{
+"n": 93,
+"s": 556.2,
+"e": 558.84,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Тонды өртемек болды. Тон жанбады.",
+"visual": "Men pile wood and burn the coat; flames do not catch it",
+"sfx": "Real fire crackle, wet hiss"
+},
+{
+"n": 94,
+"s": 559.12,
+"e": 564.48,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Ертеңіне ол жоқ болып шықты. Тек көрші ауылға қарай кеткен жаяу із қалды.",
+"visual": "Next morning: the ash place is empty, the coat is gone; a line of footprints walks away, toward the next aul",
+"sfx": "Wind, a distant dog barks once then stops"
+},
+{
+"n": 95,
+"s": 564.76,
+"e": 572.74,
+"section": "7. КӨКТЕМ (8:40–10:10)",
+"vo": "Сарыбайдың аты ешқашан табылмады. Ақбозды кейін басқа ауылда көрді деседі. Үстінде — сақалсыз жігіт.",
+"visual": "Wide on the empty steppe",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 96,
+"s": 573.0,
+"e": 578.1,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "Басында сұрадым: тонды бұрын кім киген?",
+"visual": "Back to the hook image: the sitting figure, now from the front, face hidden by shadow",
+"sfx": "Low drone"
+},
+{
+"n": 97,
+"s": 578.51,
+"e": 587.15,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "Оны киген әр адам — бір тесік. Әрқайсысы өз ішігін өз қолымен берген. Әрқайсысы «тоқта» деген.",
+"visual": "Macro: holes in the coat, now each with a tiny frost pattern like a face",
+"sfx": "Whispers layered, low"
+},
+{
+"n": 98,
+"s": 589.48,
+"e": 597.82,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "Келесі қыста Алдар тағы жаяу шықты. Үстінде — сол тон. Тесігі бір көбейген.",
+"visual": "Next winter: a blizzard; a thin figure on foot in a ragged coat, singing, walking toward camera",
+"sfx": "Cheerful singing closer, wind"
+},
+{
+"n": 99,
+"s": 598.48,
+"e": 603.77,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "— Тоңып келесіз бе, аға?",
+"visual": "The figure stops right in front of camera; beardless smile fills frame",
+"sfx": "Voice dry, close, then [ТЫНЫШТЫҚ]"
+},
+{
+"n": 100,
+"s": 604.38,
+"e": 612.72,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "Аязды түнде жолаушы әндетіп келе жатса — тоқтама. Тоқта деме. Әйтпесе келесі тесік — сенікі.",
+"visual": "Black",
+"sfx": "[ТЫНЫШТЫҚ]"
+},
+{
+"n": 101,
+"s": 615.44,
+"e": 621.74,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "ҮРЕЙ арнасына тіркел. Ал сен айт: сол түні Сарыбайдың орнында болсаң — тоқта дер ме едің? Пікірге жаз.",
+"visual": "Channel name «ҮРЕЙ» etched in frost on black",
+"sfx": "Wind fading"
+},
+{
+"n": 102,
+"s": null,
+"e": null,
+"section": "8. ФИНАЛ + CTA (10:10–11:00)",
+"vo": "[ТЫНЫШТЫҚ]",
+"visual": "Black",
+"sfx": "A single cheerful hum far away, cut off"
+}
+],
+"gaps": [
+[
+0.0,
+1.34
+],
+[
+6.41,
+7.08
+],
+[
+7.11,
+8.06
+],
+[
+13.59,
+14.54
+],
+[
+16.82,
+17.65
+],
+[
+17.71,
+18.6
+],
+[
+19.02,
+21.03
+],
+[
+24.46,
+26.97
+],
+[
+39.9,
+42.82
+],
+[
+45.3,
+46.36
+],
+[
+46.46,
+47.51
+],
+[
+47.55,
+48.58
+],
+[
+51.0,
+51.83
+],
+[
+57.62,
+58.47
+],
+[
+65.84,
+66.71
+],
+[
+67.15,
+67.96
+],
+[
+71.63,
+72.38
+],
+[
+73.98,
+76.19
+],
+[
+76.24,
+77.09
+],
+[
+78.25,
+78.98
+],
+[
+80.66,
+83.12
+],
+[
+83.16,
+85.7
+],
+[
+87.55,
+88.16
+],
+[
+88.57,
+89.71
+],
+[
+92.08,
+92.84
+],
+[
+93.18,
+94.38
+],
+[
+101.03,
+102.5
+],
+[
+103.7,
+104.31
+],
+[
+104.82,
+108.43
+],
+[
+109.89,
+110.65
+],
+[
+111.25,
+112.05
+],
+[
+112.53,
+113.88
+],
+[
+114.09,
+115.06
+],
+[
+134.32,
+135.02
+],
+[
+135.29,
+138.51
+],
+[
+140.23,
+141.12
+],
+[
+146.46,
+147.34
+],
+[
+148.63,
+149.3
+],
+[
+152.1,
+153.18
+],
+[
+176.7,
+177.36
+],
+[
+177.41,
+178.09
+],
+[
+178.98,
+179.64
+],
+[
+180.53,
+182.75
+],
+[
+182.87,
+183.72
+],
+[
+183.76,
+187.0
+],
+[
+187.63,
+188.68
+],
+[
+199.78,
+200.57
+],
+[
+200.7,
+201.39
+],
+[
+204.9,
+206.73
+],
+[
+206.76,
+207.58
+],
+[
+208.16,
+209.76
+],
+[
+210.58,
+212.24
+],
+[
+221.17,
+222.15
+],
+[
+222.58,
+223.34
+],
+[
+224.54,
+225.24
+],
+[
+225.9,
+226.53
+],
+[
+227.44,
+229.75
+],
+[
+229.78,
+230.67
+],
+[
+234.08,
+234.69
+],
+[
+242.34,
+242.96
+],
+[
+244.63,
+245.47
+],
+[
+247.4,
+249.35
+],
+[
+249.38,
+250.0
+],
+[
+251.38,
+252.24
+],
+[
+254.67,
+256.51
+],
+[
+262.81,
+263.62
+],
+[
+265.07,
+265.77
+],
+[
+285.1,
+285.75
+],
+[
+287.09,
+287.9
+],
+[
+289.31,
+290.34
+],
+[
+296.67,
+297.97
+],
+[
+298.25,
+300.72
+],
+[
+301.44,
+302.27
+],
+[
+302.74,
+304.82
+],
+[
+305.02,
+305.68
+],
+[
+305.71,
+306.39
+],
+[
+310.39,
+311.4
+],
+[
+311.69,
+313.82
+],
+[
+318.22,
+319.29
+],
+[
+319.79,
+320.49
+],
+[
+323.62,
+324.52
+],
+[
+324.85,
+325.64
+],
+[
+330.22,
+331.57
+],
+[
+331.86,
+335.26
+],
+[
+336.76,
+337.84
+],
+[
+342.09,
+342.77
+],
+[
+342.79,
+343.43
+],
+[
+345.75,
+346.38
+],
+[
+346.75,
+347.36
+],
+[
+348.21,
+348.96
+],
+[
+350.52,
+353.1
+],
+[
+354.05,
+354.99
+],
+[
+358.47,
+360.28
+],
+[
+360.58,
+361.68
+],
+[
+363.32,
+364.17
+],
+[
+364.67,
+365.28
+],
+[
+371.9,
+373.09
+],
+[
+373.34,
+373.95
+],
+[
+374.93,
+376.08
+],
+[
+376.14,
+376.74
+],
+[
+377.13,
+377.86
+],
+[
+378.84,
+379.48
+],
+[
+380.49,
+381.33
+],
+[
+382.8,
+389.44
+],
+[
+391.16,
+392.01
+],
+[
+395.8,
+396.54
+],
+[
+400.3,
+401.06
+],
+[
+402.29,
+403.37
+],
+[
+405.18,
+405.98
+],
+[
+406.63,
+407.97
+],
+[
+410.07,
+411.11
+],
+[
+411.38,
+412.03
+],
+[
+413.28,
+414.2
+],
+[
+436.8,
+437.42
+],
+[
+443.02,
+443.63
+],
+[
+444.66,
+445.47
+],
+[
+445.85,
+446.99
+],
+[
+472.95,
+473.72
+],
+[
+474.58,
+475.77
+],
+[
+482.75,
+483.5
+],
+[
+484.66,
+485.48
+],
+[
+486.32,
+487.15
+],
+[
+490.5,
+491.13
+],
+[
+497.5,
+499.91
+],
+[
+502.09,
+503.04
+],
+[
+503.61,
+504.72
+],
+[
+506.28,
+507.38
+],
+[
+508.16,
+509.15
+],
+[
+513.23,
+517.07
+],
+[
+517.27,
+517.87
+],
+[
+519.63,
+520.52
+],
+[
+521.85,
+523.11
+],
+[
+525.33,
+526.07
+],
+[
+527.53,
+528.43
+],
+[
+528.9,
+529.74
+],
+[
+530.19,
+530.86
+],
+[
+531.37,
+532.01
+],
+[
+532.98,
+534.02
+],
+[
+534.34,
+535.92
+],
+[
+537.27,
+539.16
+],
+[
+539.31,
+540.05
+],
+[
+540.25,
+541.22
+],
+[
+543.03,
+544.32
+],
+[
+544.83,
+545.93
+],
+[
+546.03,
+547.96
+],
+[
+549.0,
+550.12
+],
+[
+551.78,
+552.93
+],
+[
+553.68,
+554.37
+],
+[
+554.4,
+556.72
+],
+[
+557.45,
+559.55
+],
+[
+560.15,
+560.87
+],
+[
+561.35,
+562.2
+],
+[
+564.33,
+565.24
+],
+[
+566.74,
+568.04
+],
+[
+570.04,
+571.46
+],
+[
+572.27,
+573.48
+],
+[
+574.15,
+576.9
+],
+[
+577.69,
+578.78
+],
+[
+580.24,
+581.31
+],
+[
+583.97,
+584.62
+],
+[
+584.95,
+585.9
+],
+[
+586.53,
+587.13
+],
+[
+588.07,
+589.01
+],
+[
+590.71,
+591.42
+],
+[
+600.53,
+604.9
+],
+[
+607.76,
+608.4
+],
+[
+611.57,
+612.37
+],
+[
+612.74,
+615.98
+],
+[
+616.44,
+617.13
+],
+[
+617.15,
+617.78
+],
+[
+618.09,
+619.05
+],
+[
+624.25,
+624.87
+],
+[
+625.3,
+628.44
+]
+],
+"pauses": [
+{
+"row": 1,
+"tag": "ҮЗІЛІС",
+"start": 3.18,
+"end": 4.36
+},
+{
+"row": 3,
+"tag": "ҮЗІЛІС",
+"start": 7.11,
+"end": 8.06
+},
+{
+"row": 5,
+"tag": "ҮЗІЛІС",
+"start": 24.46,
+"end": 26.97
+},
+{
+"row": 5,
+"tag": "ТЫНЫШТЫҚ",
+"start": 24.46,
+"end": 26.97
+},
+{
+"row": 7,
+"tag": "ТЫНЫШТЫҚ",
+"start": 39.42,
+"end": 41.92
+},
+{
+"row": 17,
+"tag": "ТЫНЫШТЫҚ",
+"start": 95.54,
+"end": 96.03
+},
+{
+"row": 24,
+"tag": "ТЫНЫШТЫҚ",
+"start": 114.09,
+"end": 115.06
+},
+{
+"row": 29,
+"tag": "ТЫНЫШТЫҚ",
+"start": 154.86,
+"end": 156.4
+},
+{
+"row": 33,
+"tag": "ҮЗІЛІС",
+"start": 173.46,
+"end": 175.3
+},
+{
+"row": 33,
+"tag": "ТЫНЫШТЫҚ",
+"start": 180.53,
+"end": 182.75
+},
+{
+"row": 40,
+"tag": "ТЫНЫШТЫҚ",
+"start": 236.98,
+"end": 239.92
+},
+{
+"row": 49,
+"tag": "ҮЗІЛІС",
+"start": 296.67,
+"end": 297.97
+},
+{
+"row": 50,
+"tag": "ТЫНЫШТЫҚ",
+"start": 298.25,
+"end": 300.72
+},
+{
+"row": 57,
+"tag": "ТЫНЫШТЫҚ",
+"start": 342.09,
+"end": 342.77
+},
+{
+"row": 62,
+"tag": "ҮЗІЛІС",
+"start": 366.0,
+"end": 367.84
+},
+{
+"row": 71,
+"tag": "ТЫНЫШТЫҚ",
+"start": 439.4,
+"end": 440.86
+},
+{
+"row": 81,
+"tag": "ТЫНЫШТЫҚ",
+"start": 497.0,
+"end": 499.02
+},
+{
+"row": 86,
+"tag": "ТЫНЫШТЫҚ",
+"start": 513.23,
+"end": 517.07
+},
+{
+"row": 90,
+"tag": "ТЫНЫШТЫҚ",
+"start": 537.27,
+"end": 539.16
+},
+{
+"row": 95,
+"tag": "ТЫНЫШТЫҚ",
+"start": 572.27,
+"end": 573.48
+},
+{
+"row": 99,
+"tag": "ТЫНЫШТЫҚ",
+"start": 600.53,
+"end": 604.9
+},
+{
+"row": 100,
+"tag": "ТЫНЫШТЫҚ",
+"start": 612.74,
+"end": 615.98
+}
+]
+}

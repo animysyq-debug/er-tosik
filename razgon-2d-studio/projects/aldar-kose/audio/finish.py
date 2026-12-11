@@ -19,9 +19,16 @@ summ = lo[lo.rfind('Summary:'):]
 print('duration', dur); print(summ)
 
 # 2. parts < 95 MB
-size = os.path.getsize(FULL); n = max(1, int(size / (85 * 2**20)) + 1)
+pk = run('ffprobe', '-v', 'error', '-show_entries', 'packet=pts_time,size,flags', '-of', 'csv=p=0', FULL).stdout.split('\n')
+cuts, acc, LIM = [], 0, 86 * 2**20  # cut at video keyframes so every part stays under 95 MB
+for ln in pk:
+    f = ln.split(',')
+    if len(f) < 3 or f[0] in ('', 'N/A'): continue
+    t, sz, fl = float(f[0]), int(f[1]), f[2]
+    if 'K' in fl and acc > LIM * 0.8 and t > (cuts[-1] if cuts else 0) + 5: cuts.append(t); acc = 0
+    acc += sz
 for f in glob.glob(f'{OUT}/aldar_kose_part*.mp4'): os.remove(f)
-run('ffmpeg', '-y', '-i', FULL, '-c', 'copy', '-map', '0', '-f', 'segment', '-segment_time', str(dur / n + 1),
+run('ffmpeg', '-y', '-i', FULL, '-c', 'copy', '-map', '0', '-f', 'segment', '-segment_times', ','.join(f'{c:.3f}' for c in cuts),
     '-reset_timestamps', '1', f'{OUT}/aldar_kose_part%02d.mp4')
 parts = sorted(glob.glob(f'{OUT}/aldar_kose_part*.mp4'))
 assert all(os.path.getsize(f) < 95 * 2**20 for f in parts), 'part too big'
@@ -38,10 +45,10 @@ run('ffmpeg', '-y', '-i', FULL, '-vf', f'fps=1/10,scale=320:-1,tile={cols}x{rows
 
 # 4. thumbnails
 def frame(t, path): run('ffmpeg', '-y', '-ss', str(t), '-i', FULL, '-frames:v', '1', path); return Image.open(path).convert('RGB')
-TH = [(31.6, 'АЛДАР КӨСЕ', 'ЖАЛҒЫЗ ҚАЛМА'), (449.4, 'ТОҢЫП', 'КЕЛЕСІҢ БЕ?'), (607.7, 'ІШІКТЕГІ', 'ТЕСІКТЕР'),
-      (436.6, 'ОЛ ҚАЙТЫП', 'КЕЛДІ'), (24.8, 'ДАЛАДАҒЫ', 'ҮРЕЙ')]
+TH = [(31.6, 'АЛДАР КӨСЕ', 'ЖАЛҒЫЗ ҚАЛМА'), (449.4, 'ТОҢЫП', 'КЕЛЕСІҢ БЕ?'), (379.98, 'ІШІКТЕГІ', 'ТЕСІКТЕР'),
+      (599.63, 'ОЛ ҚАЙТЫП', 'КЕЛДІ'), (147.71, 'ДАЛАДАҒЫ', 'ҮРЕЙ')]
 for i, (t, l1, l2) in enumerate(TH, 1):
-    im = frame(t, f'{B}/th{i}.png').resize((1280, 720))
+    src = frame(t, f'{B}/th{i}.png').resize((1280, 720)); im = Image.new('RGB', (1280, 720)); im.paste(src.resize((1280, 720)), (300 if i > 1 else 0, 0))
     im = ImageEnhance.Contrast(im).enhance(1.35); im = ImageEnhance.Brightness(im).enhance(1.15)
     # backlight glow behind the subject + left dark gradient for text
     glow = Image.new('L', (1280, 720), 0); ImageDraw.Draw(glow).ellipse((700, 40, 1260, 700), fill=150)

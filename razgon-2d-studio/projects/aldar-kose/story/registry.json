@@ -477,17 +477,6 @@
 "start": 34.02,
 "end": 35.02,
 "row": 7,
-"set": "title",
-"subject": "title:",
-"framing": "INS",
-"angle": "eye",
-"action": "title"
-},
-{
-"id": "s045",
-"start": 35.02,
-"end": 35.79,
-"row": 7,
 "set": "feast:|engr",
 "subject": "crowdLaugh:body",
 "framing": "WS",
@@ -495,9 +484,9 @@
 "action": "crowdLaugh"
 },
 {
-"id": "s046",
-"start": 35.79,
-"end": 36.3,
+"id": "s045",
+"start": 35.02,
+"end": 35.79,
 "row": 7,
 "set": "feastDetail|engr|pull",
 "subject": "feastDetail:laughFaces",
@@ -506,9 +495,9 @@
 "action": "laughFaces"
 },
 {
-"id": "s047",
-"start": 36.3,
-"end": 37.08,
+"id": "s046",
+"start": 35.79,
+"end": 36.3,
 "row": 7,
 "set": "coat",
 "subject": "holes:eye",
@@ -517,9 +506,9 @@
 "action": "eye"
 },
 {
-"id": "s048",
-"start": 37.08,
-"end": 37.96,
+"id": "s047",
+"start": 36.3,
+"end": 37.08,
 "row": 7,
 "set": "dark",
 "subject": "scare:coatOpen:",
@@ -528,9 +517,9 @@
 "action": "coatOpen"
 },
 {
-"id": "s049",
-"start": 37.96,
-"end": 38.66,
+"id": "s048",
+"start": 37.08,
+"end": 37.96,
 "row": 7,
 "set": "coat",
 "subject": "holes:face",
@@ -539,9 +528,9 @@
 "action": "face"
 },
 {
-"id": "s050",
-"start": 38.66,
-"end": 39.445,
+"id": "s049",
+"start": 37.96,
+"end": 38.66,
 "row": 7,
 "set": "void:red|engr|high",
 "subject": "aldarArms:body",
@@ -550,20 +539,9 @@
 "action": "aldarArms"
 },
 {
-"id": "s051",
-"start": 39.445,
-"end": 40.23,
-"row": 7,
-"set": "title|high",
-"subject": "title:",
-"framing": "INS",
-"angle": "high",
-"action": "title"
-},
-{
-"id": "s052",
-"start": 40.23,
-"end": 41.015,
+"id": "s050",
+"start": 38.66,
+"end": 39.445,
 "row": 7,
 "set": "feast:|engr|high",
 "subject": "crowdLaugh:body",
@@ -572,15 +550,37 @@
 "action": "crowdLaugh"
 },
 {
-"id": "s053",
-"start": 41.015,
-"end": 41.8,
+"id": "s051",
+"start": 39.445,
+"end": 40.23,
 "row": 7,
 "set": "feastDetail|engr|high|orbitL",
 "subject": "feastDetail:laughFaces",
 "framing": "INS",
 "angle": "high",
 "action": "laughFaces"
+},
+{
+"id": "s052",
+"start": 40.23,
+"end": 41.015,
+"row": 7,
+"set": "coat",
+"subject": "holes:eye",
+"framing": "INS3x2.21",
+"angle": "eye",
+"action": "eye"
+},
+{
+"id": "s053",
+"start": 41.015,
+"end": 41.8,
+"row": 7,
+"set": "card",
+"subject": "title",
+"framing": "TXT",
+"angle": "eye",
+"action": "title"
 },
 {
 "id": "s054",
@@ -4096,10 +4096,10 @@
 "start": 494.9,
 "end": 495.68,
 "row": 81,
-"set": "dark|high|s20",
+"set": "dark|dutch|s33",
 "subject": "scare:coatOpen:",
 "framing": "ECU",
-"angle": "high",
+"angle": "dutch",
 "action": "coatOpen"
 },
 {
@@ -5097,10 +5097,10 @@
 "start": 607.59,
 "end": 608.449,
 "row": 100,
-"set": "dark|dutch|s33",
+"set": "dark|eye|s46",
 "subject": "scare:coatOpen:",
 "framing": "ECU",
-"angle": "dutch",
+"angle": "eye",
 "action": "coatOpen"
 },
 {
@@ -5196,10 +5196,10 @@
 "start": 614.475,
 "end": 615.32,
 "row": 100,
-"set": "dark|eye|s46",
+"set": "dark|roll|s59",
 "subject": "scare:coatOpen:",
 "framing": "ECU",
-"angle": "eye",
+"angle": "roll",
 "action": "coatOpen"
 },
 {

@@ -1,0 +1,147 @@
+{
+ "bone_click_crack": {
+  "file": "bone_click_crack__121580.mp3",
+  "start": 0,
+  "end": 0.84,
+  "ear": 2.55,
+  "note": "earshot: a squishy wet squelch (+5.7) -> used for eyes in coat holes"
+ },
+ "breath_heavy": {
+  "file": "breath_heavy__14558.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 5.15
+ },
+ "child_cry_short": {
+  "file": "child_cry_short__463213.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 5.63
+ },
+ "cradle_creak": {
+  "file": "cradle_creak__636725.mp3",
+  "start": 0,
+  "end": 1.73,
+  "ear": 3.8
+ },
+ "crow_caw": {
+  "file": "crow_caw__472375.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 4.94
+ },
+ "dog_bark_single": {
+  "file": "dog_bark_single__472373.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 5.47
+ },
+ "dogs_whine": {
+  "file": "dogs_whine__367323.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 5.29
+ },
+ "falling_wind": {
+  "file": "falling_wind__487669.mp3",
+  "start": 0.04,
+  "end": 0.98,
+  "ear": 3.37
+ },
+ "felt_creak": {
+  "file": "felt_creak__350428.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 3.48
+ },
+ "fire_crackle": {
+  "file": "fire_crackle__427410.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 6.11
+ },
+ "footsteps_snow": {
+  "file": "footsteps_snow__499652.mp3",
+  "start": 0.37,
+  "end": 13.57,
+  "ear": 6.18
+ },
+ "growl_low": {
+  "file": "growl_low__376892.mp3",
+  "start": 0,
+  "end": 4.42,
+  "ear": 5.71
+ },
+ "hooves_gallop": {
+  "file": "hooves_gallop__339737.mp3",
+  "start": 0,
+  "end": 8.09,
+  "ear": 3.61
+ },
+ "hooves_walk": {
+  "file": "hooves_walk__123782.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 4.31
+ },
+ "horse_neigh_close": {
+  "file": "horse_neigh_close__390297.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 5.21
+ },
+ "horse_snort": {
+  "file": "horse_snort__95874.mp3",
+  "start": 0.09,
+  "end": 9.99,
+  "ear": 5.19
+ },
+ "impact_boom": {
+  "file": "impact_boom__414572.mp3",
+  "start": 0,
+  "end": 2.84,
+  "ear": 3.24
+ },
+ "jumpscare_stinger": {
+  "file": "jumpscare_stinger__335600.mp3",
+  "start": 0,
+  "end": 3.68,
+  "ear": 4.88
+ },
+ "lantern_squeak": {
+  "file": "lantern_squeak__91858.mp3",
+  "start": 0.41,
+  "end": 9.43,
+  "ear": 4.41
+ },
+ "old_woman_whisper": {
+  "file": "old_woman_whisper__430175.mp3",
+  "start": 0,
+  "end": 16.26,
+  "ear": 4.68
+ },
+ "paper_rustle": {
+  "file": "paper_rustle__305789.mp3",
+  "start": 0,
+  "end": 1.31,
+  "ear": 3.38
+ },
+ "riser_dark": {
+  "file": "riser_dark__330827.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 4.19
+ },
+ "rope_creak_snap": {
+  "file": "rope_creak_snap__340131.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 3.57
+ },
+ "wood_crack": {
+  "file": "wood_crack__493328.mp3",
+  "start": 0,
+  "end": 10.0,
+  "ear": 5.36
+ }
+}

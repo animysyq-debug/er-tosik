@@ -101,6 +101,14 @@ async function renderStills() {
   else { const per = 24; for (let i = 0; i < all.length; i += per) await contactSheet(browser, all.slice(i, i + per), path.join(dir, `sheet_${String(i / per + 1).padStart(2, '0')}.png`), 4, 440); }
   await browser.close(); console.log(`Wrote ${all.length} stills + contact sheet(s) to ${dir}`);
 }
-try { if (args.sheet || args.stills || args.styles) await renderStills(); else await renderVideo(); }
+async function profile() {   // --profile [N]: ms per frame for every Nth shot (draw only, no screenshot)
+  const b = await chromium.launch(LAUNCH); const p = await openPlayer(b); const list = await p.evaluate('window.SHOT_LIST'); const step = +(args.profile === true ? 1 : args.profile);
+  const out = [];
+  for (let i = 0; i < list.length; i += step) { const s = list[i], f = Math.floor((s.start + (s.end - s.start) * 0.5) * FPS);
+    await p.evaluate(i => window.renderFrame(i), f); const ms = await p.evaluate(async i => { const t0 = performance.now(); for (let k = 0; k < 3; k++) await window.renderFrame(i + k); return (performance.now() - t0) / 3; }, f);
+    out.push([s.id, Math.round(ms)]); }
+  out.sort((a, b) => b[1] - a[1]); console.log(out.map(o => o.join(':')).join(' ')); console.log('mean ms', Math.round(out.reduce((a, o) => a + o[1], 0) / out.length)); await b.close();
+}
+try { if (args.profile) await profile(); else if (args.sheet || args.stills || args.styles) await renderStills(); else await renderVideo(); }
 catch (e) { console.error('RENDER FAILED:', e.message); process.exitCode = 1; }
 finally { server.close(); }

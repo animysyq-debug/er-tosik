@@ -702,22 +702,6 @@
 "end": 35.02,
 "row": 7,
 "params": {
-"tpl": "title",
-"sub": "ҮРЕЙ",
-"hitAt": 0.12,
-"nocap": 1
-},
-"in": {
-"type": "page",
-"dur": 0.55
-}
-},
-{
-"id": "s045",
-"start": 35.02,
-"end": 35.79,
-"row": 7,
-"params": {
 "tpl": "scene",
 "set": "feast",
 "act": "crowdLaugh",
@@ -727,16 +711,12 @@
 "laugh": 1
 },
 "mode": "engr"
-},
-"in": {
-"type": "page",
-"dur": 0.55
 }
 },
 {
-"id": "s046",
-"start": 35.79,
-"end": 36.3,
+"id": "s045",
+"start": 35.02,
+"end": 35.79,
 "row": 7,
 "params": {
 "tpl": "feastDetail",
@@ -746,9 +726,9 @@
 }
 },
 {
-"id": "s047",
-"start": 36.3,
-"end": 37.08,
+"id": "s046",
+"start": 35.79,
+"end": 36.3,
 "row": 7,
 "params": {
 "tpl": "holes",
@@ -764,9 +744,9 @@
 }
 },
 {
-"id": "s048",
-"start": 37.08,
-"end": 37.96,
+"id": "s047",
+"start": 36.3,
+"end": 37.08,
 "row": 7,
 "params": {
 "tpl": "scare",
@@ -779,9 +759,9 @@
 }
 },
 {
-"id": "s049",
-"start": 37.96,
-"end": 38.66,
+"id": "s048",
+"start": 37.08,
+"end": 37.96,
 "row": 7,
 "params": {
 "tpl": "holes",
@@ -794,9 +774,9 @@
 }
 },
 {
-"id": "s050",
-"start": 38.66,
-"end": 39.445,
+"id": "s049",
+"start": 37.96,
+"end": 38.66,
 "row": 7,
 "params": {
 "tpl": "scene",
@@ -817,28 +797,9 @@
 }
 },
 {
-"id": "s051",
-"start": 39.445,
-"end": 40.23,
-"row": 7,
-"params": {
-"tpl": "title",
-"sub": "ҮРЕЙ",
-"hitAt": 0.12,
-"nocap": 1,
-"seed": 20,
-"ang": "high",
-"move": "creep"
-},
-"in": {
-"type": "page",
-"dur": 0.55
-}
-},
-{
-"id": "s052",
-"start": 40.23,
-"end": 41.015,
+"id": "s050",
+"start": 38.66,
+"end": 39.445,
 "row": 7,
 "params": {
 "tpl": "scene",
@@ -853,6 +814,34 @@
 "seed": 20,
 "foc": "body",
 "ang": "high"
+}
+},
+{
+"id": "s051",
+"start": 39.445,
+"end": 40.23,
+"row": 7,
+"params": {
+"tpl": "feastDetail",
+"v": "laughFaces",
+"move": "orbitL",
+"mode": "engr",
+"seed": 20,
+"ang": "high"
+}
+},
+{
+"id": "s052",
+"start": 40.23,
+"end": 41.015,
+"row": 7,
+"params": {
+"tpl": "holes",
+"v": "eye",
+"n": 3,
+"size": 2.21,
+"seed": 510,
+"move": "push"
 },
 "in": {
 "type": "page",
@@ -865,12 +854,14 @@
 "end": 41.8,
 "row": 7,
 "params": {
-"tpl": "feastDetail",
-"v": "laughFaces",
-"move": "orbitL",
-"mode": "engr",
-"seed": 20,
-"ang": "high"
+"tpl": "title",
+"sub": "ҮРЕЙ",
+"hitAt": 0.135,
+"nocap": 1
+},
+"in": {
+"type": "flash",
+"dur": 0.3
 }
 },
 {
@@ -6788,9 +6779,9 @@
 "v": "coatOpen",
 "hitAt": 0.1,
 "red": 0.6,
-"seed": 20,
-"ang": "high",
-"move": "creep"
+"seed": 33,
+"ang": "dutch",
+"move": "crane"
 },
 "in": {
 "type": "smash",
@@ -8414,9 +8405,9 @@ null,
 "v": "coatOpen",
 "hitAt": 0.05,
 "red": 0.8,
-"seed": 33,
-"ang": "dutch",
-"move": "crane"
+"seed": 46,
+"ang": "eye",
+"move": "handheld"
 },
 "in": {
 "type": "smash",
@@ -8589,9 +8580,9 @@ null,
 "v": "coatOpen",
 "hitAt": 0.05,
 "red": 0.8,
-"seed": 46,
-"ang": "eye",
-"move": "handheld"
+"seed": 59,
+"ang": "roll",
+"move": "panL"
 },
 "in": {
 "type": "smash",

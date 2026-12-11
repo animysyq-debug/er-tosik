@@ -48,16 +48,16 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s041 | 0:31.16–0:32.08 | 6 | aldar бет · bliz | CU · eye · push | smash | — | red hit @31.76 | үстінде жыртық | planned |
 | s042 | 0:32.08–0:32.99 | 6 | скример · demon | INS · eye · push | smash | — | stinger+sub @32.08 | жыртық тон болса. | planned |
 | s043 | 0:32.99–0:34.02 | 7 | aldarArms · void/red · ГРАВЮРА | FS · eye · pull | page | — | амбиент | Бұл ертегіні | planned |
-| s044 | 0:34.02–0:35.02 | 7 | тақырып | INS · eye · push | page | АЛДАР КӨСЕ | title slam @34.14 | ертегіні бәріміз күліп | planned |
-| s045 | 0:35.02–0:35.79 | 7 | crowdLaugh · feast · ГРАВЮРА | WS · eye · push | page | — | амбиент | күліп тыңдадық. | planned |
-| s046 | 0:35.79–0:36.30 | 7 | той деталі · laughFaces · ГРАВЮРА | INS · eye · pull | cut | — | амбиент | Ал | planned |
-| s047 | 0:36.30–0:37.08 | 7 | тон тесіктері (макро) · eye | INS · eye · pushHard | page | — | амбиент | Ал тонды бұрын | planned |
-| s048 | 0:37.08–0:37.96 | 7 | скример · coatOpen | INS · eye · push | smash | — | stinger+sub @37.08 | бұрын кім кигенін... | planned |
-| s049 | 0:37.96–0:38.66 | 7 | тон тесіктері (макро) · face | INS · eye · push | cut | — | амбиент | кигенін... соңында | planned |
-| s050 | 0:38.66–0:39.45 | 7 | aldarArms · void/red · ГРАВЮРА | MWS · high · orbitL | page | — | амбиент | соңында айтамын. | planned |
-| s051 | 0:39.45–0:40.23 | 7 | тақырып | INS · high · creep | page | АЛДАР КӨСЕ | title slam @39.56 |  | planned |
-| s052 | 0:40.23–0:41.02 | 7 | crowdLaugh · feast · ГРАВЮРА | FS · high · creep | page | — | амбиент |  | planned |
-| s053 | 0:41.02–0:41.80 | 7 | той деталі · laughFaces · ГРАВЮРА | INS · high · orbitL | cut | — | амбиент |  | planned |
+| s044 | 0:34.02–0:35.02 | 7 | crowdLaugh · feast · ГРАВЮРА | WS · eye · push | cut | — | амбиент | ертегіні бәріміз күліп | planned |
+| s045 | 0:35.02–0:35.79 | 7 | той деталі · laughFaces · ГРАВЮРА | INS · eye · pull | cut | — | амбиент | күліп тыңдадық. | planned |
+| s046 | 0:35.79–0:36.30 | 7 | тон тесіктері (макро) · eye | INS · eye · pushHard | page | — | амбиент | Ал | planned |
+| s047 | 0:36.30–0:37.08 | 7 | скример · coatOpen | INS · eye · push | smash | — | stinger+sub @36.30 | Ал тонды бұрын | planned |
+| s048 | 0:37.08–0:37.96 | 7 | тон тесіктері (макро) · face | INS · eye · push | cut | — | амбиент | бұрын кім кигенін... | planned |
+| s049 | 0:37.96–0:38.66 | 7 | aldarArms · void/red · ГРАВЮРА | MWS · high · orbitL | page | — | амбиент | кигенін... соңында | planned |
+| s050 | 0:38.66–0:39.45 | 7 | crowdLaugh · feast · ГРАВЮРА | FS · high · creep | cut | — | амбиент | соңында айтамын. | planned |
+| s051 | 0:39.45–0:40.23 | 7 | той деталі · laughFaces · ГРАВЮРА | INS · high · orbitL | cut | — | амбиент |  | planned |
+| s052 | 0:40.23–0:41.02 | 7 | тон тесіктері (макро) · eye | INS · eye · push | page | — | амбиент |  | planned |
+| s053 | 0:41.02–0:41.80 | 7 | тақырып | INS · eye · push | flash | АЛДАР КӨСЕ | title slam @41.13 |  | planned |
 | s054 | 0:41.80–0:42.61 | 8 | crowdLaugh · feast | EWS · eye · crane | dip | — | амбиент | Сол | planned |
 | s055 | 0:42.61–0:43.14 | 8 | той деталі · furPole | INS · eye · tiltD | cut | — | амбиент | қыста | planned |
 | s056 | 0:43.14–0:43.90 | 8 | feastFur · feast | WS · eye · panR | cut | — | амбиент | қыста Сарыбай | planned |
@@ -377,7 +377,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s370 | 8:12.26–8:13.09 | 81 | saryKneel · bliz/whiteout | MS · eye · push | cut | — | амбиент | бетін жапты. Ал | planned |
 | s371 | 8:13.09–8:14.10 | 81 | тон тесіктері (макро) · newhole | INS · eye · push | smash | — | red hit @494.29 | Ал кеудесінің | planned |
 | s372 | 8:14.10–8:14.90 | 81 | sary бет · bliz | ECUm · eye · pull | cut | — | амбиент | кеудесінің тұсында... жаңа | planned |
-| s373 | 8:14.90–8:15.68 | 81 | скример · coatOpen | INS · high · creep | smash | — | stinger+sub @494.90, red hit @494.90 | жаңа бір | planned |
+| s373 | 8:14.90–8:15.68 | 81 | скример · coatOpen | INS · dutch · crane | smash | — | stinger+sub @494.90, red hit @494.90 | жаңа бір | planned |
 | s374 | 8:15.68–8:16.49 | 81 | тон тесіктері (макро) · frost | INS · eye · tiltU | cut | — | амбиент | бір тесік ашылды. | planned |
 | s375 | 8:16.49–8:17.29 | 81 | тон тесіктері (макро) · newhole | INS · eye · crane | cut | — | амбиент | ашылды. | planned |
 | s376 | 8:17.29–8:18.10 | 81 | saryKneel · bliz/whiteout | MCU · high · creep | cut | — | амбиент |  | planned |
@@ -468,7 +468,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s461 | 10:05.26–10:05.98 | 100 | тон тесіктері (макро) · mix | INS · eye · push | cut | — | амбиент | түнде | planned |
 | s462 | 10:05.98–10:06.62 | 100 | скример · eyes | INS · dutch · crane | smash | — | stinger+sub @605.98 | жолаушы | planned |
 | s463 | 10:06.62–10:07.59 | 100 | жазу картасы | INS · eye · push | cut | ТОҚТА / ДЕМЕ | амбиент | жолаушы әндетіп келе | planned |
-| s464 | 10:07.59–10:08.45 | 100 | скример · coatOpen | INS · dutch · crane | smash | — | stinger+sub @607.59, red hit @607.59 | келе жатса тоқтама. | planned |
+| s464 | 10:07.59–10:08.45 | 100 | скример · coatOpen | INS · eye · handheld | smash | — | stinger+sub @607.59, red hit @607.59 | келе жатса тоқтама. | planned |
 | s465 | 10:08.45–10:08.98 | 100 | тон тесіктері (макро) · newhole | INS · eye · pushHard | cut | — | амбиент | тоқтама. | planned |
 | s466 | 10:08.98–10:09.62 | 100 | жазу картасы | INS · eye · push | cut | КЕЛЕСІ ТЕСІК — / СЕНІКІ | амбиент | Тоқта | planned |
 | s467 | 10:09.62–10:10.34 | 100 | скример · claws | INS · high · creep | smash | — | stinger+sub @609.62, red hit @609.62 | Тоқта деме. | planned |
@@ -477,7 +477,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s470 | 10:11.94–10:12.78 | 100 | тон тесіктері (макро) · mix | INS · eye · creep | cut | — | амбиент | тесік сенікі. | planned |
 | s471 | 10:12.78–10:13.63 | 100 | скример · eyes | INS · eye · handheld | smash | — | stinger+sub @612.78 |  | planned |
 | s472 | 10:13.63–10:14.48 | 100 | жазу картасы | INS · high · creep | cut | ТОҚТА / ДЕМЕ | амбиент |  | planned |
-| s473 | 10:14.48–10:15.32 | 100 | скример · coatOpen | INS · eye · handheld | smash | — | stinger+sub @614.48, red hit @614.48 |  | planned |
+| s473 | 10:14.48–10:15.32 | 100 | скример · coatOpen | INS · roll · panL | smash | — | stinger+sub @614.48, red hit @614.48 |  | planned |
 | s474 | 10:15.32–10:17.26 | 101 | жазу картасы | INS · eye · push | cut | ҮРЕЙ | амбиент | ҮРЕЙ арнасына тіркел. | planned |
 | s475 | 10:17.26–10:19.04 | 101 | жазу картасы | INS · eye · push | cut | ТОҚТА / ДЕР МЕ ЕДІҢ? | амбиент | Ал сен айт: сол | planned |
 | s476 | 10:19.04–10:21.20 | 101 | sitter · bliz/whiteout · ГРАВЮРА | EWS · eye · creep | page | — | амбиент | түні Сарыбайдың орнында болсаң тоқта | planned |

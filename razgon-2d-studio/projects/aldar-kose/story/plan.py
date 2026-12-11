@@ -40,7 +40,7 @@ I = {
      HO('mix', n=6, seed=31, stagger=0.08), SC('eyes', n=30, red=0), CARD([['ТОҚТАМА', '#FF3D2A', 150]], tmode='slam', c0='#2a3248', c1='#05070c', glitch=0.6), SC('claws', red=0.9)],
  6: [S(B, 'aldarWalk', 'WS', 'panL', sv='skulls', f=-1, sing=1), HO('wind', n=7, seed=41, size=0.7, move='panL'), S(B, 'aldarWalk', 'MS', 'handheld', sv='tree', foc='head', sing=1, yaw=0.5),
      F('aldar', 'CU', sv='skulls', yaw0=-0.6, yaw1=0, lit=0.4, smile=1, sing=1, eyes='red', red=0.6, redAt=0.6), SC('demon', hitAt=0.05), S(B, 'aldarEmerge', 'MWS', 'pushHard', sv='whiteout')],
- 7: [S('void', 'aldarArms', 'FS', 'pull', sv='red', eyes=1, mode='engr'), dict(tpl='title', sub='ҮРЕЙ', hitAt=0.12, nocap=1), S('feast', 'crowdLaugh', 'WS', 'push', so={'laugh': 1}, mode='engr'),
+ 7: [S('void', 'aldarArms', 'FS', 'pull', sv='red', eyes=1, mode='engr'), S('feast', 'crowdLaugh', 'WS', 'push', so={'laugh': 1}, mode='engr'),
      FD('laughFaces', move='pull', mode='engr'), HO('eye', n=1, size=2.6, seed=71, move='pushHard'), SC('coatOpen', hitAt=0.15), HO('face', n=3, seed=72, whisper=1, lunge=0.3, scream=1)],
  # ===== 2. NIGHT FALLS =====
  8: [S('feast', 'crowdLaugh', 'EWS', 'crane', so={'laugh': 1}), FD('furPole', move='tiltD'), S('feast', 'feastFur', 'WS', 'panR', laugh=1), FD('kese')],
@@ -255,6 +255,14 @@ for n in order:
         p = {kk: vv for kk, vv in p.items() if vv is not None}
         shots.append(dict(id=sid, start=cuts[i], end=cuts[i + 1], row=n, params=p, key=list(k)))
 
+# ---------------- the title: whisper teaser in the silence after row 7, then the slam ----------------
+TITLE_HIT = 41.15; t_end = ROWS[8]['s'] - 0.12
+keep = [s_ for s_ in shots if not (s_['end'] > TITLE_HIT - 0.05 and s_['start'] < t_end)]
+ins = [s_ for s_ in shots if s_['end'] > TITLE_HIT - 0.05 and s_['start'] < t_end]
+t0 = ins[0]['start']; prev = [s_ for s_ in keep if s_['end'] <= t0 + 1e-6]
+title = dict(id='title', start=t0, end=round(t_end, 3), row=7, params=dict(tpl='title', sub='ҮРЕЙ', hitAt=round(TITLE_HIT - t0, 3), nocap=1), key=['title', 'TXT', 'card'])
+shots = prev + [title] + [s_ for s_ in keep if s_['start'] >= t_end - 1e-6]
+for i, s_ in enumerate(shots): s_['id'] = f's{i + 1:03d}'
 # ---------------- transitions (hard cut by default) ----------------
 SECTION_START = {8: 'dip', 20: 'whip', 34: 'fade', 51: 'dip', 66: 'dipWhite', 83: 'fade', 96: 'dip'}
 for k, s in enumerate(shots):

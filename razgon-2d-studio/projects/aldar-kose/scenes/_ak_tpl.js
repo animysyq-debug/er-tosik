@@ -147,8 +147,13 @@ export function face(g, t, info, p) {
   const cxh = W * (p.sx ?? 0.5) + (p.fr === 'ECU' ? -yaw * 120 : 0), cyh = H * (p.fr === 'ECU' ? 0.40 : p.fr === 'ECUm' ? 0.05 : p.fr === 'MCU' ? 0.36 : 0.40) + (p.dy || 0);
   const sp = talk(p, p.spkAs || who, gt), sing = p.sing ? hum(gt, p.sing) : 0;
   layer(g, cam, 1, (x) => {
-    // QC: a real torso under every close-up head (shoulders, chapan, collar, trim), never a floating head
-    bust(x, who, cxh, cyh, R, yaw || 0, key, rim, p, t);
+    // the real body under the close-up head (QC: no floating heads): a figure scaled so its head matches R
+    {
+      const KIND = { aldar: p.coat === 'fur' ? 'aldar' : 'aldar', sary: p.coat === 'rags' ? 'saryRags' : 'sary', wife: 'wife', aje: 'aje', boy: 'boy', guest: 'guest', ghostOld: 'guest', ghostYoung: 'guest', ghostWoman: 'wife', demon: 'demon' };
+      const kind = KIND[who] || 'guest', kid = kind === 'boy', tall = kind === 'demon' ? 1.35 : 1, hR = kid ? 8.2 : 7.2, sc = kid ? 0.78 : 1;
+      const hh = R * 100 * tall / hR, Uf = hh / (100 * tall), headYu = -80 * sc * tall - hR * 1.35;
+      figure(x, { kind, over: p.coat === 'fur' ? { coat: 'fur', holes: 0, w: 1.15 } : undefined, x: cxh, y: cyh - headYu * Uf, h: hh, f: (yaw || 0.01) >= 0 ? 1 : -1, t, lit: (p.lit ?? 0.8) * 0.6, key, rim, yaw, eyes: p.holeEyes ? 1 : 0, cold: 0, seed: p.seed || 3, armF: [0.15, -0.3], armB: [-0.1, -0.2], noHead: true, lean: 0, headDx: 0 });
+    }
     const eyes = p.eyes || (p.redAt != null && t > p.redAt ? 'red' : undefined);
     head(x, { who, x: cxh, y: cyh, r: R, yaw, lit: p.lit ?? 0.8, key, rim, ldir: p.ldir, t, mouth: Math.max(sp, sing, p.mouth || 0) + (p.scream ? 0 : 0), scream: p.scream, smile: p.smile, blink: p.noBlink ? false : blink(t, 3.1, p.seed || 0), look: p.look ? [lerp(p.look[0], p.look[2] ?? p.look[0], k), p.look[1]] : [0, 0], frost: p.frostGrow ? clamp(t / info.dur) * p.frostGrow : (p.frost || 0), fear: p.fear, eyes, snowFace: p.snowFace, tear: p.tear, angry: p.angry, tilt: p.tilt || 0, flush: p.flush, neck: false });
     if (p.breath) breath(x, cxh + Math.sign(yaw || 1) * R * 0.75, cyh + R * 0.55, t, { dir: Math.sign(yaw || 1), s: R / 60, a: 0.8, per: p.breathPer || 2.2 });
@@ -321,42 +326,3 @@ export function cradleShot(g, t, info, p) {
 // ---------- petroglyph & engraving modes (thin wrappers over modes) ----------
 export const TPL = { scene, face, holes, hands, scare, title, card, tracks, feastDetail, cradle: cradleShot };
 
-// close-up bust: neck, rounded shoulders, chapan with V collar and ornament trim, lit by the key light, rim on the edge
-function bust(g, who, cx, cy, R, yaw, key, rim, p, t) {
-  const C = { aldar: ['#3b2b21', '#b8863b'], sary: ['#4b3a29', '#9c7a45'], wife: ['#5a2129', '#c9a24a'], aje: ['#2d2b35', '#d8d2c4'],
-    boy: ['#33475a', '#b8863b'], guest: ['#34302c', '#8a6a3a'], ghostOld: ['#24323d', '#6f8796'], ghostYoung: ['#24323d', '#6f8796'],
-    ghostWoman: ['#2a2f3d', '#7d8aa0'], demon: ['#191214', '#5a1a1a'] }[who] || ['#34302c', '#8a6a3a'];
-  const [base, trim] = p.coat === 'rags' ? ['#3a3128', '#6b5a40'] : C;
-  const sy = cy + R * 1.18, w = R * 1.9, bot = 1200, ox = yaw * R * 0.35, breath = Math.sin(t * 1.6) * R * 0.012;
-  g.save();
-  // neck
-  g.fillStyle = mix(base, '#000', 0.35);
-  g.beginPath(); g.moveTo(cx - R * 0.32 + ox * 0.4, cy + R * 0.6); g.lineTo(cx + R * 0.32 + ox * 0.4, cy + R * 0.6);
-  g.lineTo(cx + R * 0.42 + ox * 0.6, sy + R * 0.2); g.lineTo(cx - R * 0.42 + ox * 0.6, sy + R * 0.2); g.closePath(); g.fill();
-  // shoulders and chest
-  const top = sy - breath;
-  const path = () => { g.beginPath(); g.moveTo(cx - w * 1.15 + ox, bot); g.bezierCurveTo(cx - w * 1.05 + ox, top + R * 0.55, cx - w * 0.85 + ox, top, cx - R * 0.45 + ox, top - R * 0.05);
-    g.quadraticCurveTo(cx + ox, top + R * 0.12, cx + R * 0.45 + ox, top - R * 0.05); g.bezierCurveTo(cx + w * 0.85 + ox, top, cx + w * 1.05 + ox, top + R * 0.55, cx + w * 1.15 + ox, bot); g.closePath(); };
-  const gr = g.createLinearGradient(cx - w, top, cx + w, top + R * 1.5);
-  gr.addColorStop(0, mix(base, key, 0.28)); gr.addColorStop(0.55, base); gr.addColorStop(1, mix(base, '#000', 0.55));
-  path(); g.fillStyle = gr; g.fill();
-  if (p.coat === 'fur' || who === 'sary' && p.coat !== 'rags') { // fur collar fringe
-    g.fillStyle = mix('#6a5034', key, 0.2);
-    for (let i = -9; i <= 9; i++) { const a = i / 9, fx = cx + ox + a * R * 1.25, fy = top + Math.abs(a) * R * 0.1 + R * 0.05;
-      g.beginPath(); g.ellipse(fx, fy, R * 0.16, R * 0.11, a * 0.6, 0, 6.29); g.fill(); }
-  }
-  // V collar opening (dark shirt) and lapels with ornament trim
-  g.fillStyle = mix(base, '#000', 0.6);
-  g.beginPath(); g.moveTo(cx - R * 0.42 + ox, top); g.lineTo(cx + R * 0.42 + ox, top); g.lineTo(cx + ox * 1.2, top + R * 1.05); g.closePath(); g.fill();
-  g.strokeStyle = trim; g.lineWidth = R * 0.075; g.lineCap = 'round';
-  for (const sgn of [-1, 1]) { g.beginPath(); g.moveTo(cx + sgn * R * 0.46 + ox, top - R * 0.02); g.lineTo(cx + ox * 1.2 + sgn * R * 0.04, top + R * 1.1); g.lineTo(cx + ox * 1.2 + sgn * R * 0.12, bot); g.stroke(); }
-  g.fillStyle = mix(trim, '#fff', 0.15); // stitched ornament dots on the trim
-  for (const sgn of [-1, 1]) for (let k = 0; k < 7; k++) { const u = k / 6, px = cx + ox + sgn * R * lerp(0.44, 0.06, u), py = top + R * 1.08 * u;
-    g.beginPath(); g.arc(px, py, R * 0.018, 0, 6.29); g.fill(); }
-  // sleeve seams (arms) and a fold
-  g.strokeStyle = mix(base, '#000', 0.5); g.lineWidth = R * 0.03;
-  for (const sgn of [-1, 1]) { g.beginPath(); g.moveTo(cx + ox + sgn * w * 0.78, top + R * 0.12); g.quadraticCurveTo(cx + ox + sgn * w * 0.72, top + R * 0.9, cx + ox + sgn * w * 0.8, bot); g.stroke(); }
-  // rim light on the shoulder edge + key-side highlight
-  g.globalCompositeOperation = 'screen'; g.strokeStyle = rim; g.globalAlpha = 0.55; g.lineWidth = R * 0.03; path(); g.stroke();
-  g.restore();
-}

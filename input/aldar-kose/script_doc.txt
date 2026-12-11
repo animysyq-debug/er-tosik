@@ -1,0 +1,717 @@
+{"verdict":"allow","rev":5,"data":{"rev":5,"xml":"АЛДАР КӨСЕ — ҮРЕЙ сценарийі (≈11 мин)
+ · 
+«Алдар Көсенің ғажайып тоны» ертегісі басынан аяғына дейін бір сюжет болып, қараңғы қырынан айтылады. Фактілер бөлімі жоқ, видео қорқынышпен бітеді.
+Атаулар
+АЛДАР КӨСЕНІ ҚАЗАҚТАР НЕГЕ ҚЫСТА ҮЙГЕ КІРГІЗБЕГЕН?
+★ АЛДАР КӨСЕ: ЖЫРТЫҚ ТОННЫҢ ІШІНДЕ КІМ БАР...
+АЛДАР КӨСЕНІҢ ТОНЫН КИГЕН БАЙ НЕГЕ ҚАЙТПАДЫ?
+АЛДАР КӨСЕ: БОРАНДА ӘН САЛҒАН ЖОЛАУШЫ...
+АЛДАР КӨСЕНІҢ НЕГЕ САҚАЛЫ ЖОҚ?
+★ Ертегіні бәрі біледі: жыртық тонды байдың түлкі ішігіне айырбастағанын күліп оқығанбыз. «Ішінде кім бар» деген сұрақ сол күлкілі тонды бірден қорқынышты затқа айналдырады, ал жауабы видеоның соңғы минутында ғана ашылады.
+Кейіпкерлер
+Кейіпкер
+Дауыс
+Сипаты
+НАРРАТОР
+НАРРАТОР
+Төмен, баяу, суық ер дауысы. Ешқашан айқайламайды.
+АЛДАР КӨСЕ
+CREATURE
+Сақалы жоқ, жасы белгісіз жолаушы: бірде жиырмада, бірде алпыста көрінеді. Үстінде мың тесік жыртық тон. Дауысы жылы, күлкілі, мейірімді, сондықтан қорқынышты. Борандағы аязда жаяу жүріп, ән салады. Бетіне қонған қар ерімейді.
+САРЫБАЙ
+ЕР
+Ауылдың бай адамы. Түлкі ішігі мен жүйрік ақбоз аты бар. Сараң, мақтаншақ, бірақ қорқақ. Есім — драматизация (ертегіде жай «бай»).
+БАЙБІШЕ
+ӘЙЕЛ
+Сарыбайдың әйелі. Түнде жолға шықпа деп ескертеді, көктемде күйеуін табады.
+ӘЖЕ
+ӘЖЕ
+Ауылдың ең кәрі кемпірі. Көсе туралы ескі ырымды жалғыз біледі.
+БАЛА
+БАЛА
+Сарыбайдың кіші ұлы, 7 жаста. Түнде есік алдында әннің дыбысын бірінші естиді.
+Түпнұсқадан алынғандар: аязды қыс, Алдардың жыртық тонымен ән салып жүруі, тоңып келе жатқан бай, «тоным ғажайып, жел бір тесігінен кіріп, екіншісінен шығады» деген айла, байдың түлкі ішігі мен атын беріп, жыртық тонды киіп қалуы, Алдардың сақалсыз болуы. Қараңғы интерпретация: тонның ішіндегі «жолаушылар», Алдардың қартаймауы, байдың тағдыры.
+Хук варианттары
+А — тыйым: «Аязды түнде далада ән салып келе жатқан жолаушыға тоқтама. [ҮЗІЛІС 2 сек] Әсіресе үстінде жыртық тон болса. [ҮЗІЛІС 2 сек] Сарыбай тоқтады...»
+Б — сахнаның ортасынан: «Көктемде қар еріді. [ҮЗІЛІС 1 сек] Даланың ортасында бір адам отыр екен. [ҮЗІЛІС 2 сек] Күліп отыр. Үстінде — мың тесік тон.»
+В — сұрақ: «Алдар Көсе жыртық тонды байдың ішігіне айырбастады. Бәріміз күлдік. [ҮЗІЛІС 2 сек] Ал сол тонды бұрын кім киген еді?»
+Таңдалғаны: Б + А. Мұз болып қатқан күлімсіреу бірден сурет береді, ал тыйым көрерменді Сарыбайдың орнына қояды. «Тонды бұрын кім киген» деген сұрақ ашық қалады да, жауабы соңында беріледі.
+Сценарий
+1. ХУК (0:00–0:35)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+1
+0:00
+Extreme wide: endless spring steppe, grey melting snow, a single dark figure sitting upright in the middle, tiny
+Көктемде қар ерідті. [ҮЗІЛІС 1 сек]
+НАРРАТОР
+Thin wind, dripping meltwater
+2
+0:04
+Slow push-in on the figure from behind: a man in a ragged coat full of holes, wind moving through the holes
+Даланың ортасында бір адам отыр екен.
+НАРРАТОР
+Wind whistling through fabric
+3
+0:08
+Close-up from side: frost-white cheek, the corner of a frozen smile (no gore, face mostly in shadow)
+[ҮЗІЛІС 2 сек] Күліп отыр.
+НАРРАТОР
+Low drone starts
+4
+0:12
+Macro: the coat's holes, dozens of them, each edge stiff with frost
+Үстінде — мың тесік тон. Ал оның өз тоны... түлкі ішігі... жоқ. Аты да жоқ.
+НАРРАТОР
+Fabric creak
+5
+0:18
+Black frame
+Аязды түнде далада ән салып келе жатқан жолаушыға тоқтама. [ҮЗІЛІС 2 сек]
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+6
+0:23
+Night blizzard, distant silhouette walking, faint cheerful singing carried by wind
+Әсіресе оның үстінде жыртық тон болса.
+НАРРАТОР
+Far-off male voice humming (no melody instrument), wind
+7
+0:28
+Title burned into frosted felt: «АЛДАР КӨСЕ»
+Бұл ертегіні бәріміз күліп тыңдадық. Ал тонды бұрын кім кигенін... соңында айтамын.
+НАРРАТОР
+Deep boom, then [ТЫНЫШТЫҚ]
+2. ТҮН ТҮСЕДІ (0:35–1:50)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+8
+0:35
+Warm interior of a feast yurt, oil lamps, guests laughing, a heavy fox-fur coat (түлкі ішік) hung in the place of honour
+Сол қыста Сарыбай көрші ауылдың тойында отырды.
+НАРРАТОР
+Real crowd murmur, fire, cups
+9
+0:41
+Medium: Sarybai, plump, red-cheeked, stroking the fur
+— Бұл ішікті қырық түлкінің терісінен тіктірдім. Бұған аяз өтпейді!
+ЕР (Сарыбай)
+Laughter
+10
+0:47
+Guests' eyes glinting at the fur; one old woman in the corner not laughing
+Жұрт күлді. Тек бұрышта отырған кәрі әже ғана күлмеді.
+НАРРАТОР
+Laughter fades under
+11
+0:53
+Flashback, same morning: wife (байбіше) at their yurt door, worried
+— Түнде жолға шықпа. Боран көтеріледі. Біреу атыңды атаса — жауап берме.
+ӘЙЕЛ (Байбіше)
+Wind outside, felt flap
+12
+1:00
+Back to feast: Sarybai stands, puts on the fur, laughs
+Сарыбай әйелінің сөзін тойдың шуымен бірге ұмытты.
+НАРРАТОР
+Crowd noise
+13
+1:05
+The old woman grabs his sleeve at the door, whispers
+— Балам... жолда көсе кездессе, онымен саудаласпа. Сақалы жоқтың жасы жоқ.
+ӘЖЕ
+Wind gust as door opens
+14
+1:12
+Sarybai pulls his sleeve away, mounts a fine white horse (ақбоз ат)
+— Көседен мен қорықпаймын, әже. Менде ішік бар.
+ЕР (Сарыбай)
+Real horse snort, hooves on snow
+15
+1:18
+Wide: rider leaving the glowing aul into dark steppe
+Ол түн ортасында жолға шықты. Жалғыз.
+НАРРАТОР
+Wind rising
+16
+1:24
+Last yurt at the aul edge: a dog runs out barking after him
+Ауылдың соңғы итері соңынан үріп шықты...
+НАРРАТОР
+Real dog barking
+17
+1:29
+The dog stops dead, ears flat, staring past the rider into the dark
+...сосын кенет тоқтады.
+НАРРАТОР
+Barking cut off, [ТЫНЫШТЫҚ]
+18
+1:33
+Inside a nearby yurt: a baby starts crying, mother rocks the cradle, looks toward the door
+Бір үйде бесіктегі сәби шырқырап жылап қоя берді.
+НАРРАТОР
+Real baby crying, cradle creak
+19
+1:40
+Back on Sarybai from behind, small in the vast dark
+Ит пен сәби оны көрді. Сарыбай көрмеді. Әзірге.
+НАРРАТОР
+Baby crying fades into wind
+3. БОРАНДАҒЫ ӘН (1:50–3:20)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+20
+1:50
+Blizzard hits: snow horizontal, horse lowering its head
+Боран бір сәтте көтерілді. Жол жоғалды. Жұлдыз жоғалды.
+НАРРАТОР
+Roaring wind
+21
+1:57
+Close-up: Sarybai's hands in fur mittens trembling on the reins
+Қырық түлкінің терісі... бірінші рет суық өткізді.
+НАРРАТОР
+Teeth chattering
+22
+2:04
+Horse stops, ears forward, refusing to go
+Ақбоз ат тұрып қалды.
+НАРРАТОР
+Horse snorting nervously
+23
+2:08
+Sarybai's face, listening
+Сосын Сарыбай оны естіді.
+НАРРАТОР
+Wind drops slightly
+24
+2:11
+Dark snow wall, a faint human voice singing cheerfully somewhere in it
+[ТЫНЫШТЫҚ] ...әннің даусын.
+НАРРАТОР
+Distant cheerful male voice singing a cappella, words unclear
+25
+2:17
+Sarybai
+— Кім бар?!
+ЕР (Сарыбай)
+Wind swallows his shout
+26
+2:20
+A figure slowly appears through snow: on foot, thin, coat in tatters flapping, walking easily against the wind
+Борандың ішінен жаяу адам шықты.
+НАРРАТОР
+Footsteps crunching, unhurried
+27
+2:27
+Medium: the stranger's coat — patched, torn, holes everywhere, snow blowing straight through it
+Үстінде тон деуге келмейтін бір жыртық киім. Тесігінен боран кіріп, тесігінен шығып жатыр.
+НАРРАТОР
+Wind whistling through holes
+28
+2:35
+Close-up face, side lit by nothing: smooth, beardless, could be twenty or sixty
+Бетінде бір тал сақал жоқ. Жасы — жиырма ма, алпыс па, айыру қиын.
+НАРРАТОР
+Low drone
+29
+2:42
+Macro: snowflakes landing on his cheek and lashes, NOT melting
+Бетіне қонған қар ерімейді.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+30
+2:47
+He smiles warmly, keeps singing
+Ал өзі... жымиып, ән салып келеді. Тоңбайды.
+НАРРАТОР
+His humming, close and warm
+31
+2:54
+Horse backs away; the stranger walks beside it, matching a trot while only walking
+Ат желе жөнелді. Ол жаяу. Бірақ қалмай, қатар келе жатыр.
+НАРРАТОР
+Hooves faster; his steps stay slow and even
+32
+3:02
+Stranger turns head to Sarybai, friendly
+— Сарыбай аға, тоңып келесіз бе?
+CREATURE (Алдар)
+Wind cut low
+33
+3:08
+Sarybai frozen in fear
+Сарыбай атын айтқан жоқ еді. [ҮЗІЛІС 2 сек] Байбішесінің сөзі есіне түсті. Бірақ кеш еді — ол жауап беріп қойған.
+НАРРАТОР
+Heartbeat, [ТЫНЫШТЫҚ]
+4. ЖОЛДАҒЫ ӘҢГІМЕ (3:20–5:10)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+34
+3:20
+Two-shot: rider and walker side by side in the blizzard, walker's tatters flapping
+— Сен... кімсің?
+ЕР (Сарыбай)
+Wind
+35
+3:24
+Stranger laughs softly
+— Мені бәрі біледі, аға. Алдар деңіз. Көсе деңіз. Екеуі де дұрыс.
+CREATURE (Алдар)
+Soft laugh, wind
+36
+3:31
+Sarybai pulls the fur tighter; frost forms on his eyebrows
+Сарыбай Алдар Көсе туралы ертегі естіген еді. Күлкілі ертегілер. Бірақ ешқайсысында Алдардың қыста жаяу жүретіні айтылмаған.
+НАРРАТОР
+Teeth chattering
+37
+3:41
+Sarybai
+— Мына аязда... ана жыртық тонмен... қалай тоңбайсың?
+ЕР (Сарыбай)
+Shivering breath
+38
+3:46
+Aldar spreads his arms, holes wide open to the wind, delighted
+— Е, аға! Бұл жай тон емес. Ғажайып тон! Жел бір тесігінен кіреді де, екінші тесігінен шығып кетеді. Ішінде ештеңе тұрмайды.
+CREATURE (Алдар)
+Wind howling through the coat like a flute
+39
+3:56
+Close on Sarybai's eyes: greed through fear
+Ертегіде бай бұған сенеді. Біз күлеміз: қандай ақымақ!
+НАРРАТОР
+Low drone
+40
+4:02
+Close on Aldar's eyes: no reflection of the snow in them
+Бірақ ертегі бір нәрсені айтпайды. Аязда бәрі тоңады. Тоңбайтын — тірі емес.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+41
+4:09
+Sarybai's fingers inside the mitten turning white (shown via mitten stiffening, no gore)
+Сарыбайдың саусақтары сезімнен қалды. Қымбат ішік оны қорғамай тұр еді. Әлде... біреу қорғатпай тұр ма?
+НАРРАТОР
+Ice crackling
+42
+4:18
+Aldar walks a slow circle around the horse; the horse turns with him, wild-eyed
+Алдар атты айнала жүрді. Ат оған бетін бұрып тұрды. Арқасын бермеді.
+НАРРАТОР
+Horse whinny, nervous stamping
+43
+4:26
+Aldar strokes the horse's neck; it goes rigid and silent
+— Жақсы ат екен. Иесінен ақылды.
+CREATURE (Алдар)
+Horse falls silent
+44
+4:31
+Sarybai, voice breaking
+— Сенің тоныңда... тағы не бар?
+ЕР (Сарыбай)
+Wind
+45
+4:35
+Aldar leans close, whispering like a secret
+— Жылу бар. Бұрынғы иелерінің жылуы. Бәрі осында қалды.
+CREATURE (Алдар)
+Whisper with breath, very close
+46
+4:42
+Macro: inside one hole of the coat, darkness that seems deeper than cloth
+Сарыбай тесікке қарады. Ішінде мата жоқ сияқты. Тек қараңғылық.
+НАРРАТОР
+Faint second whisper inside the wind, words unclear
+47
+4:50
+Sarybai shakes his head, the frost on his beard cracking
+Ол бұл сөзді естімегенсіді. Аяз естігенін ұмыттырады.
+НАРРАТОР
+Ice cracking
+48
+4:56
+Aldar steps back, smiling, and starts to walk away into the storm
+— Жарайды, аға. Жолыңыз болсын. Мен кеттім.
+CREATURE (Алдар)
+Footsteps moving away, his singing resumes
+49
+5:02
+Sarybai alone, wind louder, the singing fading
+Ертегінің бәрі осы сәтте шешіледі. Алдар кетіп бара жатыр. Бай оны тоқтатпаса — тірі қалады.
+НАРРАТОР
+Singing fading, [ҮЗІЛІС 2 сек]
+50
+5:07
+Sarybai opens his mouth
+— Тоқта!
+ЕР (Сарыбай)
+Singing stops instantly, [ТЫНЫШТЫҚ]
+5. ТОН АЙЫРБАС (5:10–6:40)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+51
+5:10
+The figure stops in the snow without turning around
+Алдар бұрылмады. Тек тоқтады. Ол бұл сөзді күтіп тұрған еді.
+НАРРАТОР
+Wind only
+52
+5:16
+Sarybai
+— Тоныңды сат. Маған бер!
+ЕР (Сарыбай)
+Shivering
+53
+5:19
+Aldar turns slowly, face kind
+— Сатпаймын, аға. Бұл тон мені жиырма қыстан аман алып шықты.
+CREATURE (Алдар)
+Low drone
+54
+5:25
+Sarybai tearing at his fur coat's ties with stiff hands
+— Ішігімді берем! Түлкі ішік! Қырық түлкі!
+ЕР (Сарыбай)
+Leather ties creaking
+55
+5:31
+Aldar looks at the fur, then at the horse
+— Ішік жылы ғой... Бірақ мен жаяумын. Тонсыз жаяу адам алысқа бармайды.
+CREATURE (Алдар)
+Horse snorts
+56
+5:38
+Sarybai
+— Атымды да ал! Ақбозды ал! Тек тоныңды бер!
+ЕР (Сарыбай)
+His voice cracking
+57
+5:43
+Close on Aldar's mouth smiling
+Ертегіде дәл осылай болды. Бай ішігін де, атын да өз қолымен берді. Ешкім тартып алған жоқ.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+58
+5:52
+Aldar takes off the ragged coat; underneath, only shadow (we never see his body)
+Алдар жыртық тонын шешті. Сарыбай оның астына қарамауға тырысты.
+НАРРАТОР
+Fabric rustle, wind
+59
+5:59
+Aldar puts on the fox fur; it fits perfectly, as if sewn for him
+Түлкі ішік оған дәл келді. Өзіне тігілгендей.
+НАРРАТОР
+Fur rustling, a satisfied sigh
+60
+6:05
+Sarybai pulls on the ragged coat
+Сарыбай жыртық тонды киді.
+НАРРАТОР
+Heavy fabric
+61
+6:09
+Sarybai's face relaxes in surprise
+Алғашқы минут... жылы болды.
+НАРРАТОР
+Wind drops, a strange warm hum
+62
+6:13
+Close-up on the coat's lining: warm, as if someone just took it off
+Себебі ішінде біреудің жылуы қалған еді. [ҮЗІЛІС 2 сек] Алдардікі емес. Алдардың жылуы жоқ.
+НАРРАТОР
+Faint breathing that isn't Sarybai's
+63
+6:22
+Aldar mounts the white horse; the horse obeys without a sound
+Алдар ақбоз атқа мінді. Ат дыбыс шығармады.
+НАРРАТОР
+Saddle creak, no horse sounds
+64
+6:27
+Aldar looks down, cheerful
+— Рахмет, Сарыбай аға. Тоныма жақсы қараңыз. Ол сізді енді жібермейді.
+CREATURE (Алдар)
+Wind returns
+65
+6:34
+Aldar rides off into the storm, singing; the song now has Sarybai's voice in it, faintly
+Ол әндетіп кетті. Сарыбай сол әннің ішінен бір дауысты таныды. Өз дауысын.
+НАРРАТОР
+Singing with a second, familiar voice layered under, fading
+6. ЖЫРТЫҚ ТОН (6:40–8:40)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+66
+6:40
+Wide: Sarybai alone on foot in the white void, no horse, no tracks
+Енді Сарыбай жалғыз. Жаяу. Атсыз.
+НАРРАТОР
+Wind, his footsteps sinking in snow
+67
+6:47
+The warmth fades: his breath clouds thicken
+Бөтен жылу ұзаққа бармады.
+НАРРАТОР
+Low drone drops
+68
+6:52
+Wind hits; we see it enter one hole and leave through another, like a breath
+Жел бір тесігінен кірді. Екінші тесігінен шықты. Алдар өтірік айтпаған екен.
+НАРРАТОР
+Wind passing through, like an inhale and exhale
+69
+7:00
+Close-up: Sarybai's ear; the wind in the holes forms faint words
+Бірақ әр тесіктен шыққан жел... бос шықпады.
+НАРРАТОР
+Whispered syllables in the wind
+70
+7:06
+Sarybai freezes, listening
+— Тоңып келесің бе, аға?..
+CREATURE (бөтен сыбыр, тесіктен)
+Whisper, very close, cold
+71
+7:10
+He spins around: nobody
+Ол артына бұрылды. Ешкім жоқ. Дауыс — тонның ішінде.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+72
+7:16
+Macro montage: hole after hole, each with a different whisper
+Бір тесіктен — шал дауысы. Бір тесіктен — жас жігіт. Бірінен — әйел. Бәрі бір нәрсені қайталайды.
+НАРРАТОР
+Overlapping whispers
+73
+7:25
+Layered voices
+— Тоқта деме... Тоқта деме... Тоқта деме...
+CREATURE (көп сыбыр)
+Whispers swirling around stereo field
+74
+7:30
+Sarybai tears at the coat to take it off; the ties will not loosen, frozen solid
+Ол тонды шешпек болды. Байлауы шешілмеді. Ине мен жіп мұздай қатып қалған.
+НАРРАТОР
+Ice cracking, frantic breathing
+75
+7:39
+Close-up hands (in shadow): fingers too numb to grip
+Саусақтары тыңдамады. Тон оны жібермеді. Алдар айтқандай.
+НАРРАТОР
+Fabric tightening creak
+76
+7:46
+Far away in the storm: a faint light, like a yurt's smoke hole glow
+Алыстан от көрінді. Ауыл! Сарыбай соған қарай жүрді.
+НАРРАТОР
+Wind, hopeful breath
+77
+7:54
+He walks and walks; the light never comes closer
+Жүрді. Жүрді. От жақындамады.
+НАРРАТОР
+Footsteps slower, heavier
+78
+8:01
+Reveal: the light is a lantern carried by a rider in a fox fur coat, far ahead, singing
+Ол от емес еді. Ол — қолына шам ұстаған салт атты. Үстінде түлкі ішік. Әндетіп барады.
+НАРРАТОР
+Distant singing returns
+79
+8:10
+Sarybai drops to his knees in snow
+Сарыбай тізерлеп отыра кетті.
+НАРРАТОР
+Body falling into soft snow
+80
+8:14
+Close-up face in profile: he begins to hum the same song without wanting to
+Сосын... ол да әндете бастады. Өзі қаламай.
+НАРРАТОР
+Sarybai's weak voice humming Aldar's tune
+81
+8:22
+Frost spreading over the coat; one NEW hole slowly opening in the fabric over his chest (no gore, only cloth)
+Аяз тонның бетін жапты. Ал кеудесінің тұсында... жаңа бір тесік ашылды.
+НАРРАТОР
+Fabric tearing, slow, then [ТЫНЫШТЫҚ]
+82
+8:32
+Hold on the sitting figure as snow covers him; humming stops
+Ән тоқтады. Боран тоқтамады.
+НАРРАТОР
+Wind only
+7. КӨКТЕМ (8:40–10:10)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+83
+8:40
+Sarybai's yurt: wife sitting by a dead fire, waiting, the boy asleep
+Байбіше қыс бойы күтті.
+НАРРАТОР
+Fire embers, wind outside
+84
+8:46
+Night: the boy wakes, looks at the door
+Бір түні баласы оянып кетті.
+НАРРАТОР
+Felt creak
+85
+8:50
+Boy whispers
+— Апа... сыртта көкем ән салып тұр.
+БАЛА
+Faint humming outside the door
+86
+8:55
+Wife clamps her hand over his mouth, eyes on the door
+— Үндеме. Атыңды атаса да үндеме.
+ӘЙЕЛ (Байбіше)
+[ТЫНЫШТЫҚ], then the humming moves around the yurt
+87
+9:01
+Exterior: footprints around the yurt in a full circle, no tracks leading in or out
+Таңертең киіз үйді айнала із жатты. Келген із жоқ. Кеткен із жоқ.
+НАРРАТОР
+Wind
+88
+9:09
+Spring thaw, men on horses find the sitting figure from the hook
+Көктемде қар ерігенде оны тапты. Ауылдан бір көш жерде. Отырған қалпы.
+НАРРАТОР
+Meltwater, real horses, men murmuring
+89
+9:18
+Wife kneels before him; she touches the ragged coat
+Байбіше күйеуін емес, алдымен тонды таныды. Ертегідегі тонды.
+НАРРАТОР
+Wind through holes, faint
+90
+9:25
+The old woman from the feast arrives, leaning on her staff
+— Тесіктерін сана.
+ӘЖЕ
+[ТЫНЫШТЫҚ]
+91
+9:29
+Montage: wife's finger touching hole after hole
+Бір... он... жиырма... Санап шыға алмады.
+НАРРАТОР
+Soft counting whispers
+92
+9:37
+ӘЖЕ close-up
+— Менің әкем де бір қыста атсыз келген. Үстінде осындай тон. Сақалы жоқтың жасы жоқ, балам. Ол қартаймайды. Ол тек тон ауыстырады.
+ӘЖЕ
+Low drone
+93
+9:48
+Men pile wood and burn the coat; flames do not catch it
+Тонды өртемек болды. Тон жанбады.
+НАРРАТОР
+Real fire crackle, wet hiss
+94
+9:54
+Next morning: the ash place is empty, the coat is gone; a line of footprints walks away, toward the next aul
+Ертеңіне ол жоқ болып шықты. Тек көрші ауылға қарай кеткен жаяу із қалды.
+НАРРАТОР
+Wind, a distant dog barks once then stops
+95
+10:03
+Wide on the empty steppe
+Сарыбайдың аты ешқашан табылмады. Ақбозды кейін басқа ауылда көрді деседі. Үстінде — сақалсыз жігіт.
+НАРРАТОР
+[ТЫНЫШТЫҚ]
+8. ФИНАЛ + CTA (10:10–11:00)
+#
+Time
+Visual
+Voiceover / dialogue
+Voice
+SFX & ambience
+96
+10:10
+Back to the hook image: the sitting figure, now from the front, face hidden by shadow
+Басында сұрадым: тонды бұрын кім киген?
+НАРРАТОР
+Low drone
+97
+10:16
+Macro: holes in the coat, now each with a tiny frost pattern like a face
+Оны киген әр адам — бір тесік. Әрқайсысы өз ішігін өз қолымен берген. Әрқайсысы «тоқта» деген.
+НАРРАТОР
+Whispers layered, low
+98
+10:26
+Next winter: a blizzard; a thin figure on foot in a ragged coat, singing, walking toward camera
+Келесі қыста Алдар тағы жаяу шықты. Үстінде — сол тон. Тесігі бір көбейген.
+НАРРАТОР
+Cheerful singing closer, wind
+99
+10:35
+The figure stops right in front of camera; beardless smile fills frame
+— Тоңып келесіз бе, аға?
+CREATURE (Алдар)
+Voice dry, close, then [ТЫНЫШТЫҚ]
+100
+10:40
+Black
+Аязды түнде жолаушы әндетіп келе жатса — тоқтама. Тоқта деме. Әйтпесе келесі тесік — сенікі.
+НАРРАТОР (сыбыр)
+[ТЫНЫШТЫҚ]
+101
+10:48
+Channel name «ҮРЕЙ» etched in frost on black
+ҮРЕЙ арнасына тіркел. Ал сен айт: сол түні Сарыбайдың орнында болсаң — тоқта дер ме едің? Пікірге жаз.
+НАРРАТОР
+Wind fading
+102
+10:57
+Black
+[ТЫНЫШТЫҚ]
+—
+A single cheerful hum far away, cut off
+Ескерту
+Әуен жоқ: тек жел, қар, киіз, тыныс, дрон, тыныштық. Ит, жылқы, сәби, адам дауыстары нақты жазбалардан алынады. Алдардың әні — аспапсыз, бір адамның ыңылы.
+YouTube ережелері: үсіген дене, жарақат көрсетілмейді. Өлім тек отырған силуэт пен тонның тесігі арқылы беріледі.
+Түпнұсқа ертегінің нұсқалары әр түрлі: кейбірінде бай тонмен бірге атын да береді, кейбірінде тек ішікті. Сценарийде ат та берілетін нұсқа алынды.
+Дереккөздер
+Wikipedia — Aldar Köse
+ertegiler.kz — Көсе атануы
+nukadeti.ru — Хитрый Алдар-Косе
+","complete":true},"frame":{"slug":"52049765-b460-4c27-ab69-ee7470053c04","url":"https://claude.ai/artifact/B8RLZjzKPvsf6EAMvEAwMD","artifactUrl":"https://claude.ai/artifact/B8RLZjzKPvsf6EAMvEAwMD"}}
+This doc takes suggestions. Rewording what is already here ("tighten", "improve", "review", "clean up", "this is clunky") → lay the changes in the doc as suggestions: guide( items = ["topic.index", "topic.suggestions"] ) first. Small fixes met on the way (a typo) go in as suggestions with them. The same when asked to suggest, propose or mark up, when the person wants to look before it goes in, and for a question that invites changes ("Any suggestions?", "What would you change?"): suggestions in the doc on this reply, not a list in chat and not comments. An ask for only an exact fix (a typo, a stated fact), new content, a delete or a move → save the edit as usual; the same in a doc you made in this chat, for a rewrite of the whole doc, when told to edit directly, and on an unattended run. While the person is in Suggesting mode, lay it as a suggestion. The person tells you in chat to go ahead with suggestions you laid on an earlier reply ("go ahead", "do the second one") → accept the ones they mean (topic.suggestions), rather than write the change again. Any other question about the doc → answer in chat.

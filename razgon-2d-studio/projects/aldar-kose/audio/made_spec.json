@@ -1,0 +1,9 @@
+{"set": "aldar", "format": "wav", "sounds": [
+ {"name": "snow_step", "sound": "step/powder"}, {"name": "kese_clink", "sound": "glass/cheers"},
+ {"name": "cloth_rustle", "sound": "cloth/rustle"}, {"name": "cloth_tear", "sound": "cloth/tear"},
+ {"name": "ice_crack", "sound": "ice/crack"}, {"name": "crowd_laugh", "sound": "laugh/crowd"},
+ {"name": "whoosh", "sound": "whoosh/airy"}, {"name": "swish", "sound": "swish/fast"},
+ {"name": "heart", "sound": "heart/beat"}, {"name": "teeth", "sound": "teeth/chatter"},
+ {"name": "gasp", "sound": "gasp/breath"}, {"name": "leather", "sound": "leather/grab"},
+ {"name": "door_creak", "sound": "door/creak"}, {"name": "scream", "sound": "scream/person"},
+ {"name": "wind", "want": "cold wind blowing hard over open steppe, a blizzard"}]}

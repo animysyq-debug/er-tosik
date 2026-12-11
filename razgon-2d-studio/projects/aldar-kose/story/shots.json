@@ -12,7 +12,6 @@
 "act": "sitter",
 "fr": "EWS",
 "move": "creep",
-"foc": "body",
 "snowCover": 0.3,
 "mode": "petro"
 }
@@ -75,7 +74,6 @@
 "act": "sitter",
 "fr": "MS",
 "move": "tiltU",
-"foc": "body",
 "snowCover": 0.3,
 "mode": "petro",
 "seed": 20,
@@ -123,7 +121,6 @@
 "act": "sitter",
 "fr": "FS",
 "move": "crane",
-"foc": "body",
 "yaw": -0.6
 }
 },
@@ -153,7 +150,6 @@
 "act": "sitter",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "yaw": 0.9
 }
 },
@@ -167,12 +163,11 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "sitter",
-"fr": "EWS",
+"fr": "WS",
 "move": "creep",
 "ang": "high",
 "snowCover": 0.5,
-"seed": 20,
-"foc": "body"
+"seed": 20
 }
 },
 {
@@ -308,7 +303,6 @@
 "act": "aldarStop",
 "fr": "FS",
 "move": "pushHard",
-"foc": "body",
 "eyes": 1
 }
 },
@@ -363,9 +357,8 @@
 "set": "bliz",
 "sv": "moon",
 "act": "sitter",
-"fr": "CU",
+"fr": "MS",
 "move": "push",
-"foc": "head",
 "yaw": 0.2,
 "lit": 0.05
 }
@@ -531,7 +524,6 @@
 "move": "tiltU",
 "storm": 1.3,
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -545,12 +537,11 @@
 "set": "bliz",
 "sv": "moon",
 "act": "aldarWalk",
-"fr": "MWS",
+"fr": "EWS",
 "move": "crane",
 "sing": 1,
 "lit": 0.05,
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -631,7 +622,6 @@
 "act": "aldarWalk",
 "fr": "MS",
 "move": "handheld",
-"foc": "head",
 "sing": 1,
 "yaw": 0.5
 }
@@ -751,7 +741,8 @@
 "params": {
 "tpl": "scare",
 "v": "coatOpen",
-"hitAt": 0.15
+"hitAt": 0.15,
+"lift": 0.4
 },
 "in": {
 "type": "smash",
@@ -783,12 +774,11 @@
 "set": "void",
 "sv": "red",
 "act": "aldarArms",
-"fr": "MWS",
+"fr": "EWS",
 "move": "orbitL",
 "eyes": 1,
 "mode": "engr",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 },
 "in": {
@@ -812,7 +802,6 @@
 },
 "mode": "engr",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -857,7 +846,8 @@
 "tpl": "title",
 "sub": "ҮРЕЙ",
 "hitAt": 0.135,
-"nocap": 1
+"nocap": 1,
+"lift": 0.04
 },
 "in": {
 "type": "flash",
@@ -877,7 +867,8 @@
 "move": "crane",
 "so": {
 "laugh": 1
-}
+},
+"lift": 0.25
 },
 "in": {
 "type": "dip",
@@ -906,7 +897,8 @@
 "act": "feastFur",
 "fr": "WS",
 "move": "panR",
-"laugh": 1
+"laugh": 1,
+"lift": 0.06
 }
 },
 {
@@ -934,7 +926,6 @@
 "laugh": 1
 },
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -964,7 +955,6 @@
 "move": "crane",
 "laugh": 1,
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -992,7 +982,6 @@
 "act": "feastFur",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "spk": [
 "sary",
 47.58,
@@ -1050,7 +1039,6 @@
 "fr": "MWS",
 "move": "orbitR",
 "ang": "low",
-"foc": "hand",
 "spk": [
 "sary",
 47.58,
@@ -1067,9 +1055,8 @@
 "tpl": "scene",
 "set": "feast",
 "act": "feastFur",
-"fr": "MCU",
+"fr": "MWS",
 "move": "creep",
-"foc": "head",
 "seed": 20,
 "ang": "high",
 "spk": [
@@ -1130,10 +1117,9 @@
 "tpl": "scene",
 "set": "feast",
 "act": "feastFur",
-"fr": "EWS",
+"fr": "WS",
 "move": "handheld",
 "ang": "high",
-"foc": "hand",
 "seed": 20,
 "spk": [
 "sary",
@@ -1331,7 +1317,7 @@
 "tpl": "scene",
 "set": "home",
 "act": "wifeDoor",
-"fr": "MWS",
+"fr": "EWS",
 "move": "creep",
 "so": {
 "night": 0,
@@ -1341,7 +1327,6 @@
 },
 "mode": "engr",
 "seed": 20,
-"foc": "body",
 "ang": "high",
 "spk": [
 "wife",
@@ -1435,14 +1420,13 @@
 "tpl": "scene",
 "set": "feast",
 "act": "feastFur",
-"fr": "EWS",
-"move": "orbitL",
+"fr": "FS",
+"move": "tiltU",
 "stand": 1,
 "laugh": 1,
 "dx": 100,
-"seed": 20,
-"foc": "body",
-"ang": "high"
+"seed": 33,
+"ang": "dutch"
 }
 },
 {
@@ -1469,7 +1453,6 @@
 "act": "ajeGrab",
 "fr": "MWS",
 "move": "push",
-"foc": "hand",
 "spk": [
 "aje",
 66.38,
@@ -1525,7 +1508,6 @@
 "act": "ajeGrab",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "spk": [
 "aje",
 66.38,
@@ -1564,16 +1546,16 @@
 "tpl": "scene",
 "set": "feast",
 "act": "ajeGrab",
-"fr": "EWS",
+"fr": "WS",
 "move": "creep",
-"foc": "hand",
 "seed": 20,
 "ang": "high",
 "spk": [
 "aje",
 66.38,
 74.02
-]
+],
+"lift": 0.02
 }
 },
 {
@@ -1644,7 +1626,6 @@
 "act": "saryMount",
 "fr": "MS",
 "move": "push",
-"foc": "horseHead",
 "spk": [
 "sary",
 76.54,
@@ -1718,7 +1699,8 @@
 "row": 16,
 "params": {
 "tpl": "scene",
-"set": "aul",
+"set": "bliz",
+"sv": "aul",
 "act": "dogRun",
 "fr": "WS",
 "move": "panR",
@@ -1732,12 +1714,14 @@
 "row": 16,
 "params": {
 "tpl": "scene",
-"set": "yurtExt",
+"set": "bliz",
+"sv": "aul",
 "act": "dogRun",
-"fr": "MS",
+"fr": "FS",
 "move": "push",
-"foc": "head",
-"f": 1
+"f": 1,
+"dx": -200,
+"lift": 0.44
 }
 },
 {
@@ -1763,18 +1747,17 @@
 "row": 17,
 "params": {
 "tpl": "scene",
-"set": "aul",
+"set": "bliz",
+"sv": "aul",
 "act": "dogRun",
-"fr": "MS",
-"move": "crash",
-"foc": "head",
+"fr": "EWS",
+"move": "creep",
 "stop": 1,
-"stopAt": 0.1
-},
-"in": {
-"type": "whip",
-"dur": 0.25,
-"dir": -1
+"stopAt": 0.1,
+"dx": -100,
+"seed": 20,
+"ang": "high",
+"lift": 0.19
 }
 },
 {
@@ -1805,7 +1788,8 @@
 "cradle": true,
 "cry": 1,
 "doorWind": 1
-}
+},
+"lift": 0.06
 }
 },
 {
@@ -1852,11 +1836,11 @@
 "row": 19,
 "params": {
 "tpl": "scene",
-"set": "aul",
+"set": "bliz",
+"sv": "kurgan",
 "act": "dogRun",
-"fr": "FS",
+"fr": "WS",
 "move": "pull",
-"foc": "body",
 "stop": 1,
 "stopAt": 0,
 "mode": "petro"
@@ -1874,7 +1858,6 @@
 "act": "saryRide",
 "fr": "FS",
 "move": "pull",
-"foc": "body",
 "f": -1,
 "ang": "high",
 "mode": "petro"
@@ -1931,7 +1914,6 @@
 "fr": "MS",
 "move": "handheld",
 "storm": 1.8,
-"foc": "horseHead",
 "headUp": -0.7,
 "mode": "petro"
 }
@@ -1994,8 +1976,7 @@
 "sv": "drifts",
 "act": "horseStop",
 "fr": "MWS",
-"move": "crash",
-"foc": "horseHead"
+"move": "crash"
 },
 "in": {
 "type": "whip",
@@ -2121,7 +2102,6 @@
 "act": "horseStop",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "mode": "petro"
 }
 },
@@ -2421,8 +2401,7 @@
 "fr": "FS",
 "move": "panR",
 "f": -1,
-"sing": 1,
-"foc": "head"
+"sing": 1
 }
 },
 {
@@ -2475,7 +2454,6 @@
 "fr": "MWS",
 "move": "handheld",
 "gait": "trot",
-"foc": "horseHead",
 "mode": "petro"
 }
 },
@@ -2492,7 +2470,6 @@
 "fr": "FS",
 "move": "orbitR",
 "gait": "trot",
-"foc": "body",
 "ang": "low",
 "mode": "petro"
 }
@@ -2509,7 +2486,6 @@
 "act": "duoRide",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "aldarLook": 0.9,
 "spk": [
 "aldar",
@@ -2614,7 +2590,6 @@
 "act": "wifeDoor",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "so": {
 "night": 0,
 "fire": 0.4,
@@ -2674,7 +2649,6 @@
 "fr": "MWS",
 "move": "push",
 "gait": "walk",
-"foc": "body",
 "spk": [
 "sary",
 182.52,
@@ -2719,10 +2693,9 @@
 "set": "bliz",
 "sv": "kurgan",
 "act": "duoRide",
-"fr": "EWS",
+"fr": "WS",
 "move": "creep",
 "gait": "walk",
-"foc": "body",
 "seed": 20,
 "ang": "high",
 "spk": [
@@ -2768,7 +2741,6 @@
 "act": "duoRide",
 "fr": "MS",
 "move": "orbitL",
-"foc": "head",
 "gait": "walk",
 "spk": [
 "aldar",
@@ -2939,7 +2911,6 @@
 "fr": "FS",
 "move": "pull",
 "gait": "walk",
-"foc": "body",
 "mode": "engr"
 }
 },
@@ -3015,7 +2986,6 @@
 "act": "duoRide",
 "fr": "MS",
 "move": "creep",
-"foc": "body",
 "gait": "walk",
 "spk": [
 "sary",
@@ -3154,10 +3124,9 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "aldarArms",
-"fr": "MWS",
+"fr": "EWS",
 "move": "creep",
 "seed": 20,
-"foc": "body",
 "ang": "high",
 "spk": [
 "aldar",
@@ -3307,7 +3276,6 @@
 "act": "aldarStop",
 "fr": "FS",
 "move": "creep",
-"foc": "body",
 "eyes": 1
 }
 },
@@ -3388,7 +3356,8 @@
 "params": {
 "tpl": "hands",
 "v": "fingersNumb",
-"set": "bliz"
+"set": "bliz",
+"lift": 0.28
 }
 },
 {
@@ -3435,8 +3404,7 @@
 "act": "duoRide",
 "fr": "FS",
 "move": "creep",
-"gait": "stand",
-"foc": "head"
+"gait": "stand"
 }
 },
 {
@@ -3502,7 +3470,6 @@
 "act": "aldarCircle",
 "fr": "MS",
 "move": "handheld",
-"foc": "horseHead",
 "a0": 3,
 "mode": "petro"
 }
@@ -3521,8 +3488,7 @@
 "move": "push",
 "ang": "high",
 "mode": "petro",
-"seed": 20,
-"foc": "body"
+"seed": 20
 }
 },
 {
@@ -3537,7 +3503,6 @@
 "act": "aldarStroke",
 "fr": "MS",
 "move": "push",
-"foc": "hand",
 "spk": [
 "aldar",
 256.04,
@@ -3621,7 +3586,6 @@
 "act": "aldarStroke",
 "fr": "FS",
 "move": "creep",
-"foc": "body",
 "spk": [
 "sary",
 260.98,
@@ -3641,7 +3605,6 @@
 "act": "aldarLean",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "spk": [
 "aldar",
 264.1,
@@ -3962,7 +3925,6 @@
 "act": "horseStop",
 "fr": "FS",
 "move": "creep",
-"foc": "body",
 "mode": "petro"
 }
 },
@@ -4046,7 +4008,6 @@
 "act": "aldarStop",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "f": -1,
 "yaw": -1
 },
@@ -4116,9 +4077,8 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "aldarStop",
-"fr": "MCU",
+"fr": "MWS",
 "move": "tiltU",
-"foc": "head",
 "f": -1,
 "yaw": -1,
 "seed": 20,
@@ -4179,7 +4139,6 @@
 "act": "aldarTurn",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "spk": [
 "aldar",
 313.24,
@@ -4224,7 +4183,6 @@
 "act": "standoff",
 "fr": "MWS",
 "move": "orbitR",
-"foc": "head",
 "spk": [
 "aldar",
 313.24,
@@ -4261,7 +4219,6 @@
 "act": "saryTear",
 "fr": "MS",
 "move": "handheld",
-"foc": "body",
 "spk": [
 "sary",
 318.94,
@@ -4328,7 +4285,6 @@
 "act": "horseStop",
 "fr": "MS",
 "move": "push",
-"foc": "horseHead",
 "spk": [
 "aldar",
 321.9,
@@ -4418,11 +4374,10 @@
 "set": "bliz",
 "sv": "drifts",
 "act": "horseStop",
-"fr": "MWS",
+"fr": "EWS",
 "move": "push",
 "rear": 1,
 "seed": 20,
-"foc": "body",
 "ang": "high",
 "spk": [
 "sary",
@@ -4543,7 +4498,6 @@
 "coatOut": 1,
 "mode": "engr",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -4590,8 +4544,7 @@
 "sv": "moon",
 "act": "coatOff",
 "fr": "MS",
-"move": "push",
-"foc": "head"
+"move": "push"
 }
 },
 {
@@ -4728,7 +4681,6 @@
 "act": "ragsOn",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "yaw": 0.6
 }
 },
@@ -4835,8 +4787,7 @@
 "sv": "kurgan",
 "act": "aldarMount",
 "fr": "MS",
-"move": "creep",
-"foc": "horseHead"
+"move": "creep"
 }
 },
 {
@@ -4867,7 +4818,6 @@
 "fr": "FS",
 "move": "creep",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -4883,7 +4833,6 @@
 "act": "aldarMount",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "yaw": -0.6,
 "spk": [
 "aldar",
@@ -5298,8 +5247,7 @@
 "fr": "MS",
 "move": "pull",
 "gait": "walk",
-"sing": 1,
-"foc": "head"
+"sing": 1
 }
 },
 {
@@ -5315,7 +5263,6 @@
 "fr": "MS",
 "move": "tiltU",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -5401,7 +5348,6 @@
 "act": "saryAlone",
 "fr": "MS",
 "move": "handheld",
-"foc": "body",
 "storm": 2
 }
 },
@@ -5459,8 +5405,7 @@
 "act": "saryAlone",
 "fr": "MWS",
 "move": "push",
-"storm": 2,
-"foc": "body"
+"storm": 2
 }
 },
 {
@@ -5487,9 +5432,8 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "saryAlone",
-"fr": "MCU",
+"fr": "MWS",
 "move": "panR",
-"foc": "head",
 "storm": 2,
 "seed": 20,
 "ang": "high"
@@ -5693,7 +5637,6 @@
 "fr": "FS",
 "move": "whip",
 "f": -1,
-"foc": "body",
 "storm": 1.6
 },
 "in": {
@@ -5729,7 +5672,6 @@
 "act": "saryAlone",
 "fr": "MS",
 "move": "orbitR",
-"foc": "head",
 "f": 1
 }
 },
@@ -5799,10 +5741,9 @@
 "set": "bliz",
 "sv": "dark",
 "act": "saryAlone",
-"fr": "MWS",
+"fr": "EWS",
 "move": "push",
 "f": -1,
-"foc": "body",
 "storm": 1.6,
 "seed": 20,
 "ang": "high"
@@ -5822,7 +5763,6 @@
 "move": "orbitR",
 "storm": 1.8,
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -6086,7 +6026,8 @@
 "params": {
 "tpl": "hands",
 "v": "tiesFrozen",
-"set": "bliz"
+"set": "bliz",
+"lift": 0.27
 }
 },
 {
@@ -6155,7 +6096,6 @@
 "act": "saryTear",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "eyes": 1
 }
 },
@@ -6168,7 +6108,8 @@
 "tpl": "hands",
 "v": "tiesFrozen",
 "set": "bliz",
-"move": "crash"
+"move": "crash",
+"lift": 0.25
 },
 "in": {
 "type": "whip",
@@ -6186,11 +6127,10 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "saryTear",
-"fr": "EWS",
+"fr": "WS",
 "move": "panR",
 "storm": 1.7,
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -6203,7 +6143,8 @@
 "tpl": "hands",
 "v": "fingersNumb",
 "set": "bliz",
-"move": "push"
+"move": "push",
+"lift": 0.27
 }
 },
 {
@@ -6216,7 +6157,8 @@
 "v": "fingersNumb",
 "set": "bliz",
 "move": "pull",
-"seed": 9
+"seed": 9,
+"lift": 0.27
 }
 },
 {
@@ -6289,7 +6231,6 @@
 "lx": 0.75,
 "mode": "petro",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 },
 "in": {
@@ -6313,7 +6254,6 @@
 "lx": 0.85,
 "mode": "petro",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -6425,8 +6365,7 @@
 "act": "riderLantern",
 "fr": "MS",
 "move": "push",
-"near": 1,
-"foc": "head"
+"near": 1
 }
 },
 {
@@ -6474,8 +6413,7 @@
 "sv": "whiteout",
 "act": "saryKneel",
 "fr": "FS",
-"move": "crash",
-"foc": "body"
+"move": "crash"
 },
 "in": {
 "type": "whip",
@@ -6529,9 +6467,8 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "saryKneel",
-"fr": "MWS",
+"fr": "EWS",
 "move": "push",
-"foc": "body",
 "seed": 20,
 "ang": "high"
 }
@@ -6549,8 +6486,7 @@
 "fr": "FS",
 "move": "push",
 "ang": "high",
-"seed": 20,
-"foc": "body"
+"seed": 20
 }
 },
 {
@@ -6584,7 +6520,6 @@
 "act": "saryKneel",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "humming": 1
 }
 },
@@ -6724,7 +6659,6 @@
 "act": "saryKneel",
 "fr": "MS",
 "move": "push",
-"foc": "body",
 "newHole": 1
 }
 },
@@ -6781,7 +6715,8 @@
 "red": 0.6,
 "seed": 33,
 "ang": "dutch",
-"move": "crane"
+"move": "crane",
+"lift": 0.36
 },
 "in": {
 "type": "smash",
@@ -6827,9 +6762,8 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "saryKneel",
-"fr": "MCU",
+"fr": "MWS",
 "move": "creep",
-"foc": "head",
 "newHole": 1,
 "seed": 20,
 "ang": "high"
@@ -6923,7 +6857,6 @@
 "snowCover": 0.4,
 "mode": "petro",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -6937,13 +6870,12 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "saryKneel",
-"fr": "MWS",
+"fr": "EWS",
 "move": "orbitL",
 "snowCover": 0.7,
 "storm": 1.8,
 "mode": "petro",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -6962,7 +6894,6 @@
 "snowCover": 1,
 "mode": "petro",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -6982,7 +6913,6 @@
 "fire": 0.1
 },
 "seed": 20,
-"foc": "body",
 "ang": "high"
 },
 "in": {
@@ -7001,7 +6931,6 @@
 "act": "wifeWait",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "so": {
 "night": 0.8,
 "fire": 0.05
@@ -7019,7 +6948,6 @@
 "act": "boyWake",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "so": {
 "night": 1,
 "fire": 0.05,
@@ -7084,7 +7012,6 @@
 "act": "wifeHush",
 "fr": "MS",
 "move": "crash",
-"foc": "head",
 "spk": [
 "wife",
 512.16,
@@ -7122,9 +7049,8 @@
 "tpl": "scene",
 "set": "home",
 "act": "wifeHush",
-"fr": "MCU",
+"fr": "MWS",
 "move": "push",
-"foc": "head",
 "seed": 20,
 "ang": "high",
 "spk": [
@@ -7243,7 +7169,6 @@
 "act": "sitter",
 "fr": "MS",
 "move": "push",
-"foc": "body",
 "lit": 0.15,
 "mode": "engr"
 }
@@ -7291,7 +7216,6 @@
 "act": "wifeKneel",
 "fr": "MS",
 "move": "creep",
-"foc": "hand",
 "mode": "engr"
 }
 },
@@ -7306,7 +7230,6 @@
 "act": "ajeArrive",
 "fr": "FS",
 "move": "push",
-"foc": "body",
 "spk": [
 "aje",
 535.46,
@@ -7347,7 +7270,8 @@
 "tpl": "hands",
 "v": "fingerCount",
 "set": "thaw",
-"key": "#f2eee4"
+"key": "#f2eee4",
+"lift": 0.2
 }
 },
 {
@@ -7402,7 +7326,6 @@
 "act": "ajeArrive",
 "fr": "MS",
 "move": "creep",
-"foc": "head",
 "mode": "engr",
 "spk": [
 "aje",
@@ -7582,7 +7505,6 @@
 "act": "ashEmpty",
 "fr": "MS",
 "move": "panR",
-"foc": "head",
 "mode": "engr"
 }
 },
@@ -7637,7 +7559,6 @@
 "act": "aldarMount",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "gait": "walk",
 "mode": "engr"
 }
@@ -7670,7 +7591,6 @@
 "act": "sitter",
 "fr": "FS",
 "move": "pushHard",
-"foc": "head",
 "f": -1,
 "yaw": 0,
 "lit": 0.05
@@ -7692,7 +7612,6 @@
 "act": "sitter",
 "fr": "MS",
 "move": "push",
-"foc": "head",
 "f": -1,
 "yaw": -0.1
 }
@@ -7739,9 +7658,8 @@
 "tpl": "scene",
 "set": "thaw",
 "act": "sitter",
-"fr": "MWS",
+"fr": "EWS",
 "move": "push",
-"foc": "head",
 "f": -1,
 "yaw": 0,
 "lit": 0.05,
@@ -7759,9 +7677,8 @@
 "set": "bliz",
 "sv": "dark",
 "act": "sitter",
-"fr": "MCU",
+"fr": "MWS",
 "move": "creep",
-"foc": "head",
 "f": -1,
 "yaw": -0.1,
 "seed": 20,
@@ -8035,8 +7952,7 @@
 "sv": "dark",
 "act": "nextWinter",
 "fr": "MS",
-"move": "push",
-"foc": "head"
+"move": "push"
 }
 },
 {
@@ -8053,7 +7969,6 @@
 "move": "creep",
 "storm": 1.6,
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -8067,10 +7982,9 @@
 "set": "bliz",
 "sv": "skulls",
 "act": "nextWinter",
-"fr": "EWS",
+"fr": "WS",
 "move": "tiltU",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -8098,10 +8012,9 @@
 "set": "bliz",
 "sv": "moon",
 "act": "nextWinter",
-"fr": "MWS",
+"fr": "EWS",
 "move": "push",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 }
 },
@@ -8115,9 +8028,8 @@
 "set": "bliz",
 "sv": "dark",
 "act": "nextWinter",
-"fr": "MCU",
+"fr": "MWS",
 "move": "creep",
-"foc": "head",
 "seed": 20,
 "ang": "high"
 }
@@ -8132,11 +8044,10 @@
 "set": "bliz",
 "sv": "whiteout",
 "act": "nextWinter",
-"fr": "MWS",
+"fr": "EWS",
 "move": "crane",
 "storm": 1.6,
 "seed": 33,
-"foc": "body",
 "ang": "dutch"
 }
 },
@@ -8337,7 +8248,8 @@
 "c1": "#04060a",
 "seed": 20,
 "ang": "high",
-"move": "creep"
+"move": "creep",
+"lift": 0.12
 }
 },
 {
@@ -8407,7 +8319,8 @@ null,
 "red": 0.8,
 "seed": 46,
 "ang": "eye",
-"move": "handheld"
+"move": "handheld",
+"lift": 0.36
 },
 "in": {
 "type": "smash",
@@ -8449,7 +8362,8 @@ null,
 ],
 "c0": "#2a1010",
 "c1": "#050203",
-"glitch": 0.5
+"glitch": 0.5,
+"lift": 0.37
 }
 },
 {
@@ -8507,7 +8421,8 @@ null,
 "c1": "#04060a",
 "seed": 33,
 "ang": "dutch",
-"move": "crane"
+"move": "crane",
+"lift": 0.13
 }
 },
 {
@@ -8582,7 +8497,8 @@ null,
 "red": 0.8,
 "seed": 59,
 "ang": "roll",
-"move": "panL"
+"move": "panL",
+"lift": 0.36
 },
 "in": {
 "type": "smash",
@@ -8670,7 +8586,8 @@ null,
 ],
 "icon": "eye",
 "c0": "#1e2638",
-"nocap": 1
+"nocap": 1,
+"lift": 0.01
 },
 "in": {
 "type": "page",
@@ -8738,7 +8655,6 @@ null,
 "snowCover": 1,
 "mode": "engr",
 "seed": 20,
-"foc": "body",
 "ang": "high"
 },
 "in": {

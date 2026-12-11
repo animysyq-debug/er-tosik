@@ -66,7 +66,7 @@ const ACTS = {
       { k: 'fig', o: { kind: 'aje', x: x - 120, y: GY, h: 380, f: 1, t, lit: 0.45, key: '#FFB060', rim: RIM.fire, armF: [1.4 * k, -0.4], mouth: talk(p, 'aje', s_gt(p, t)), yaw: 0.7, seed: 24 } }],
       anchors: { body: [x, GY, 470], head: [x - 100, GY - 350, 32], head2: [x + 110, GY - 440, 36], hand: [x, GY - 260, 40] } }; },
   saryMount(t, p) { const x = cx + (p.dx || 0), f = p.f ?? 1; return { actors: [{ k: 'horse', o: { x, y: GY, h: 300, f, gait: t > 0.4 ? 'walk' : 'stand', t, breath: 1, headUp: 0.2, rider: rider('sary', { t, lit: 0.18, smile: 0.4, cold: 1, mouth: talk(p, 'sary', s_gt(p, t)), yaw: -f * 0.5, rim: RIM.moon }) } }], anchors: { body: [x, GY, 470], head: [x, GY - 450, 34], horseHead: [x + f * 200, GY - 340, 60] } }; },
-  dogRun(t, p) { const f = p.f ?? 1, stop = p.stop ? clamp((t - (p.stopAt ?? 0.3)) * 6) : 0, x = cx + (p.dx || 0) + f * 200 * Math.min(t, p.stop ? (p.stopAt ?? 0.3) : 9); return { actors: [{ k: 'dog', o: { x, y: GY + 20, h: 150, f, t, run: !stop, bark: stop ? 0 : 1, earsFlat: stop, cold: 1 } }], anchors: { body: [x, GY + 20, 160], head: [x + f * 70, GY - 70, 40] } }; },
+  dogRun(t, p) { const f = p.f ?? 1, stop = p.stop ? clamp((t - (p.stopAt ?? 0.3)) * 6) : 0, x = cx + (p.dx || 0) + f * 200 * Math.min(t, p.stop ? (p.stopAt ?? 0.3) : 9); return { actors: [{ k: 'dog', o: { x, y: GY + 20, h: 150, f, t, run: !stop, bark: stop ? 0 : 1, earsFlat: stop, cold: 1 } }], anchors: { body: [x, GY + 20, 420], head: [x + f * 70, GY - 70, 40] } }; },
   wifeDoor(t, p) { const x = cx + (p.dx || 0); return { actors: [{ k: 'fig', o: { kind: 'wife', x, y: GY, h: 440, f: p.f ?? 1, t, lit: 0.45, mouth: talk(p, 'wife', s_gt(p, t)), fear: 0.4, yaw: (p.f ?? 1) * 0.5, armF: [0.9, -1.6], seed: 25 } }], anchors: { body: [x, GY, 440], head: [x, GY - 410, 34] } }; },
   wifeWait(t, p) { const x = cx + (p.dx || 0); return { actors: [
       { k: 'fig', o: { kind: 'wife', x, y: GY + 10, h: 420, f: p.f ?? 1, t, kneel: 1, lit: 0.3, yaw: 0.4, armF: [0.6, -1.4], blink: blink(t, 4), seed: 26 } },
@@ -147,13 +147,15 @@ export function face(g, t, info, p) {
   const cxh = W * (p.sx ?? 0.5) + (p.fr === 'ECU' ? -yaw * 120 : 0), cyh = H * (p.fr === 'ECU' ? 0.62 : p.fr === 'ECUm' ? 0.05 : p.fr === 'MCU' ? 0.48 : 0.52) + (p.dy || 0);
   const sp = talk(p, p.spkAs || who, gt), sing = p.sing ? hum(gt, p.sing) : 0;
   layer(g, cam, 1, (x) => {
-    if (p.fr === 'MCU') { // shoulders/coat in frame
-      x.save(); x.fillStyle = rim; x.beginPath(); x.ellipse(cxh + 4, cyh + R * 2.05, R * 1.75, R * 1.05, 0, Math.PI, TAU); x.fill(); x.fillStyle = INK; x.beginPath(); x.ellipse(cxh, cyh + R * 2.1, R * 1.72, R * 1.05, 0, Math.PI, TAU); x.fill();
-      if (p.coat === 'rags') for (let i = 0; i < 5; i++) hole(x, cxh + (i - 2) * R * 0.55, cyh + R * (1.55 + (i % 2) * 0.25), R * 0.12, R * 0.1, { seed: i + 3, t, lip: rim, eye: p.holeEyes && i % 2 ? 1 : 0 });
-      if (p.coat === 'fur') { const r2 = rng(3); x.strokeStyle = alpha(mix('#d9873a', key, 0.3), 0.6); x.lineWidth = 2; for (let i = 0; i < 120; i++) { const a = Math.PI + r2() * Math.PI, xx = cxh + Math.cos(a) * R * 1.3, yy = cyh + R * 1.45 + Math.sin(a) * R * 0.35; x.beginPath(); x.moveTo(xx, yy); x.lineTo(xx + (r2() - 0.5) * 8, yy - 14 - r2() * 10); x.stroke(); } }
-      x.restore(); }
+    // the real body under the close-up head (QC: no floating heads): a figure scaled so its head matches R
+    if (p.fr !== 'ECUm') {
+      const KIND = { aldar: p.coat === 'fur' ? 'aldar' : 'aldar', sary: p.coat === 'rags' ? 'saryRags' : 'sary', wife: 'wife', aje: 'aje', boy: 'boy', guest: 'guest', ghostOld: 'guest', ghostYoung: 'guest', ghostWoman: 'wife', demon: 'demon' };
+      const kind = KIND[who] || 'guest', kid = kind === 'boy', tall = kind === 'demon' ? 1.35 : 1, hR = kid ? 8.2 : 7.2, sc = kid ? 0.78 : 1;
+      const hh = R * 100 * tall / hR, Uf = hh / (100 * tall), headYu = -80 * sc * tall - hR * 1.35;
+      figure(x, { kind, over: p.coat === 'fur' ? { coat: 'fur', holes: 0, w: 1.15 } : undefined, x: cxh, y: cyh - headYu * Uf, h: hh, f: (yaw || 0.01) >= 0 ? 1 : -1, t, lit: (p.lit ?? 0.8) * 0.6, key, rim, yaw, eyes: p.holeEyes ? 1 : 0, cold: 0, seed: p.seed || 3, armF: [0.15, -0.3], armB: [-0.1, -0.2], noHead: true, lean: 0, headDx: 0 });
+    }
     const eyes = p.eyes || (p.redAt != null && t > p.redAt ? 'red' : undefined);
-    head(x, { who, x: cxh, y: cyh, r: R, yaw, lit: p.lit ?? 0.8, key, rim, ldir: p.ldir, t, mouth: Math.max(sp, sing, p.mouth || 0) + (p.scream ? 0 : 0), scream: p.scream, smile: p.smile, blink: p.noBlink ? false : blink(t, 3.1, p.seed || 0), look: p.look ? [lerp(p.look[0], p.look[2] ?? p.look[0], k), p.look[1]] : [0, 0], frost: p.frostGrow ? clamp(t / info.dur) * p.frostGrow : (p.frost || 0), fear: p.fear, eyes, snowFace: p.snowFace, tear: p.tear, angry: p.angry, tilt: p.tilt || 0, flush: p.flush, neck: p.fr !== 'ECU' });
+    head(x, { who, x: cxh, y: cyh, r: R, yaw, lit: p.lit ?? 0.8, key, rim, ldir: p.ldir, t, mouth: Math.max(sp, sing, p.mouth || 0) + (p.scream ? 0 : 0), scream: p.scream, smile: p.smile, blink: p.noBlink ? false : blink(t, 3.1, p.seed || 0), look: p.look ? [lerp(p.look[0], p.look[2] ?? p.look[0], k), p.look[1]] : [0, 0], frost: p.frostGrow ? clamp(t / info.dur) * p.frostGrow : (p.frost || 0), fear: p.fear, eyes, snowFace: p.snowFace, tear: p.tear, angry: p.angry, tilt: p.tilt || 0, flush: p.flush, neck: p.fr === 'ECUm' });
     if (p.breath) breath(x, cxh + Math.sign(yaw || 1) * R * 0.75, cyh + R * 0.55, t, { dir: Math.sign(yaw || 1), s: R / 60, a: 0.8, per: p.breathPer || 2.2 });
     if (p.hand) { const hk = spring(t, p.handAt ?? 0.2, { freq: 2.4 }); x.save(); x.globalAlpha = clamp(hk * 2); x.fillStyle = mix('#c79a78', INK, 0.4); x.beginPath(); x.ellipse(cxh + R * (1.3 - hk * 0.95), cyh + R * 0.55, R * 0.42, R * 0.28, -0.2, 0, TAU); x.fill(); x.restore(); }
   });

@@ -104,7 +104,7 @@
 "end": 8.255,
 "row": 2,
 "set": "bliz:tree",
-"subject": "sitter:head",
+"subject": "sitter:body",
 "framing": "MS",
 "angle": "eye",
 "action": "sitter"
@@ -116,7 +116,7 @@
 "row": 2,
 "set": "bliz:whiteout|high",
 "subject": "sitter:body",
-"framing": "EWS",
+"framing": "WS",
 "angle": "high",
 "action": "sitter"
 },
@@ -258,8 +258,8 @@
 "end": 18.86,
 "row": 4,
 "set": "bliz:moon",
-"subject": "sitter:head",
-"framing": "CU",
+"subject": "sitter:body",
+"framing": "MS",
 "angle": "eye",
 "action": "sitter"
 },
@@ -380,7 +380,7 @@
 "row": 5,
 "set": "bliz:moon|high",
 "subject": "aldarWalk:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "aldarWalk"
 },
@@ -434,7 +434,7 @@
 "end": 31.16,
 "row": 6,
 "set": "bliz:tree",
-"subject": "aldarWalk:head",
+"subject": "aldarWalk:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarWalk"
@@ -534,7 +534,7 @@
 "row": 7,
 "set": "void:red|engr|high",
 "subject": "aldarArms:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "aldarArms"
 },
@@ -676,7 +676,7 @@
 "end": 48.22,
 "row": 9,
 "set": "feast:",
-"subject": "feastFur:head",
+"subject": "feastFur:body",
 "framing": "MS",
 "angle": "eye",
 "action": "feastFur"
@@ -709,7 +709,7 @@
 "end": 50.22,
 "row": 9,
 "set": "feast:|low",
-"subject": "feastFur:hand",
+"subject": "feastFur:body",
 "framing": "MWS",
 "angle": "low",
 "action": "feastFur"
@@ -720,8 +720,8 @@
 "end": 51.05,
 "row": 9,
 "set": "feast:|high",
-"subject": "feastFur:head",
-"framing": "MCU",
+"subject": "feastFur:body",
+"framing": "MWS",
 "angle": "high",
 "action": "feastFur"
 },
@@ -753,8 +753,8 @@
 "end": 53.54,
 "row": 9,
 "set": "feast:|high",
-"subject": "feastFur:hand",
-"framing": "EWS",
+"subject": "feastFur:body",
+"framing": "WS",
 "angle": "high",
 "action": "feastFur"
 },
@@ -875,7 +875,7 @@
 "row": 11,
 "set": "home:|engr|high",
 "subject": "wifeDoor:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "wifeDoor"
 },
@@ -928,10 +928,10 @@
 "start": 64.84,
 "end": 65.4,
 "row": 12,
-"set": "feast:|high",
+"set": "feast:|dutch",
 "subject": "feastFur:body",
-"framing": "EWS",
-"angle": "high",
+"framing": "FS",
+"angle": "dutch",
 "action": "feastFur"
 },
 {
@@ -951,7 +951,7 @@
 "end": 68.1,
 "row": 13,
 "set": "feast:",
-"subject": "ajeGrab:hand",
+"subject": "ajeGrab:body",
 "framing": "MWS",
 "angle": "eye",
 "action": "ajeGrab"
@@ -984,7 +984,7 @@
 "end": 73.58,
 "row": 13,
 "set": "feast:",
-"subject": "ajeGrab:head",
+"subject": "ajeGrab:body",
 "framing": "MS",
 "angle": "eye",
 "action": "ajeGrab"
@@ -1006,8 +1006,8 @@
 "end": 76.42,
 "row": 13,
 "set": "feast:|high",
-"subject": "ajeGrab:hand",
-"framing": "EWS",
+"subject": "ajeGrab:body",
+"framing": "WS",
 "angle": "high",
 "action": "ajeGrab"
 },
@@ -1050,7 +1050,7 @@
 "end": 83.433,
 "row": 14,
 "set": "aul:",
-"subject": "saryMount:horseHead",
+"subject": "saryMount:body",
 "framing": "MS",
 "angle": "eye",
 "action": "saryMount"
@@ -1093,7 +1093,7 @@
 "start": 89.16,
 "end": 90.8,
 "row": 16,
-"set": "aul:",
+"set": "bliz:aul",
 "subject": "dogRun:body",
 "framing": "WS",
 "angle": "eye",
@@ -1104,9 +1104,9 @@
 "start": 90.8,
 "end": 92.405,
 "row": 16,
-"set": "yurtExt:",
-"subject": "dogRun:head",
-"framing": "MS",
+"set": "bliz:aul",
+"subject": "dogRun:body",
+"framing": "FS",
 "angle": "eye",
 "action": "dogRun"
 },
@@ -1126,10 +1126,10 @@
 "start": 94.00999999999999,
 "end": 95.91,
 "row": 17,
-"set": "aul:",
-"subject": "dogRun:head",
-"framing": "MS",
-"angle": "eye",
+"set": "bliz:aul|high",
+"subject": "dogRun:body",
+"framing": "EWS",
+"angle": "high",
 "action": "dogRun"
 },
 {
@@ -1181,9 +1181,9 @@
 "start": 103.6,
 "end": 105.26,
 "row": 19,
-"set": "aul:|petro",
+"set": "bliz:kurgan|petro",
 "subject": "dogRun:body",
-"framing": "FS",
+"framing": "WS",
 "angle": "eye",
 "action": "dogRun"
 },
@@ -1226,7 +1226,7 @@
 "end": 112.16,
 "row": 20,
 "set": "bliz:ravine|petro",
-"subject": "saryRide:horseHead",
+"subject": "saryRide:body",
 "framing": "MS",
 "angle": "eye",
 "action": "saryRide"
@@ -1270,7 +1270,7 @@
 "end": 119.7,
 "row": 22,
 "set": "bliz:drifts",
-"subject": "horseStop:horseHead",
+"subject": "horseStop:body",
 "framing": "MWS",
 "angle": "eye",
 "action": "horseStop"
@@ -1347,7 +1347,7 @@
 "end": 130.44,
 "row": 24,
 "set": "bliz:whiteout|petro",
-"subject": "horseStop:head",
+"subject": "horseStop:body",
 "framing": "MS",
 "angle": "eye",
 "action": "horseStop"
@@ -1523,7 +1523,7 @@
 "end": 159.44,
 "row": 30,
 "set": "bliz:kurgan",
-"subject": "aldarWalk:head",
+"subject": "aldarWalk:body",
 "framing": "FS",
 "angle": "eye",
 "action": "aldarWalk"
@@ -1556,7 +1556,7 @@
 "end": 166.06,
 "row": 31,
 "set": "bliz:ravine|petro",
-"subject": "duoRide:horseHead",
+"subject": "duoRide:body",
 "framing": "MWS",
 "angle": "eye",
 "action": "duoRide"
@@ -1578,7 +1578,7 @@
 "end": 169.98,
 "row": 32,
 "set": "bliz:moon",
-"subject": "duoRide:head",
+"subject": "duoRide:body",
 "framing": "MS",
 "angle": "eye",
 "action": "duoRide"
@@ -1633,7 +1633,7 @@
 "end": 178.58,
 "row": 33,
 "set": "home:|engr",
-"subject": "wifeDoor:head",
+"subject": "wifeDoor:body",
 "framing": "MS",
 "angle": "eye",
 "action": "wifeDoor"
@@ -1689,7 +1689,7 @@
 "row": 34,
 "set": "bliz:kurgan|high",
 "subject": "duoRide:body",
-"framing": "EWS",
+"framing": "WS",
 "angle": "high",
 "action": "duoRide"
 },
@@ -1710,7 +1710,7 @@
 "end": 191.12,
 "row": 35,
 "set": "bliz:lake",
-"subject": "duoRide:head",
+"subject": "duoRide:body",
 "framing": "MS",
 "angle": "eye",
 "action": "duoRide"
@@ -1920,7 +1920,7 @@
 "row": 38,
 "set": "bliz:whiteout|high",
 "subject": "aldarArms:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "aldarArms"
 },
@@ -2084,7 +2084,7 @@
 "end": 247.97,
 "row": 41,
 "set": "bliz:ravine",
-"subject": "duoRide:head",
+"subject": "duoRide:body",
 "framing": "FS",
 "angle": "eye",
 "action": "duoRide"
@@ -2128,7 +2128,7 @@
 "end": 254.42,
 "row": 42,
 "set": "bliz:whiteout|petro",
-"subject": "aldarCircle:horseHead",
+"subject": "aldarCircle:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarCircle"
@@ -2150,7 +2150,7 @@
 "end": 257.24,
 "row": 43,
 "set": "bliz:moon",
-"subject": "aldarStroke:hand",
+"subject": "aldarStroke:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarStroke"
@@ -2205,7 +2205,7 @@
 "end": 266.02,
 "row": 45,
 "set": "bliz:skulls",
-"subject": "aldarLean:head",
+"subject": "aldarLean:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarLean"
@@ -2425,7 +2425,7 @@
 "end": 301.81,
 "row": 51,
 "set": "bliz:whiteout",
-"subject": "aldarStop:head",
+"subject": "aldarStop:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarStop"
@@ -2469,8 +2469,8 @@
 "end": 309.08,
 "row": 51,
 "set": "bliz:whiteout|high",
-"subject": "aldarStop:head",
-"framing": "MCU",
+"subject": "aldarStop:body",
+"framing": "MWS",
 "angle": "high",
 "action": "aldarStop"
 },
@@ -2502,7 +2502,7 @@
 "end": 315.47,
 "row": 53,
 "set": "bliz:moon",
-"subject": "aldarTurn:head",
+"subject": "aldarTurn:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarTurn"
@@ -2524,7 +2524,7 @@
 "end": 318.82,
 "row": 53,
 "set": "bliz:moon",
-"subject": "standoff:head",
+"subject": "standoff:body",
 "framing": "MWS",
 "angle": "eye",
 "action": "standoff"
@@ -2579,7 +2579,7 @@
 "end": 327.06,
 "row": 55,
 "set": "bliz:lake",
-"subject": "horseStop:horseHead",
+"subject": "horseStop:body",
 "framing": "MS",
 "angle": "eye",
 "action": "horseStop"
@@ -2624,7 +2624,7 @@
 "row": 56,
 "set": "bliz:drifts|high",
 "subject": "horseStop:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "horseStop"
 },
@@ -2722,7 +2722,7 @@
 "end": 350.44,
 "row": 58,
 "set": "bliz:moon",
-"subject": "coatOff:head",
+"subject": "coatOff:body",
 "framing": "MS",
 "angle": "eye",
 "action": "coatOff"
@@ -2810,7 +2810,7 @@
 "end": 362.44,
 "row": 61,
 "set": "bliz:moon",
-"subject": "ragsOn:head",
+"subject": "ragsOn:body",
 "framing": "MS",
 "angle": "eye",
 "action": "ragsOn"
@@ -2887,7 +2887,7 @@
 "end": 374.36,
 "row": 63,
 "set": "bliz:kurgan",
-"subject": "aldarMount:horseHead",
+"subject": "aldarMount:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarMount"
@@ -2920,7 +2920,7 @@
 "end": 378.94,
 "row": 64,
 "set": "bliz:moon",
-"subject": "aldarMount:head",
+"subject": "aldarMount:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarMount"
@@ -3129,7 +3129,7 @@
 "end": 411.89,
 "row": 65,
 "set": "bliz:whiteout",
-"subject": "aldarMount:head",
+"subject": "aldarMount:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarMount"
@@ -3261,8 +3261,8 @@
 "end": 425.7,
 "row": 68,
 "set": "bliz:whiteout|high",
-"subject": "saryAlone:head",
-"framing": "MCU",
+"subject": "saryAlone:body",
+"framing": "MWS",
 "angle": "high",
 "action": "saryAlone"
 },
@@ -3415,7 +3415,7 @@
 "end": 436.5,
 "row": 71,
 "set": "bliz:skulls",
-"subject": "saryAlone:head",
+"subject": "saryAlone:body",
 "framing": "MS",
 "angle": "eye",
 "action": "saryAlone"
@@ -3460,7 +3460,7 @@
 "row": 71,
 "set": "bliz:dark|high",
 "subject": "saryAlone:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "saryAlone"
 },
@@ -3701,7 +3701,7 @@
 "end": 457.48,
 "row": 74,
 "set": "bliz:ravine",
-"subject": "saryTear:head",
+"subject": "saryTear:body",
 "framing": "MS",
 "angle": "eye",
 "action": "saryTear"
@@ -3724,7 +3724,7 @@
 "row": 74,
 "set": "bliz:whiteout|high",
 "subject": "saryTear:body",
-"framing": "EWS",
+"framing": "WS",
 "angle": "high",
 "action": "saryTear"
 },
@@ -3877,7 +3877,7 @@
 "end": 477.46,
 "row": 78,
 "set": "bliz:moon",
-"subject": "riderLantern:head",
+"subject": "riderLantern:body",
 "framing": "MS",
 "angle": "eye",
 "action": "riderLantern"
@@ -3944,7 +3944,7 @@
 "row": 79,
 "set": "bliz:whiteout|high",
 "subject": "saryKneel:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "saryKneel"
 },
@@ -3976,7 +3976,7 @@
 "end": 485.994,
 "row": 80,
 "set": "bliz:moon",
-"subject": "saryKneel:head",
+"subject": "saryKneel:body",
 "framing": "MS",
 "angle": "eye",
 "action": "saryKneel"
@@ -4130,8 +4130,8 @@
 "end": 498.095,
 "row": 81,
 "set": "bliz:whiteout|high",
-"subject": "saryKneel:head",
-"framing": "MCU",
+"subject": "saryKneel:body",
+"framing": "MWS",
 "angle": "high",
 "action": "saryKneel"
 },
@@ -4197,7 +4197,7 @@
 "row": 82,
 "set": "bliz:whiteout|petro|high",
 "subject": "saryKneel:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "saryKneel"
 },
@@ -4229,7 +4229,7 @@
 "end": 506.66,
 "row": 83,
 "set": "home:",
-"subject": "wifeWait:head",
+"subject": "wifeWait:body",
 "framing": "MS",
 "angle": "eye",
 "action": "wifeWait"
@@ -4240,7 +4240,7 @@
 "end": 508.64,
 "row": 84,
 "set": "home:",
-"subject": "boyWake:head",
+"subject": "boyWake:body",
 "framing": "MS",
 "angle": "eye",
 "action": "boyWake"
@@ -4273,7 +4273,7 @@
 "end": 513.54,
 "row": 86,
 "set": "home:",
-"subject": "wifeHush:head",
+"subject": "wifeHush:body",
 "framing": "MS",
 "angle": "eye",
 "action": "wifeHush"
@@ -4295,8 +4295,8 @@
 "end": 516.6,
 "row": 86,
 "set": "home:|high",
-"subject": "wifeHush:head",
-"framing": "MCU",
+"subject": "wifeHush:body",
+"framing": "MWS",
 "angle": "high",
 "action": "wifeHush"
 },
@@ -4405,7 +4405,7 @@
 "end": 535.34,
 "row": 89,
 "set": "thaw:|engr",
-"subject": "wifeKneel:hand",
+"subject": "wifeKneel:body",
 "framing": "MS",
 "angle": "eye",
 "action": "wifeKneel"
@@ -4471,7 +4471,7 @@
 "end": 547.04,
 "row": 92,
 "set": "thaw:|engr",
-"subject": "ajeArrive:head",
+"subject": "ajeArrive:body",
 "framing": "MS",
 "angle": "eye",
 "action": "ajeArrive"
@@ -4581,7 +4581,7 @@
 "end": 564.64,
 "row": 94,
 "set": "thaw:|engr",
-"subject": "ashEmpty:head",
+"subject": "ashEmpty:body",
 "framing": "MS",
 "angle": "eye",
 "action": "ashEmpty"
@@ -4614,7 +4614,7 @@
 "end": 570.72,
 "row": 95,
 "set": "aul:|engr",
-"subject": "aldarMount:head",
+"subject": "aldarMount:body",
 "framing": "MS",
 "angle": "eye",
 "action": "aldarMount"
@@ -4636,7 +4636,7 @@
 "end": 573.68,
 "row": 96,
 "set": "thaw:",
-"subject": "sitter:head",
+"subject": "sitter:body",
 "framing": "FS",
 "angle": "eye",
 "action": "sitter"
@@ -4647,7 +4647,7 @@
 "end": 574.465,
 "row": 96,
 "set": "bliz:dark",
-"subject": "sitter:head",
+"subject": "sitter:body",
 "framing": "MS",
 "angle": "eye",
 "action": "sitter"
@@ -4680,8 +4680,8 @@
 "end": 577.02,
 "row": 96,
 "set": "thaw:|high",
-"subject": "sitter:head",
-"framing": "MWS",
+"subject": "sitter:body",
+"framing": "EWS",
 "angle": "high",
 "action": "sitter"
 },
@@ -4691,8 +4691,8 @@
 "end": 577.68,
 "row": 96,
 "set": "bliz:dark|high",
-"subject": "sitter:head",
-"framing": "MCU",
+"subject": "sitter:body",
+"framing": "MWS",
 "angle": "high",
 "action": "sitter"
 },
@@ -4900,7 +4900,7 @@
 "end": 593.3,
 "row": 98,
 "set": "bliz:dark",
-"subject": "nextWinter:head",
+"subject": "nextWinter:body",
 "framing": "MS",
 "angle": "eye",
 "action": "nextWinter"
@@ -4923,7 +4923,7 @@
 "row": 98,
 "set": "bliz:skulls|high",
 "subject": "nextWinter:body",
-"framing": "EWS",
+"framing": "WS",
 "angle": "high",
 "action": "nextWinter"
 },
@@ -4945,7 +4945,7 @@
 "row": 98,
 "set": "bliz:moon|high",
 "subject": "nextWinter:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "high",
 "action": "nextWinter"
 },
@@ -4955,8 +4955,8 @@
 "end": 597.46,
 "row": 98,
 "set": "bliz:dark|high",
-"subject": "nextWinter:head",
-"framing": "MCU",
+"subject": "nextWinter:body",
+"framing": "MWS",
 "angle": "high",
 "action": "nextWinter"
 },
@@ -4967,7 +4967,7 @@
 "row": 98,
 "set": "bliz:whiteout|dutch",
 "subject": "nextWinter:body",
-"framing": "MWS",
+"framing": "EWS",
 "angle": "dutch",
 "action": "nextWinter"
 },

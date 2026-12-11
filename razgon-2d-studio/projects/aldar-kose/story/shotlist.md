@@ -15,7 +15,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s008 | 0:05.90–0:06.68 | 2 | sitter · bliz/kurgan | FS · eye · crane | cut | — | амбиент | бір адам отыр екен. | planned |
 | s009 | 0:06.68–0:07.47 | 2 | тон тесіктері (макро) · sky | INS · eye · push | cut | — | амбиент |  | planned |
 | s010 | 0:07.47–0:08.26 | 2 | sitter · bliz/tree | MS · eye · creep | cut | — | амбиент |  | planned |
-| s011 | 0:08.26–0:09.04 | 2 | sitter · bliz/whiteout | EWS · high · creep | cut | — | амбиент |  | planned |
+| s011 | 0:08.26–0:09.04 | 2 | sitter · bliz/whiteout | WS · high · creep | cut | — | амбиент |  | planned |
 | s012 | 0:09.04–0:09.82 | 3 | aldar бет · bliz | ECU · eye · push | cut | — | амбиент | Күліп | planned |
 | s013 | 0:09.82–0:10.63 | 3 | aldar бет · bliz | CU · eye · push | cut | — | амбиент | Күліп отыр. | planned |
 | s014 | 0:10.63–0:11.44 | 3 | тон тесіктері (макро) · frostface | INS · eye · push | cut | — | амбиент |  | planned |
@@ -28,7 +28,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s021 | 0:16.26–0:16.76 | 4 | emptyRoad · bliz/lake | EWS · eye · panL | cut | — | амбиент | түлкі ішігі... | planned |
 | s022 | 0:16.76–0:17.52 | 4 | тон тесіктері (макро) · face | INS · eye · push | cut | — | амбиент | ішігі... жоқ. | planned |
 | s023 | 0:17.52–0:18.27 | 4 | тон тесіктері (макро) · sky | INS · eye · tiltD | cut | — | амбиент | Аты | planned |
-| s024 | 0:18.27–0:18.86 | 4 | sitter · bliz/moon | CU · eye · push | cut | — | амбиент | Аты да | planned |
+| s024 | 0:18.27–0:18.86 | 4 | sitter · bliz/moon | MS · eye · push | cut | — | амбиент | Аты да | planned |
 | s025 | 0:18.86–0:19.70 | 4 | тон тесіктері (макро) · frost | INS · eye · crane | cut | — | амбиент | да жоқ. | planned |
 | s026 | 0:19.70–0:20.54 | 4 | тон тесіктері (макро) · eye | INS · eye · creep | smash | — | red hit @19.95 |  | planned |
 | s027 | 0:20.54–0:21.32 | 5 | aldarFar · bliz/dark | EWS · eye · creep | cut | — | амбиент | Аязды | planned |
@@ -39,7 +39,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s032 | 0:23.90–0:24.71 | 5 | жазу картасы | INS · eye · push | cut | ТОҚТАМА | амбиент | жолаушыға тоқтама. | planned |
 | s033 | 0:24.71–0:25.52 | 5 | скример · claws | INS · eye · push | smash | — | stinger+sub @24.71, red hit @24.71 | тоқтама. | planned |
 | s034 | 0:25.52–0:26.33 | 5 | aldarFar · bliz/dark | MS · high · tiltU | cut | — | амбиент |  | planned |
-| s035 | 0:26.33–0:27.14 | 5 | aldarWalk · bliz/moon | MWS · high · crane | cut | — | амбиент |  | planned |
+| s035 | 0:26.33–0:27.14 | 5 | aldarWalk · bliz/moon | EWS · high · crane | cut | — | амбиент |  | planned |
 | s036 | 0:27.14–0:27.95 | 5 | aldar бет · bliz | MCU · eye · creep | cut | — | амбиент |  | planned |
 | s037 | 0:27.95–0:28.76 | 5 | тон тесіктері (макро) · mix | INS · eye · creep | cut | — | амбиент |  | planned |
 | s038 | 0:28.76–0:29.61 | 6 | aldarWalk · bliz/skulls | WS · eye · panL | cut | — | амбиент | Әсіресе | planned |
@@ -53,7 +53,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s046 | 0:35.79–0:36.30 | 7 | тон тесіктері (макро) · eye | INS · eye · pushHard | page | — | амбиент | Ал | planned |
 | s047 | 0:36.30–0:37.08 | 7 | скример · coatOpen | INS · eye · push | smash | — | stinger+sub @36.30 | Ал тонды бұрын | planned |
 | s048 | 0:37.08–0:37.96 | 7 | тон тесіктері (макро) · face | INS · eye · push | cut | — | амбиент | бұрын кім кигенін... | planned |
-| s049 | 0:37.96–0:38.66 | 7 | aldarArms · void/red · ГРАВЮРА | MWS · high · orbitL | page | — | амбиент | кигенін... соңында | planned |
+| s049 | 0:37.96–0:38.66 | 7 | aldarArms · void/red · ГРАВЮРА | EWS · high · orbitL | page | — | амбиент | кигенін... соңында | planned |
 | s050 | 0:38.66–0:39.45 | 7 | crowdLaugh · feast · ГРАВЮРА | FS · high · creep | cut | — | амбиент | соңында айтамын. | planned |
 | s051 | 0:39.45–0:40.23 | 7 | той деталі · laughFaces · ГРАВЮРА | INS · high · orbitL | cut | — | амбиент |  | planned |
 | s052 | 0:40.23–0:41.02 | 7 | тон тесіктері (макро) · eye | INS · eye · push | page | — | амбиент |  | planned |
@@ -70,10 +70,10 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s063 | 0:48.22–0:49.06 | 9 | sary бет · feast | CU · eye · push | cut | — | амбиент | ішікті | planned |
 | s064 | 0:49.06–0:49.64 | 9 | той деталі · furPole | INS · eye · panL | cut | — | амбиент | ішікті қырық | planned |
 | s065 | 0:49.64–0:50.22 | 9 | feastFur · feast | MWS · low · orbitR | cut | — | амбиент | қырық түлкінің | planned |
-| s066 | 0:50.22–0:51.05 | 9 | feastFur · feast | MCU · high · creep | cut | — | амбиент | түлкінің терісінен тіктірдім. | planned |
+| s066 | 0:50.22–0:51.05 | 9 | feastFur · feast | MWS · high · creep | cut | — | амбиент | түлкінің терісінен тіктірдім. | planned |
 | s067 | 0:51.05–0:52.02 | 9 | sary бет · feast | ECU · eye · creep | cut | — | амбиент | тіктірдім. Бұған | planned |
 | s068 | 0:52.02–0:53.04 | 9 | той деталі · furPole | INS · high · orbitR | cut | — | амбиент | Бұған аяз | planned |
-| s069 | 0:53.04–0:53.54 | 9 | feastFur · feast | EWS · high · handheld | cut | — | амбиент | өтпейді! | planned |
+| s069 | 0:53.04–0:53.54 | 9 | feastFur · feast | WS · high · handheld | cut | — | амбиент | өтпейді! | planned |
 | s070 | 0:53.54–0:54.26 | 10 | той деталі · laughFaces | INS · eye · push | cut | — | амбиент | өтпейді! Жұрт | planned |
 | s071 | 0:54.26–0:55.00 | 10 | той деталі · eyesGlint | INS · eye · panR | cut | — | амбиент | Жұрт күлді. Тек | planned |
 | s072 | 0:55.00–0:55.62 | 10 | той деталі · ajeCorner | INS · eye · push | cut | — | амбиент | Тек | planned |
@@ -84,19 +84,19 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s077 | 0:58.54–0:59.30 | 11 | wife бет · home · ГРАВЮРА | CU · eye · push | cut | — | амбиент | Түнде жолға шықпа. | planned |
 | s078 | 0:59.30–1:00.00 | 11 | emptyRoad · bliz/dark · ГРАВЮРА | EWS · eye · tiltD | cut | — | амбиент | Боран | planned |
 | s079 | 1:00.00–1:00.70 | 11 | wife бет · home · ГРАВЮРА | MCU · eye · push | cut | — | амбиент | Боран көтеріледі. | planned |
-| s080 | 1:00.70–1:01.70 | 11 | wifeDoor · home · ГРАВЮРА | MWS · high · creep | cut | — | амбиент | көтеріледі. Біреу атыңды | planned |
+| s080 | 1:00.70–1:01.70 | 11 | wifeDoor · home · ГРАВЮРА | EWS · high · creep | cut | — | амбиент | көтеріледі. Біреу атыңды | planned |
 | s081 | 1:01.70–1:02.64 | 11 | wife бет · home · ГРАВЮРА | ECU · eye · creep | cut | — | амбиент | атыңды атаса жауап берме. | planned |
 | s082 | 1:02.64–1:03.46 | 12 | feastFur · feast | MWS · eye · pull | page | — | амбиент | Сарыбай | planned |
 | s083 | 1:03.46–1:04.04 | 12 | той деталі · kese | INS · eye · crash | whip | — | амбиент | Сарыбай әйелінің | planned |
 | s084 | 1:04.04–1:04.84 | 12 | feastFur · feast | FS · eye · panL | cut | — | амбиент | әйелінің сөзін тойдың | planned |
-| s085 | 1:04.84–1:05.40 | 12 | feastFur · feast | EWS · high · orbitL | cut | — | амбиент | тойдың шуымен | planned |
+| s085 | 1:04.84–1:05.40 | 12 | feastFur · feast | FS · dutch · tiltU | cut | — | амбиент | тойдың шуымен | planned |
 | s086 | 1:05.40–1:06.26 | 12 | той деталі · kese | INS · high · push | cut | — | амбиент | шуымен бірге ұмытты. | planned |
 | s087 | 1:06.26–1:08.10 | 13 | ajeGrab · feast | MWS · eye · push | cut | — | амбиент | Балам... жолда | planned |
 | s088 | 1:08.10–1:10.46 | 13 | қол (инсерт) · grabSleeve | INS · eye · push | cut | — | амбиент | көсе кездессе, онымен | planned |
 | s089 | 1:10.46–1:12.24 | 13 | aje бет · feast | ECU · eye · push | cut | — | амбиент | онымен саудаласпа. | planned |
 | s090 | 1:12.24–1:13.58 | 13 | ajeGrab · feast | MS · eye · creep | cut | — | амбиент | Сақалы жоқтың жасы | planned |
 | s091 | 1:13.58–1:15.42 | 13 | aje бет · feast | CU · eye · push | cut | — | амбиент | жасы жоқ. | planned |
-| s092 | 1:15.42–1:16.42 | 13 | ajeGrab · feast | EWS · high · creep | cut | — | амбиент |  | planned |
+| s092 | 1:15.42–1:16.42 | 13 | ajeGrab · feast | WS · high · creep | cut | — | амбиент |  | planned |
 | s093 | 1:16.42–1:18.18 | 14 | sary бет · feast | MCU · eye · push | cut | — | амбиент | Көседен мен қорықпаймын, әже. | planned |
 | s094 | 1:18.18–1:19.72 | 14 | қол (инсерт) · sleevePull | INS · eye · push | cut | — | амбиент | Менде | planned |
 | s095 | 1:19.72–1:21.58 | 14 | saryMount · aul | WS · eye · panR | cut | — | амбиент | ішік бар. | planned |
@@ -104,15 +104,15 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s097 | 1:23.43–1:25.29 | 14 | sary бет · feast | ECUm · eye · creep | cut | — | амбиент |  | planned |
 | s098 | 1:25.29–1:27.12 | 15 | saryRide · aul · ПЕТРОГЛИФ | EWS · eye · pull | ember | — | амбиент | Ол түн ортасында жолға | planned |
 | s099 | 1:27.12–1:29.16 | 15 | saryRide · bliz/aul · ПЕТРОГЛИФ | WS · eye · panR | cut | — | амбиент | жолға шықты. Жалғыз. | planned |
-| s100 | 1:29.16–1:30.80 | 16 | dogRun · aul | WS · eye · panR | cut | — | амбиент | Ауылдың соңғы итері | planned |
-| s101 | 1:30.80–1:32.41 | 16 | dogRun · yurtExt | MS · eye · push | cut | — | амбиент | итері соңынан үріп шықты... | planned |
+| s100 | 1:29.16–1:30.80 | 16 | dogRun · bliz/aul | WS · eye · panR | cut | — | амбиент | Ауылдың соңғы итері | planned |
+| s101 | 1:30.80–1:32.41 | 16 | dogRun · bliz/aul | FS · eye · push | cut | — | амбиент | итері соңынан үріп шықты... | planned |
 | s102 | 1:32.41–1:34.01 | 16 | saryRide · aul | MWS · low · handheld | cut | — | амбиент |  | planned |
-| s103 | 1:34.01–1:35.91 | 17 | dogRun · aul | MS · eye · crash | whip | — | амбиент | ...сосын кенет тоқтады. | planned |
+| s103 | 1:34.01–1:35.91 | 17 | dogRun · bliz/aul | EWS · high · creep | cut | — | амбиент | ...сосын кенет тоқтады. | planned |
 | s104 | 1:35.91–1:38.26 | 18 | бесік | INS · eye · push | cut | — | амбиент | Бір | planned |
 | s105 | 1:38.26–1:39.88 | 18 | wifeWait · home | WS · eye · push | cut | — | амбиент | үйде бесіктегі сәби | planned |
 | s106 | 1:39.88–1:42.01 | 18 | бесік | INS · eye · crash | whip | — | амбиент | сәби шырқырап жылап қоя берді. | planned |
 | s107 | 1:42.01–1:43.60 | 19 | saryRide · bliz/whiteout · ПЕТРОГЛИФ | EWS · eye · creep | ember | — | амбиент | Ит пен сәби оны көрді. | planned |
-| s108 | 1:43.60–1:45.26 | 19 | dogRun · aul · ПЕТРОГЛИФ | FS · eye · pull | cut | — | амбиент | Сарыбай көрмеді. | planned |
+| s108 | 1:43.60–1:45.26 | 19 | dogRun · bliz/kurgan · ПЕТРОГЛИФ | WS · eye · pull | cut | — | амбиент | Сарыбай көрмеді. | planned |
 | s109 | 1:45.26–1:46.63 | 19 | saryRide · bliz/whiteout · ПЕТРОГЛИФ | FS · high · pull | cut | — | амбиент | Әзірге. | planned |
 | s110 | 1:46.63–1:48.00 | 19 | saryRide · bliz/kurgan · ПЕТРОГЛИФ | WS · eye · push | cut | — | амбиент |  | planned |
 | s111 | 1:48.00–1:49.86 | 20 | saryRide · bliz/whiteout · ПЕТРОГЛИФ | WS · eye · shake | whip | — | амбиент | Боран бір сәтте көтерілді. | planned |
@@ -158,7 +158,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s151 | 3:00.28–3:02.40 | 33 | sary бет · bliz · ГРАВЮРА | MCU · eye · push | cut | — | амбиент | беріп қойған. | planned |
 | s152 | 3:02.40–3:04.29 | 34 | duoRide · bliz/kurgan | MWS · eye · push | fade | — | амбиент | Сен... кімсің? | planned |
 | s153 | 3:04.29–3:06.17 | 34 | sary бет · bliz | MCU · eye · push | cut | — | амбиент |  | planned |
-| s154 | 3:06.17–3:08.06 | 34 | duoRide · bliz/kurgan | EWS · high · creep | cut | — | амбиент |  | planned |
+| s154 | 3:06.17–3:08.06 | 34 | duoRide · bliz/kurgan | WS · high · creep | cut | — | амбиент |  | planned |
 | s155 | 3:08.06–3:09.76 | 35 | aldar бет · bliz | ECUm · eye · creep | cut | — | амбиент | Мені бәрі біледі, | planned |
 | s156 | 3:09.76–3:11.12 | 35 | duoRide · bliz/lake | MS · eye · orbitL | cut | — | амбиент | біледі, аға. Алдар | planned |
 | s157 | 3:11.12–3:12.38 | 35 | aldar бет · bliz | ECU · eye · creep | cut | — | амбиент | Алдар деңіз. Көсе | planned |
@@ -179,7 +179,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s172 | 3:36.20–3:37.44 | 38 | aldarArms · bliz/moon | MWS · low · orbitL | cut | — | амбиент | Ғажайып тон! | planned |
 | s173 | 3:37.44–3:39.32 | 38 | aldar бет · bliz | MCU · eye · crane | cut | — | амбиент | Жел бір тесігінен кіреді | planned |
 | s174 | 3:39.32–3:41.04 | 38 | aldarArms · bliz/kurgan | WS · eye · pull | cut | — | амбиент | кіреді де, екінші тесігінен шығып кетеді. | planned |
-| s175 | 3:41.04–3:42.56 | 38 | aldarArms · bliz/whiteout | MWS · high · creep | cut | — | амбиент | кетеді. Ішінде ештеңе тұрмайды. | planned |
+| s175 | 3:41.04–3:42.56 | 38 | aldarArms · bliz/whiteout | EWS · high · creep | cut | — | амбиент | кетеді. Ішінде ештеңе тұрмайды. | planned |
 | s176 | 3:42.56–3:44.24 | 39 | sary бет · bliz · ГРАВЮРА | MCU · eye · creep | page | — | амбиент | Ертегіде бай бұған | planned |
 | s177 | 3:44.24–3:46.00 | 39 | той деталі · furPole · ПЕТРОГЛИФ | INS · eye · push | page | — | амбиент | бұған сенеді. Біз күлеміз: | planned |
 | s178 | 3:46.00–3:47.88 | 39 | crowdLaugh · feast · ПЕТРОГЛИФ | WS · eye · pull | cut | — | амбиент | күлеміз: қандай ақымақ! | planned |
@@ -229,7 +229,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s222 | 5:01.81–5:03.63 | 51 | aldarStop · bliz/kurgan | WS · eye · push | cut | — | амбиент | Тек тоқтады. | planned |
 | s223 | 5:03.63–5:05.64 | 51 | aldar бет · bliz | MCU · eye · creep | cut | — | амбиент | Ол бұл | planned |
 | s224 | 5:05.64–5:06.72 | 51 | aldarStop · bliz/moon | MWS · low · orbitL | cut | — | амбиент | сөзді күтіп тұрған | planned |
-| s225 | 5:06.72–5:09.08 | 51 | aldarStop · bliz/whiteout | MCU · high · tiltU | cut | — | амбиент | тұрған еді. | planned |
+| s225 | 5:06.72–5:09.08 | 51 | aldarStop · bliz/whiteout | MWS · high · tiltU | cut | — | амбиент | тұрған еді. | planned |
 | s226 | 5:09.08–5:11.50 | 52 | sary бет · bliz | MCU · eye · push | cut | — | амбиент | Тоныңды сат. Маған | planned |
 | s227 | 5:11.50–5:13.12 | 52 | standoff · bliz/kurgan | WS · eye · push | cut | — | амбиент | бер! | planned |
 | s228 | 5:13.12–5:15.47 | 53 | aldarTurn · bliz/moon | MS · eye · creep | cut | — | амбиент | Сатпаймын, аға. | planned |
@@ -243,7 +243,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s236 | 5:27.06–5:28.98 | 56 | sary бет · bliz | ECUm · eye · creep | cut | — | амбиент | бармайды. Атымды да ал! Ақбозды ал! | planned |
 | s237 | 5:28.98–5:30.91 | 56 | horseStop · bliz/drifts | FS · eye · pushHard | cut | — | амбиент | ал! Тек тоныңды бер! | planned |
 | s238 | 5:30.91–5:32.85 | 56 | sary бет · bliz | CU · eye · crane | cut | — | амбиент |  | planned |
-| s239 | 5:32.85–5:34.78 | 56 | horseStop · bliz/drifts | MWS · high · push | cut | — | амбиент |  | planned |
+| s239 | 5:32.85–5:34.78 | 56 | horseStop · bliz/drifts | EWS · high · push | cut | — | амбиент |  | planned |
 | s240 | 5:34.78–5:36.70 | 57 | aldar бет · bliz · ГРАВЮРА | ECUm · eye · push | page | — | амбиент | Ертегіде дәл осылай | planned |
 | s241 | 5:36.70–5:38.54 | 57 | standoff · bliz/dark · ГРАВЮРА | WS · eye · crane | cut | — | амбиент | осылай болды. Бай ішігін де, | planned |
 | s242 | 5:38.54–5:40.20 | 57 | қол (инсерт) · grabSleeve · ГРАВЮРА | INS · eye · push | cut | — | амбиент | де, атын да өз қолымен | planned |
@@ -301,7 +301,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s294 | 7:02.66–7:03.52 | 68 | тон тесіктері (макро) · sky | INS · eye · push | cut | — | амбиент | Екінші тесігінен | planned |
 | s295 | 7:03.52–7:04.30 | 68 | saryAlone · void/white | MWS · eye · push | cut | — | амбиент | тесігінен шықты. | planned |
 | s296 | 7:04.30–7:04.98 | 68 | тон тесіктері (макро) · wind | INS · eye · push | cut | — | амбиент | Алдар | planned |
-| s297 | 7:04.98–7:05.70 | 68 | saryAlone · bliz/whiteout | MCU · high · panR | cut | — | амбиент | Алдар өтірік айтпаған | planned |
+| s297 | 7:04.98–7:05.70 | 68 | saryAlone · bliz/whiteout | MWS · high · panR | cut | — | амбиент | Алдар өтірік айтпаған | planned |
 | s298 | 7:05.70–7:06.62 | 68 | тон тесіктері (макро) · wind | INS · eye · crane | cut | — | амбиент | айтпаған екен. | planned |
 | s299 | 7:06.62–7:07.24 | 69 | sary бет · bliz | ECU · eye · push | cut | — | амбиент | Бірақ әр | planned |
 | s300 | 7:07.24–7:08.10 | 69 | тон тесіктері (макро) · face | INS · eye · crane | cut | — | амбиент | әр тесіктен шыққан | planned |
@@ -319,7 +319,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s312 | 7:16.50–7:17.35 | 71 | скример · eyes | INS · high · creep | smash | — | stinger+sub @436.50, red hit @436.50 | жоқ. Дауыс | planned |
 | s313 | 7:17.35–7:18.20 | 71 | тон тесіктері (макро) · face | INS · eye · push | cut | — | амбиент | Дауыс тонның | planned |
 | s314 | 7:18.20–7:19.00 | 71 | sary бет · bliz | MCU · eye · crane | cut | — | амбиент | тонның | planned |
-| s315 | 7:19.00–7:19.87 | 71 | saryAlone · bliz/dark | MWS · high · push | cut | — | амбиент | ішінде. | planned |
+| s315 | 7:19.00–7:19.87 | 71 | saryAlone · bliz/dark | EWS · high · push | cut | — | амбиент | ішінде. | planned |
 | s316 | 7:19.87–7:20.74 | 71 | emptyRoad · bliz/whiteout | FS · high · orbitR | cut | — | амбиент |  | planned |
 | s317 | 7:20.74–7:21.72 | 72 | тон тесіктері (макро) · face | INS · eye · push | cut | — | амбиент | Бір тесіктен | planned |
 | s318 | 7:21.72–7:22.40 | 72 | тон тесіктері (макро) · face | INS · eye · orbitR | cut | — | амбиент | тесіктен шал | planned |
@@ -343,7 +343,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s336 | 7:35.88–7:36.54 | 74 | sary бет · bliz | ECU · eye · handheld | cut | — | амбиент | Байлауы шешілмеді. | planned |
 | s337 | 7:36.54–7:37.48 | 74 | saryTear · bliz/ravine | MS · eye · push | cut | — | амбиент | шешілмеді. Ине | planned |
 | s338 | 7:37.48–7:38.36 | 74 | қол (инсерт) · tiesFrozen | INS · eye · crash | whip | — | амбиент | мен жіп мұздай | planned |
-| s339 | 7:38.36–7:39.24 | 74 | saryTear · bliz/whiteout | EWS · high · panR | cut | — | амбиент | мұздай қатып қалған. | planned |
+| s339 | 7:38.36–7:39.24 | 74 | saryTear · bliz/whiteout | WS · high · panR | cut | — | амбиент | мұздай қатып қалған. | planned |
 | s340 | 7:39.24–7:40.02 | 75 | қол (инсерт) · fingersNumb | INS · eye · push | cut | — | амбиент | қалған. Саусақтары | planned |
 | s341 | 7:40.02–7:40.81 | 75 | қол (инсерт) · fingersNumb | INS · eye · pull | cut | — | амбиент | Саусақтары тыңдамады. | planned |
 | s342 | 7:40.81–7:41.59 | 75 | қол (инсерт) · coatHand | INS · eye · push | cut | — | амбиент | тыңдамады. Тон | planned |
@@ -363,7 +363,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s356 | 8:00.70–8:01.58 | 79 | saryKneel · bliz/whiteout | FS · eye · crash | whip | — | амбиент | барады. Сарыбай | planned |
 | s357 | 8:01.58–8:02.30 | 79 | saryKneel · bliz/dark | WS · high · crane | cut | — | амбиент | Сарыбай | planned |
 | s358 | 8:02.30–8:03.08 | 79 | sary бет · bliz | ECUm · eye · orbitR | cut | — | амбиент | тізерлеп отыра | planned |
-| s359 | 8:03.08–8:03.74 | 79 | saryKneel · bliz/whiteout | MWS · high · push | cut | — | амбиент | отыра кетті. | planned |
+| s359 | 8:03.08–8:03.74 | 79 | saryKneel · bliz/whiteout | EWS · high · push | cut | — | амбиент | отыра кетті. | planned |
 | s360 | 8:03.74–8:04.24 | 79 | saryKneel · bliz/dark | FS · high · push | cut | — | амбиент | кетті. | planned |
 | s361 | 8:04.24–8:05.12 | 80 | sary бет · bliz | ECUm · eye · pull | cut | — | амбиент | Сосын... | planned |
 | s362 | 8:05.12–8:05.99 | 80 | saryKneel · bliz/moon | MS · eye · creep | cut | — | амбиент | Сосын... | planned |
@@ -380,13 +380,13 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s373 | 8:14.90–8:15.68 | 81 | скример · coatOpen | INS · dutch · crane | smash | — | stinger+sub @494.90, red hit @494.90 | жаңа бір | planned |
 | s374 | 8:15.68–8:16.49 | 81 | тон тесіктері (макро) · frost | INS · eye · tiltU | cut | — | амбиент | бір тесік ашылды. | planned |
 | s375 | 8:16.49–8:17.29 | 81 | тон тесіктері (макро) · newhole | INS · eye · crane | cut | — | амбиент | ашылды. | planned |
-| s376 | 8:17.29–8:18.10 | 81 | saryKneel · bliz/whiteout | MCU · high · creep | cut | — | амбиент |  | planned |
+| s376 | 8:17.29–8:18.10 | 81 | saryKneel · bliz/whiteout | MWS · high · creep | cut | — | амбиент |  | planned |
 | s377 | 8:18.10–8:18.90 | 81 | тон тесіктері (макро) · newhole | INS · eye · push | smash | — | red hit @499.30 |  | planned |
 | s378 | 8:18.90–8:19.92 | 82 | saryKneel · bliz/whiteout · ПЕТРОГЛИФ | WS · eye · creep | ember | — | амбиент | Ән | planned |
 | s379 | 8:19.92–8:20.54 | 82 | saryKneel · bliz/whiteout · ПЕТРОГЛИФ | FS · eye · pull | cut | — | амбиент | тоқтады. | planned |
 | s380 | 8:20.54–8:21.38 | 82 | sitter · bliz/whiteout · ПЕТРОГЛИФ | EWS · eye · crane | cut | — | амбиент | тоқтады. Боран | planned |
 | s381 | 8:21.38–8:22.24 | 82 | saryKneel · bliz/whiteout · ПЕТРОГЛИФ | FS · high · tiltU | cut | — | амбиент | Боран тоқтамады. | planned |
-| s382 | 8:22.24–8:23.10 | 82 | saryKneel · bliz/whiteout · ПЕТРОГЛИФ | MWS · high · orbitL | cut | — | амбиент |  | planned |
+| s382 | 8:22.24–8:23.10 | 82 | saryKneel · bliz/whiteout · ПЕТРОГЛИФ | EWS · high · orbitL | cut | — | амбиент |  | planned |
 | s383 | 8:23.10–8:23.96 | 82 | sitter · bliz/whiteout · ПЕТРОГЛИФ | MS · high · push | cut | — | амбиент |  | planned |
 | s384 | 8:23.96–8:24.98 | 83 | wifeWait · home | FS · high · tiltU | fade | — | амбиент | Байбіше | planned |
 | s385 | 8:24.98–8:26.66 | 83 | wifeWait · home | MS · eye · push | cut | — | амбиент | Байбіше қыс бойы күтті. | planned |
@@ -395,7 +395,7 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s388 | 8:30.70–8:32.04 | 85 | emptyRoad · home | MS · eye · push | cut | — | амбиент | көкем ән салып тұр. | planned |
 | s389 | 8:32.04–8:33.54 | 86 | wifeHush · home | MS · eye · crash | whip | — | амбиент | тұр. Үндеме. Атыңды атаса | planned |
 | s390 | 8:33.54–8:35.07 | 86 | қол (инсерт) · hushMouth | INS · eye · push | cut | — | амбиент | атаса да үндеме. | planned |
-| s391 | 8:35.07–8:36.60 | 86 | wifeHush · home | MCU · high · push | cut | — | амбиент |  | planned |
+| s391 | 8:35.07–8:36.60 | 86 | wifeHush · home | MWS · high · push | cut | — | амбиент |  | planned |
 | s392 | 8:36.60–8:38.30 | 87 | із (жоғарыдан) · ring · ПЕТРОГЛИФ | INS · eye · crane | ember | — | амбиент | Таңертең киіз үйді айнала із | planned |
 | s393 | 8:38.30–8:39.88 | 87 | emptyRoad · yurtExt · ПЕТРОГЛИФ | WS · eye · crane | cut | — | амбиент | із жатты. Келген із | planned |
 | s394 | 8:39.88–8:41.61 | 87 | із (жоғарыдан) · ring · ПЕТРОГЛИФ | INS · eye · push | cut | — | амбиент | із жоқ. Кеткен | planned |
@@ -430,8 +430,8 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s423 | 9:33.68–9:34.47 | 96 | sitter · bliz/dark | MS · eye · push | cut | — | амбиент | Басында сұрадым: | planned |
 | s424 | 9:34.47–9:35.25 | 96 | тон тесіктері (макро) · frostface | INS · eye · creep | cut | — | амбиент |  | planned |
 | s425 | 9:35.25–9:36.28 | 96 | sitter · thaw · ПЕТРОГЛИФ | WS · eye · creep | ember | — | амбиент |  | planned |
-| s426 | 9:36.28–9:37.02 | 96 | sitter · thaw | MWS · high · push | cut | — | амбиент | тонды | planned |
-| s427 | 9:37.02–9:37.68 | 96 | sitter · bliz/dark | MCU · high · creep | cut | — | амбиент | тонды бұрын кім | planned |
+| s426 | 9:36.28–9:37.02 | 96 | sitter · thaw | EWS · high · push | cut | — | амбиент | тонды | planned |
+| s427 | 9:37.02–9:37.68 | 96 | sitter · bliz/dark | MWS · high · creep | cut | — | амбиент | тонды бұрын кім | planned |
 | s428 | 9:37.68–9:38.39 | 96 | тон тесіктері (макро) · frostface | INS · eye · crane | cut | — | амбиент | кім киген? | planned |
 | s429 | 9:38.39–9:39.20 | 97 | тон тесіктері (макро) · frostface | INS · eye · push | cut | — | амбиент | Оны киген | planned |
 | s430 | 9:39.20–9:40.20 | 97 | тон тесіктері (макро) · frostface | INS · eye · panL | cut | — | амбиент | киген әр адам бір | planned |
@@ -452,11 +452,11 @@ No two shots share subject + framing + set (checked by `story/plan.py`, which fa
 | s445 | 9:51.68–9:52.58 | 98 | nextWinter · bliz/moon | FS · eye · pushHard | cut | — | амбиент | тағы жаяу | planned |
 | s446 | 9:52.58–9:53.30 | 98 | nextWinter · bliz/dark | MS · eye · push | cut | — | амбиент | жаяу шықты. | planned |
 | s447 | 9:53.30–9:54.04 | 98 | nextWinter · bliz/whiteout | FS · high · creep | cut | — | амбиент | Үстінде | planned |
-| s448 | 9:54.04–9:54.86 | 98 | nextWinter · bliz/skulls | EWS · high · tiltU | cut | — | амбиент | Үстінде сол | planned |
+| s448 | 9:54.04–9:54.86 | 98 | nextWinter · bliz/skulls | WS · high · tiltU | cut | — | амбиент | Үстінде сол | planned |
 | s449 | 9:54.86–9:55.74 | 98 | тон тесіктері (макро) · wind | INS · eye · creep | cut | — | амбиент | тон. Тесігі | planned |
-| s450 | 9:55.74–9:56.56 | 98 | nextWinter · bliz/moon | MWS · high · push | cut | — | амбиент | Тесігі бір | planned |
-| s451 | 9:56.56–9:57.46 | 98 | nextWinter · bliz/dark | MCU · high · creep | cut | — | амбиент | бір көбейген. | planned |
-| s452 | 9:57.46–9:58.36 | 98 | nextWinter · bliz/whiteout | MWS · dutch · crane | cut | — | амбиент | көбейген. | planned |
+| s450 | 9:55.74–9:56.56 | 98 | nextWinter · bliz/moon | EWS · high · push | cut | — | амбиент | Тесігі бір | planned |
+| s451 | 9:56.56–9:57.46 | 98 | nextWinter · bliz/dark | MWS · high · creep | cut | — | амбиент | бір көбейген. | planned |
+| s452 | 9:57.46–9:58.36 | 98 | nextWinter · bliz/whiteout | EWS · dutch · crane | cut | — | амбиент | көбейген. | planned |
 | s453 | 9:58.36–9:59.20 | 99 | aldar бет · bliz | CU · eye · panR | cut | — | амбиент | Тоңып | planned |
 | s454 | 9:59.20–10:00.06 | 99 | aldar бет · bliz | ECUm · eye · handheld | smash | — | red hit @599.30 | Тоңып келесіз | planned |
 | s455 | 10:00.06–10:00.90 | 99 | скример · demon | INS · high · creep | smash | — | stinger+sub @600.06 | келесіз бе, | planned |

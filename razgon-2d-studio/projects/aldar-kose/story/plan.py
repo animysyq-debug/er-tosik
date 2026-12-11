@@ -9,7 +9,9 @@ T = json.load(open('story/timing.json')); WD = json.load(open('timeline/words.js
 ROWS = {r['n']: r for r in T['rows']}; PAUSES = T['pauses']; DUR = 628.441
 
 # ---------------- idea constructors ----------------
-def S(set_, act, fr='WS', move='push', sv=None, **k): return dict(tpl='scene', set=set_, sv=sv, act=act, fr=fr, move=move, **k)
+TIGHT = {'MCU': 'MS', 'CU': 'MS', 'ECU': 'MS'}
+def S(set_, act, fr='WS', move='push', sv=None, **k):  # figure scenes stop at MS: close-ups use the face template (QC: zoomed figure heads read as blobs)
+    k.pop('foc', None); return dict(tpl='scene', set=set_, sv=sv, act=act, fr=TIGHT.get(fr, fr), move=move, **k)
 def F(who, fr='CU', set_='bliz', **k): return dict(tpl='face', who=who, fr=fr, set=set_, **k)
 def HO(v, **k): return dict(tpl='holes', v=v, **k)
 def HA(v, **k): return dict(tpl='hands', v=v, **k)
@@ -54,10 +56,10 @@ I = {
  14: [F('sary', 'MCU', 'feast', yaw=-0.5, lit=0.8, smile=0.5, key='#FFB060', coat='fur'), HA('sleevePull', set='feast', key='#FFB060'), S('aul', 'saryMount', 'WS', 'panR'), S('aul', 'saryMount', 'MS', 'push', foc='horseHead')],
  # (row 14 → 15 gap holds the first "Ұзақ пауза" cut-out: the aul at night)
  15: [S('aul', 'saryRide', 'EWS', 'pull', speed=110), S(B, 'saryRide', 'WS', 'panR', sv='aul', speed=80), S('aul', 'saryRide', 'FS', 'orbitL', foc='head', look=-0.9)],
- 16: [S('aul', 'dogRun', 'WS', 'panR', f=1), S('yurtExt', 'dogRun', 'MS', 'push', foc='head', f=1), S('aul', 'saryRide', 'MWS', 'handheld', ang='low', speed=90, dx=300)],
- 17: [S('aul', 'dogRun', 'MS', 'crash', foc='head', stop=1, stopAt=0.1), S(B, 'dogRun', 'CU', 'pushHard', sv='aul', foc='head', stop=1, stopAt=0.0)],
+ 16: [S(B, 'dogRun', 'WS', 'panR', sv='aul', f=1), S(B, 'dogRun', 'FS', 'push', sv='aul', f=1, dx=-200), S('aul', 'saryRide', 'MWS', 'handheld', ang='low', speed=90, dx=300)],
+ 17: [S(B, 'dogRun', 'FS', 'push', sv='aul', stop=1, stopAt=0.1, dx=-100), S(B, 'dogRun', 'CU', 'pushHard', sv='aul', foc='head', stop=1, stopAt=0.0)],
  18: [CR(cry=1, mother=1), S('home', 'wifeWait', 'WS', 'push', so={'night': 1, 'fire': 0.5, 'cradle': True, 'cry': 1, 'doorWind': 1}), CR(cry=1, big=1, move='crash'), F('wife', 'CU', 'home', yaw=-0.8, lit=0.5, look=[-1, 0], fear=0.8, key='#FFB060')],
- 19: [S(B, 'saryRide', 'EWS', 'creep', sv='dark', speed=40), S('aul', 'dogRun', 'FS', 'pull', foc='body', stop=1, stopAt=0), S(B, 'saryRide', 'FS', 'pull', sv='moon', foc='body', f=-1, ang='high'), S(B, 'saryRide', 'WS', 'push', sv='kurgan', dx=-200)],
+ 19: [S(B, 'saryRide', 'EWS', 'creep', sv='dark', speed=40), S(B, 'dogRun', 'WS', 'pull', sv='kurgan', stop=1, stopAt=0), S(B, 'saryRide', 'FS', 'pull', sv='moon', foc='body', f=-1, ang='high'), S(B, 'saryRide', 'WS', 'push', sv='kurgan', dx=-200)],
  # ===== 3. THE BLIZZARD =====
  20: [S(B, 'saryRide', 'WS', 'shake', sv='whiteout', storm=2, headUp=-0.6, shake=12), S(B, 'saryRide', 'MS', 'handheld', sv='ravine', storm=1.8, foc='horseHead', headUp=-0.7), S(B, 'emptyRoad', 'EWS', 'tiltU', sv='dark', storm=2), S(B, 'saryRide', 'FS', 'crash', sv='drifts', storm=1.8, gait='walk')],
  21: [HA('reins', set=B, sv='whiteout'), F('sary', 'MCU', sv='whiteout', yaw=0.6, lit=0.5, frost=0.5, coat='fur', breath=1, fear=0.5), HA('mittStiff', set=B, sv='dark'), FD('furPole', move='pull', mode='engr')],
@@ -193,7 +195,7 @@ for k, n in enumerate(order):
     span[n] = [a, b]
 
 SV = ['moon', 'dark', 'kurgan', 'tree', 'skulls', 'lake', 'ravine', 'lantern', 'whiteout', 'drifts']
-FR_LADDER = ['WS', 'MS', 'FS', 'MCU', 'MWS', 'CU', 'EWS']
+FR_LADDER = ['WS', 'MS', 'FS', 'MWS', 'EWS']
 ANGS = ['low', 'high', 'dutch', 'eye', 'roll']
 MOVES = ['push', 'pull', 'panL', 'panR', 'creep', 'orbitL', 'orbitR', 'crane', 'tiltU', 'tiltD', 'handheld']
 def key(p):
@@ -212,7 +214,7 @@ def restage(p, n):
     q = dict(p); q['seed'] = (p.get('seed') or 1) * 7 + n * 13
     if q['tpl'] == 'scene':
         fr = FR_LADDER[(FR_LADDER.index(p['fr']) + n * 2) % len(FR_LADDER)] if p['fr'] in FR_LADDER else 'MS'; q['fr'] = fr
-        q['foc'] = 'head' if fr in ('MCU', 'CU') else p.get('foc', 'body'); q['ang'] = ANGS[n % len(ANGS)]
+        q['ang'] = ANGS[n % len(ANGS)]
     elif q['tpl'] == 'face':
         q['fr'] = ['CU', 'ECU', 'MCU', 'ECUm'][(['CU', 'ECU', 'MCU', 'ECUm'].index(p['fr']) + n) % 4]; q['yaw'] = -(p.get('yaw') or 0.3)
         if q['set'] == B and n >= 2: q['sv'] = SV[(SV.index(p.get('sv') or 'moon') + 1 + n // 4) % len(SV)]
@@ -275,6 +277,13 @@ for k, s in enumerate(shots):
     elif p.get('move') in ('whip', 'crash') or p.get('kick') is not None: s['in'] = {'type': 'whip', 'dur': 0.25, 'dir': 1 if k % 2 else -1}
     elif p['tpl'] == 'title': s['in'] = {'type': 'flash', 'dur': 0.3}
 
+# ---------------- QC feedback: lift the shadows of shots the luma check found too dark (build/luma.json) ----------------
+import os
+if os.path.exists('build/luma.json'):
+    LU = json.load(open('build/luma.json'))
+    for s_ in shots:
+        l = LU.get(s_['id'])
+        if l and l[0] < 26: s_['params']['lift'] = round(min(0.45, (26 - l[0]) / 26 * 0.7), 2)
 # ---------------- checks ----------------
 lens = [s['end'] - s['start'] for s in shots]
 cov = abs(shots[0]['start']) < 1e-6 and abs(shots[-1]['end'] - DUR) < 1e-3 and all(abs(shots[i]['end'] - shots[i + 1]['start']) < 1e-6 for i in range(len(shots) - 1))

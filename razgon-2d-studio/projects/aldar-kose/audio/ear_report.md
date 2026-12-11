@@ -80,3 +80,40 @@
 | wood_crack | wood_crack__356120.mp3 | z +3.4 strong, p vs distractors 1.00 | paper rustling (+4.1), walking through dry leaves (+3.5), a rubber stretch (+2.9) | |
 | wood_crack | wood_crack__493328.mp3 | z +5.4 strong, p vs distractors 1.00 | digging in soil (+4.0), a branch snapping (+3.0), footsteps on gravel (+3.0) | |
 | wood_crack | **wood_crack__493328.mp3** | | | chosen |
+
+## Synthesized sounds
+
+| Sound | Query | Match | Sounds most like |
+|---|---|---|---|
+| blizzard | a strong wind storm howling | z +3.0 plausible | a downlifter falling sweep (+2.8), bubbles underwater (+2.8), ambient synth pad music (+2.8) |
+| night_wind | wind blowing | z +0.8 no match | a downlifter falling sweep (+2.6), ambient synth pad music (+2.6), a warm analog synth pad (+2.3) |
+| kese_clink | glasses clinking | z +1.2 no match | a success chime (+3.0), a triangle hit (+2.8), a doorbell (+2.7) |
+| fabric_tear | fabric tearing | z +2.0 weak | a record scratch (+3.4), crisp hi-hats (+3.3), a snare roll (+3.2) |
+| ice_crackle | ice cracking | z +2.1 weak | crisp hi-hats (+3.9), a digital glitch (+3.1), an error buzz (+3.0) |
+| cloth_rustle | clothes rustling | z +1.4 no match | a snare roll (+3.8), cloth whipping through the air (+2.8), a fast whoosh (+2.8) |
+| snow_crunch | a footstep in snow | z +0.4 no match | a gunshot (+2.3), a punchy impact hit (+2.2), dominoes falling (+2.2) |
+| feast_walla | a crowd of people talking | z +2.9 plausible | a man shouting (+3.1), a man speaking (+3.0), a crowd talking (+2.6) |
+| crowd_laughter | people laughing | z +2.9 plausible | people laughing (+2.9), being underwater (+2.5), ambient synth pad music (+2.4) |
+| wet_hiss | a hissing sound | z +3.4 strong | a spray can hissing (+3.8), a downlifter falling sweep (+3.2), an uplifter sweep (+3.0) |
+| heartbeat | a heartbeat | z +2.7 plausible | a punchy kick drum pattern (+4.6), a kick drum (+4.3), a sub bass drop (+3.7) |
+| hit | a punchy impact hit | z +3.3 strong | a punchy kick drum pattern (+4.4), a kick drum (+4.2), a punchy impact hit (+3.3) |
+| whoosh | a whoosh | z +2.1 weak | an uplifter sweep (+3.1), a downlifter falling sweep (+3.1), a snare roll (+3.1) |
+| swish | a fast swish | z +2.0 no match | crisp hi-hats (+3.6), a spray can hissing (+3.2), a snare roll (+3.2) |
+
+## Sounds made with `earshot make` (used in the mix)
+
+| Sound | Query | Match | Sounds most like |
+|---|---|---|---|
+| snow_step | a footstep in snow | z +2.3 weak | a squishy wet squelch (+3.2), walking through dry leaves (+3.1), an apple falling on grass (+2.8) |
+| kese_clink | glasses clinking | z +2.7 plausible | ice cubes in a glass (+4.2), a glass ting (+4.2), a wine glass ring (+3.6) |
+| cloth_rustle | clothes rustling | z +0.3 no match | coins dropping (+3.4), dominoes falling (+3.3), ice cubes in a glass (+2.9) |
+| cloth_tear | fabric tearing | z +2.7 plausible | a rubber stretch (+2.8), a can opening (+2.6), a match being struck (+2.5) |
+| ice_crack | ice cracking | z +3.7 strong | a squishy wet squelch (+3.2), a camera shutter click (+3.0), a can opening (+2.8) |
+| crowd_laugh | people laughing | z +4.3 strong | people laughing (+4.3), children laughing (+3.9), cheerful ukulele music (+2.6) |
+| whoosh | a whoosh | z +2.3 weak | a gust of wind rushing past (+3.6), a reverse cymbal swell (+3.5), a fast whoosh (+3.3) |
+| swish | a fast swish | z +3.0 strong | a fast whoosh (+3.8), a reverse cymbal swell (+3.5), a spray can hissing (+3.3) |
+| heart | a heartbeat | z +4.1 strong | a heartbeat (+4.1), a person breathing (+3.4), a heavy thud (+2.7) |
+| teeth | teeth chattering | z +1.9 no match | a balloon squeak (+2.4), a body falling on the ground (+2.3), a bicycle bell (+2.3) |
+| gasp | a gasp | z +5.8 strong | a person coughing (+3.3), a punchy impact hit (+3.1), a vocal chop (+2.6) |
+| leather | leather creaking | z +1.0 no match | a box lid closing (+3.4), a spray can hissing (+2.9), a quick swipe (+2.8) |
+| wind | a strong wind storm howling | z +2.9 plausible | cloth whipping through the air (+4.0), cloth rustling (+3.3), a stick swung fast through the air (+3.2) |

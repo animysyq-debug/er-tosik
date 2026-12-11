@@ -72,6 +72,21 @@ def crunch(seed=5):  # one snowy footstep / knee
 def sizzle(d=2.0, seed=8):
     n = secs(d); t = t_axis(n); return stereo(hp(noise(n, seed, 'white'), 4000) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.7 * t)) * 0.5)
 
+# sounds made with `earshot make` from its catalogue (ear-checked: audio/ear_report.md) replace the synths that failed
+MD = os.path.join(HERE, 'made')
+def made(name, gain=0.7):
+    x = st(ld(os.path.join(MD, name + '.wav'), mono=False)); return x / (np.max(np.abs(x)) + 1e-9) * gain
+def clink(seed=1): return made('kese_clink')
+def tear(d=0.9, seed=2): return made('cloth_tear')
+def crackle_ice(d=1.4, seed=3): return made('ice_crack')
+def crunch(seed=5): return fade(real('footsteps_snow', 0.45, skip=1.0 + seed % 5), 0.005, 0.1)
+def laughs(d, seed=2):
+    x = made('crowd_laugh'); n = secs(d); out = np.zeros((n, 2), np.float32)
+    for k, off in enumerate((0.0, 0.9, 1.9)):
+        y = x[:max(0, n - secs(off))]; out[secs(off):secs(off) + len(y)] += y * (0.9 - 0.2 * k)
+    return out
+def heart(d):
+    return fitlen(made('heart', 0.9), secs(d))
 # ---------------- voice + FX ----------------
 vpath = os.path.join(P, cfg['voiceover']); V = CN(ld(vpath)); voice = st(V)
 def ff(filt, name):
@@ -113,13 +128,6 @@ def walla(d, seed=1, layers=9):
         a = r.uniform(45, 600); x = rs(V[secs(a):secs(a + d * 1.3 + 1)], r.uniform(0.8, 1.25))[:n]
         x = lp(hp(x, 250), 1500); pan = r.uniform(-0.8, 0.8); out[:len(x)] += st(x) * np.array([1 - max(0, pan), 1 + min(0, pan)], np.float32)
     return CN(reverb(out, 1.2, 0.35))[:n] * 0.5
-LAUGH_SRC = V[secs(184.0):secs(188.0)]
-def laughs(d, seed=2, layers=6):
-    r = np.random.default_rng(seed); n = secs(d); out = np.zeros((n, 2), np.float32)
-    for k in range(layers):
-        x = rs(LAUGH_SRC, r.uniform(0.75, 1.3)); off = secs(r.uniform(0, 0.4)); x = x[:n - off]; pan = r.uniform(-0.9, 0.9)
-        out[off:off + len(x)] += st(x) * np.array([1 - max(0, pan), 1 + min(0, pan)], np.float32) * r.uniform(0.5, 1)
-    return out * 0.7
 def murmur(d): return walla(d, int(d * 10) % 97)
 # ---------------- beds ----------------
 def shot_env(fn, fade_s=0.4):
@@ -208,14 +216,14 @@ for i, s in enumerate(SH):
     if tpl == 'title': h = t0 + p['hitAt']; silence(h - 0.5, h); ev(h, real('impact_boom'), -2, 'TITLE slam'); ev(h - 0.02, real('jumpscare_stinger', 1.0), -12, 'title stinger')
     tin = (s.get('in') or {}).get('type')
     if tin == 'page': ev(t0 - 0.08, real('paper_rustle', 1.2), -15, 'page turn')
-    if tin == 'ember': ev(t0 - 0.25, st(SFX.make('whoosh', dur=0.8)), -17, 'ember')
-    if tin == 'whip': ev(t0 - 0.1, st(SFX.make('swish', dur=0.35)), -16, 'whip')
+    if tin == 'ember': ev(t0 - 0.6, made('whoosh'), -18, 'ember')
+    if tin == 'whip': ev(t0 - 0.2, made('swish'), -16, 'whip')
     if tin in ('dip', 'dipWhite'): ev(t0 - 0.3, real('falling_wind', 1.2), -18, 'gust')
     if setof(s) == 'thaw' and i % 4 == 0: ev(t0 + 0.3, real('crow_caw', 2.0, skip=(i % 3) * 2.5), -20, 'crow')
 # cold open + heartbeats (synth heartbeat matches tempo; ear-checked separately)
 ev(0.05, real('breath_heavy', 1.6), -13, 'cold-open breath')
 for a, b, bpm in [(0.0, 3.2, 54), (19.3, 21.0, 60), (24.4, 27.0, 64), (171.8, 183.0, 76), (296.7, 300.7, 88), (429.0, 440.8, 96), (480.8, 499.0, 58), (598.4, 605.0, 70)]:
-    ev(a, st(SFX.make('heartbeat', dur=b - a, bpm=bpm)), -9, 'heartbeat')
+    ev(a, heart(b - a), -10, 'heartbeat')
 # [ТЫНЫШТЫҚ] = beds almost gone; and the end
 for pz in TM['pauses']:
     if pz['tag'] == 'ТЫНЫШТЫҚ': silence(pz['start'] + 0.05, pz['end'] - 0.05, 0.8, 0.12)
@@ -233,9 +241,3 @@ subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', pre, '-af', f"loudnorm=I=-1
 log.append(f'events {len(events)}, library sounds {len(used)}, scares {len(scare_times)}')
 json.dump({'used': sorted(used), 'events': events, 'scares': scare_times, 'title': TITLE_T, 'teaser': t_teaser}, open(os.path.join(B, 'mix_report.json'), 'w'), ensure_ascii=False, indent=0)
 print('\n'.join(log))
-# samples of every synthesized sound, for the ear check (audio/ear_synth.py)
-SD = os.path.join(B, 'synth'); os.makedirs(SD, exist_ok=True)
-for name, x in [('blizzard', blizzard(8, 3)), ('night_wind', lp(blizzard(8, 41), 1400)), ('kese_clink', clink(1)), ('fabric_tear', tear(0.9, 2)), ('ice_crackle', crackle_ice(1.4, 3)),
-                ('cloth_rustle', rustle(0.8, 4)), ('snow_crunch', crunch(5)), ('feast_walla', walla(6, 3)), ('crowd_laughter', laughs(4, 2)), ('wet_hiss', sizzle(2, 8)),
-                ('heartbeat', st(SFX.make('heartbeat', dur=4, bpm=70))), ('hit', st(SFX.make('hit'))), ('whoosh', st(SFX.make('whoosh', dur=0.8))), ('swish', st(SFX.make('swish', dur=0.35)))]:
-    write_wav(os.path.join(SD, name + '.wav'), x / (np.max(np.abs(x)) + 1e-9) * 0.7)

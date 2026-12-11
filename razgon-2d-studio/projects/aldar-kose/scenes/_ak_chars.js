@@ -282,7 +282,7 @@ export function figure(g, o) {
   const X = (px) => (o.x || 0) + f * px * U, Y = (py) => (o.y || 0) + py * U;
   if (K.claws && o.claws !== false) { clawHand(g, X(handF[0]), Y(handF[1]), 4 * U, f > 0 ? 1.4 : Math.PI - 1.4, { t, skin: '#9aa3a2' }); }
   const lit = o.lit ?? 0;
-  head(g, { who: o.headWho || K.headWho || (o.kind === 'saryRags' ? 'sary' : o.kind), x: X(headX), y: Y(headY), r: headR * U, yaw: o.yaw ?? f * 0.8, lit, key: o.key || rim, rim, mouth: o.mouth || 0, smile: o.smile, blink: o.blink, look: o.look, t, eyes: o.eyesMode, frost: o.frost, fear: o.fear, snowFace: o.snowFace, tilt: o.tilt, wind, neck: false, ldir: o.ldir });
+  if (!o.noHead) head(g, { who: o.headWho || K.headWho || (o.kind === 'saryRags' ? 'sary' : o.kind), x: X(headX), y: Y(headY), r: headR * U, yaw: o.yaw ?? f * 0.8, lit, key: o.key || rim, rim, mouth: o.mouth || 0, smile: o.smile, blink: o.blink, look: o.look, t, eyes: o.eyesMode, frost: o.frost, fear: o.fear, snowFace: o.snowFace, tilt: o.tilt, wind, neck: false, ldir: o.ldir });
   if (o.cold) breath(g, X(headX + headR * 1.2), Y(headY + headR * 0.5), t, { dir: f, s: U * 0.14, a: 0.75, seed: o.seed || 1 });
   return { head: [X(headX), Y(headY), headR * U], handF: [X(handF[0]), Y(handF[1])], handB: [X(handB[0]), Y(handB[1])], U };
 }

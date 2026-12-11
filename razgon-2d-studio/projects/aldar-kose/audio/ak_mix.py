@@ -163,9 +163,10 @@ e_sub = spans_env(TENSE, 0.35, 1.0); e_air = spans_env(TENSE, 0.0, 1.0)
 
 # ---------------- events ----------------
 FX = np.zeros((N, 2), np.float32)
-def ev(t0, x, gain, name):
+HIT = np.zeros((N, 2), np.float32)
+def ev(t0, x, gain, name, hard=False):
     if x is None or t0 < 0: return
-    place(FX, x, secs(t0), db(gain)); events.append((round(t0, 2), name))
+    place(HIT if hard else FX, x, secs(t0), db(gain)); events.append((round(t0, 2), name))
 SIL = np.ones(N, np.float32)
 def silence(a, b, depth=1.0, f=0.06): global SIL; SIL = np.minimum(SIL, 1 - depth * mask(a, b, f))
 def loop(cue, d, skip=0.0):
@@ -209,11 +210,11 @@ for i, s in enumerate(SH):
     if tpl == 'scare':
         hit = t0 + p.get('hitAt', 0.05); scare_times.append(hit)
         ev(hit - 2.3, real('riser_dark', 2.2), -13, 'riser'); silence(hit - 0.55, hit - 0.06, f=0.03)
-        ev(hit, real('impact_boom'), 0, 'impact'); ev(hit, st(SFX.make('hit')), 0, 'hit transient'); ev(hit, real('jumpscare_stinger', 1.4), -4, 'stinger')
+        ev(hit, real('impact_boom'), 0, 'impact', True); ev(hit, st(SFX.make('hit')), 0, 'hit transient', True); ev(hit, real('jumpscare_stinger', 1.4), -4, 'stinger', True)
         if p['v'] in ('demon', 'coatOpen'): ev(hit + 0.1, real('growl_low', 1.8), -10, 'growl')
     if p.get('red') and tpl != 'scare': ev(t0 + p.get('redAt', 0), st(SFX.make('hit')), -9, 'red hit')
     if tpl == 'card': ev(t0 + 0.12, st(SFX.make('hit')), -8, 'card hit'); ev(t0, real('falling_wind', 0.9), -14, 'whoosh')
-    if tpl == 'title': h = t0 + p['hitAt']; silence(h - 0.6, h - 0.06, f=0.03); ev(h, real('impact_boom'), 1, 'TITLE slam'); ev(h, st(SFX.make('hit')), 2, 'title transient'); ev(h - 0.02, real('jumpscare_stinger', 1.0), -12, 'title stinger')
+    if tpl == 'title': h = t0 + p['hitAt']; silence(h - 0.6, h - 0.06, f=0.03); ev(h, real('impact_boom'), 1, 'TITLE slam', True); ev(h, st(SFX.make('hit')), 2, 'title transient', True); ev(h - 0.02, real('jumpscare_stinger', 1.0), -12, 'title stinger')
     tin = (s.get('in') or {}).get('type')
     if tin == 'page': ev(t0 - 0.08, real('paper_rustle', 1.2), -15, 'page turn')
     if tin == 'ember': ev(t0 - 0.6, made('whoosh'), -18, 'ember')
@@ -232,7 +233,7 @@ hop = secs(0.01); fr = np.sqrt(np.add.reduceat(V ** 2, np.arange(0, N, hop)) / h
 duck = fitlen(np.repeat(np.convolve(lv, np.ones(25) / 25, mode='same'), hop), N).astype(np.float32)
 beds = STORM * e_storm[:, None] + WIND * e_wind[:, None] + FIRE * e_fire[:, None] + MUR * e_mur[:, None]
 amb = (beds + SUB * e_sub[:, None] + AIR * e_air[:, None]) * (1 - 0.5 * duck)[:, None] * SIL[:, None]
-mix = voice * (0.55 + 0.45 * SIL)[:, None] + amb + FX * ((1 - 0.3 * duck) * SIL)[:, None]
+mix = voice * (0.55 + 0.45 * SIL)[:, None] + amb + FX * ((1 - 0.3 * duck) * SIL)[:, None] + HIT
 mix = np.tanh(mix * 0.9) / 0.9
 pre = os.path.join(B, 'mix_pre.wav'); write_wav(pre, mix[:secs(DUR)])
 r = subprocess.run(['ffmpeg', '-hide_banner', '-i', pre, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True)

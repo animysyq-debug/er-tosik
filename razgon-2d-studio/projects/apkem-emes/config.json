@@ -1,0 +1,15 @@
+{
+ "title": "ӘПКЕМ ЕМЕС",
+ "aspect": "16:9",
+ "resolution": "1080p",
+ "fps": 24,
+ "style": "zhumbaq",
+ "voiceover": "input/voiceover.wav",
+ "script": "input/script.txt",
+ "duration": 578.712,
+ "captions": false,
+ "bars": 0,
+ "fadeIn": 0,
+ "fadeOut": 1.0,
+ "loudness": -14
+}

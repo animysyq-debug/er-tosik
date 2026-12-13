@@ -1,0 +1,4388 @@
+{
+"duration": 578.712,
+"shots": [
+{
+"id": "s001",
+"row": 1,
+"start": 0.0,
+"end": 2.58,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "creep",
+"cast": [],
+"set": {
+"kind": "yard",
+"storm": 1.2,
+"lit": 0.5
+},
+"at": [
+700,
+900,
+500
+]
+}
+},
+{
+"id": "s002",
+"row": 1,
+"start": 2.58,
+"end": 6.2,
+"params": {
+"tpl": "ins",
+"what": "knock",
+"hits": [
+0.15,
+0.4,
+0.65,
+0.85
+]
+}
+},
+{
+"id": "s003",
+"row": 2,
+"start": 6.2,
+"end": 9.37,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "dauren",
+"x": 760,
+"pose": "lie",
+"poseAt": [
+0.35,
+"sit"
+],
+"f": 1,
+"fear": 0.6
+}
+],
+"set": {
+"night": 1,
+"fire": 0.25,
+"knock": 0.5,
+"cups": 0,
+"beds": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s004",
+"row": 2,
+"start": 9.37,
+"end": 12.01,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"fear": 0.4,
+"fearTo": 1,
+"turn": -0.35,
+"kx": -1,
+"bgx": 400,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+}
+}
+},
+{
+"id": "s005",
+"row": 2,
+"start": 12.01,
+"end": 14.12,
+"params": {
+"tpl": "ins",
+"what": "window"
+}
+},
+{
+"id": "s006",
+"row": 2,
+"start": 14.12,
+"end": 16.76,
+"params": {
+"tpl": "room",
+"fr": "FS",
+"move": "pushHard",
+"cast": [],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 1,
+"cups": 0
+},
+"at": [
+620,
+900,
+420
+]
+}
+},
+{
+"id": "s007",
+"row": 3,
+"start": 16.76,
+"end": 19.98,
+"params": {
+"tpl": "room",
+"fr": "FS",
+"move": "panL",
+"cast": [
+{
+"who": "dauren",
+"x": 900,
+"walk": [
+900,
+520,
+0,
+0.8
+],
+"run": 1,
+"f": -1,
+"fear": 0.8
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s008",
+"row": 3,
+"start": 19.98,
+"end": 23.52,
+"params": {
+"tpl": "ins",
+"what": "hook",
+"knock": 0.6,
+"reach": 0.75
+}
+},
+{
+"id": "s009",
+"row": 3,
+"start": 23.52,
+"end": 26.74,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"fear": 0.6,
+"fearTo": 1,
+"turn": -0.5,
+"kx": -1,
+"bgx": 420,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"move": "hold",
+"look": 0.6
+}
+},
+{
+"id": "s010",
+"row": 4,
+"start": 26.74,
+"end": 29.5,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "hold",
+"cast": [
+{
+"who": "dauren",
+"x": 520,
+"f": -1,
+"turnAt": 0.35,
+"fear": 0.9
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s011",
+"row": 4,
+"start": 29.5,
+"end": 33.37,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1520,
+"pose": "sit",
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.9,
+"knock": 0.5,
+"cups": 0,
+"fireOpen": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s012",
+"row": 4,
+"start": 33.37,
+"end": 36.13,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.3,
+"kx": 1,
+"bgx": 1500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0,
+"fireOpen": 1
+},
+"move": "push"
+}
+},
+{
+"id": "s013",
+"row": 4,
+"start": 36.13,
+"end": 38.9,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": -0.25,
+"kx": 1,
+"bgx": 1500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0,
+"fireOpen": 1
+},
+"move": "hold",
+"no": 1
+}
+},
+{
+"id": "s014",
+"row": 5,
+"start": 38.9,
+"end": 40.62,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": -0.15,
+"kx": 1,
+"bgx": 1500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0,
+"fireOpen": 1
+},
+"move": "crash",
+"spk": [
+"aigerim",
+38.9,
+39.52
+]
+}
+},
+{
+"id": "s015",
+"row": 6,
+"start": 40.62,
+"end": 43.13,
+"params": {
+"tpl": "out",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 960,
+"f": -1,
+"face": false,
+"wind": 1
+}
+],
+"set": {
+"kind": "doorOut",
+"gap": 0.1
+},
+"focus": 0
+}
+},
+{
+"id": "s016",
+"row": 6,
+"start": 43.13,
+"end": 45.39,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "pull",
+"cast": [
+{
+"who": "aigerim",
+"x": 1520,
+"pose": "sit",
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0,
+"fireOpen": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s017",
+"row": 6,
+"start": 45.39,
+"end": 48.4,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "pull",
+"cast": [
+{
+"who": "dauren",
+"x": 900,
+"f": -1,
+"turnAt": 0.5,
+"fear": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.8,
+"cups": 0,
+"fireOpen": 1
+},
+"at": [
+920,
+900,
+400
+]
+}
+},
+{
+"id": "s018",
+"row": "title",
+"start": 48.4,
+"end": 52.0,
+"params": {
+"tpl": "title",
+"hitAt": 0.7
+}
+},
+{
+"id": "s019",
+"row": 7,
+"start": 52.0,
+"end": 56.0,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "creep",
+"cast": [
+{
+"who": "daurenOld",
+"x": 900,
+"f": 1,
+"face": null
+}
+],
+"set": {
+"night": 1,
+"fire": 0.4,
+"bulb": 0.7,
+"cups": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s020",
+"row": 7,
+"start": 56.0,
+"end": 59.33,
+"params": {
+"tpl": "cu",
+"who": "daurenOld",
+"turn": 0.35,
+"kx": -1,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.4,
+"bulb": 0.7
+},
+"move": "push"
+}
+},
+{
+"id": "s021",
+"row": 7,
+"start": 59.33,
+"end": 62.66,
+"params": {
+"tpl": "card",
+"text": "ЖЕТІ КҮН БҰРЫН",
+"kind": "aul",
+"storm": 0.6
+}
+},
+{
+"id": "s022",
+"row": 8,
+"start": 62.66,
+"end": 66.54,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "crane",
+"cast": [],
+"set": {
+"kind": "aul",
+"storm": 0.3
+},
+"at": [
+960,
+900,
+400
+]
+}
+},
+{
+"id": "s023",
+"row": 8,
+"start": 66.54,
+"end": 70.77,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "father",
+"x": 1300,
+"f": -1
+},
+{
+"who": "mother",
+"x": 1080,
+"f": 1,
+"pose": "sit"
+},
+{
+"who": "aje",
+"x": 1180,
+"pose": "sit",
+"f": -1
+},
+{
+"who": "dauren",
+"x": 700,
+"f": 1,
+"walk": [
+620,
+760,
+0,
+0.6
+]
+}
+],
+"set": {
+"night": 1,
+"fire": 0.8,
+"cups": 5,
+"lamp": 1
+},
+"at": [
+1050,
+900,
+420
+]
+}
+},
+{
+"id": "s024",
+"row": 8,
+"start": 70.77,
+"end": 74.64,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 500,
+"walk": [
+420,
+800,
+0,
+0.7
+],
+"f": 1,
+"armF": [
+0.1,
+-0.4
+]
+}
+],
+"set": {
+"night": 1,
+"fire": 0.8,
+"cups": 5,
+"lamp": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s025",
+"row": 9,
+"start": 74.64,
+"end": 77.59,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "panL",
+"cast": [
+{
+"who": "father",
+"x": 1250,
+"f": -1,
+"armF": [
+-0.9,
+-0.5
+]
+},
+{
+"who": "aigerim",
+"x": 1000,
+"walk": [
+1000,
+340,
+0.2,
+1
+],
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 5,
+"lamp": 1,
+"win": 1.2
+},
+"focus": 0
+}
+},
+{
+"id": "s026",
+"row": 9,
+"start": 77.59,
+"end": 80.83,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "aigerim",
+"x": 700,
+"walk": [
+700,
+1380,
+0,
+1
+],
+"f": 1,
+"wind": 1
+}
+],
+"set": {
+"kind": "yard",
+"storm": 1,
+"barnOpen": 0.3
+},
+"focus": 0
+}
+},
+{
+"id": "s027",
+"row": 9,
+"start": 80.83,
+"end": 83.78,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "creep",
+"cast": [
+{
+"who": "aigerim",
+"x": 1420,
+"walk": [
+1420,
+1520,
+0,
+0.6
+],
+"f": 1,
+"face": false,
+"wind": 1
+}
+],
+"set": {
+"kind": "yard",
+"storm": 1.3,
+"barnOpen": 1
+},
+"thing": {
+"x": 1850,
+"h": 420,
+"k": 0.25
+},
+"at": [
+1100,
+900,
+500
+]
+}
+},
+{
+"id": "s028",
+"row": 9,
+"start": 83.78,
+"end": 86.73,
+"params": {
+"tpl": "ins",
+"what": "clock",
+"m0": 0,
+"m1": 10
+}
+},
+{
+"id": "s029",
+"row": 9,
+"start": 86.73,
+"end": 89.38,
+"params": {
+"tpl": "ins",
+"what": "clock",
+"m0": 10,
+"m1": 20,
+"move": "pull"
+}
+},
+{
+"id": "s030",
+"row": 9,
+"start": 89.38,
+"end": 92.33,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "father",
+"x": 300,
+"f": -1,
+"reach": [
+0.2,
+0.7
+],
+"reachA": -2.4
+},
+{
+"who": "mother",
+"x": 880,
+"f": -1,
+"fear": 0.5
+}
+],
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 5,
+"lamp": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s031",
+"row": 9,
+"start": 92.33,
+"end": 95.87,
+"params": {
+"tpl": "room",
+"fr": "FS",
+"move": "hold",
+"cast": [
+{
+"who": "aigerim",
+"x": 300,
+"walk": [
+300,
+520,
+0.35,
+1
+],
+"f": 1,
+"face": null,
+"wind": 0.6
+},
+{
+"who": "father",
+"x": 600,
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 5,
+"lamp": 1
+},
+"anim": {
+"doorOpen": [
+0,
+0.3,
+0,
+0.8
+]
+},
+"focus": 0
+}
+},
+{
+"id": "s032",
+"row": 9,
+"start": 95.87,
+"end": 98.82,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": 0.15,
+"kx": -1,
+"rim": "#cfe0ff",
+"lit": 0.55,
+"bgx": 420,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0,
+"doorOpen": 0.6
+},
+"move": "push"
+}
+},
+{
+"id": "s033",
+"row": 9,
+"start": 98.82,
+"end": 102.06,
+"params": {
+"tpl": "ins",
+"what": "threshold"
+}
+},
+{
+"id": "s034",
+"row": 9,
+"start": 102.06,
+"end": 105.6,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "panR",
+"cast": [
+{
+"who": "aigerim",
+"x": 220,
+"walk": [
+220,
+560,
+0,
+0.7
+],
+"f": 1
+},
+{
+"who": "aje",
+"x": 760,
+"pose": "sit",
+"f": -1,
+"armF": [
+-1.2,
+-0.6
+],
+"nod": 1
+}
+],
+"set": {
+"night": 0,
+"fire": 0.6,
+"cups": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s035",
+"row": 10,
+"start": 105.6,
+"end": 109.32,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "dauren",
+"x": 700,
+"walk": [
+700,
+1150,
+0,
+0.8
+],
+"f": 1
+},
+{
+"who": "aigerim",
+"x": 1580,
+"f": 1
+}
+],
+"set": {
+"night": 0.3,
+"fire": 0.9,
+"cups": 0
+},
+"at": [
+1300,
+900,
+420
+]
+}
+},
+{
+"id": "s036",
+"row": 10,
+"start": 109.32,
+"end": 112.7,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1560,
+"f": 1,
+"reach": [
+0.2,
+0.6
+],
+"reachA": -1.4
+}
+],
+"set": {
+"night": 0.3,
+"fire": 0.9
+},
+"focus": 0
+}
+},
+{
+"id": "s037",
+"row": 10,
+"start": 112.7,
+"end": 116.42,
+"params": {
+"tpl": "ins",
+"what": "fire",
+"cupPour": 1
+}
+},
+{
+"id": "s038",
+"row": 10,
+"start": 116.42,
+"end": 120.14,
+"params": {
+"tpl": "ins",
+"what": "fire",
+"spoon": 1,
+"flareAt": 2.4
+}
+},
+{
+"id": "s039",
+"row": 10,
+"start": 120.14,
+"end": 123.52,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": 0.55,
+"kx": 1,
+"key": "#F39A3E",
+"bgx": 1600,
+"set": {
+"night": 0.3,
+"fireOpen": 1
+},
+"move": "push",
+"spk": [
+"aigerim",
+105.6,
+128.06
+],
+"look": -0.2
+}
+},
+{
+"id": "s040",
+"row": 10,
+"start": 123.52,
+"end": 128.24,
+"params": {
+"tpl": "page",
+"sc": "fat"
+}
+},
+{
+"id": "s041",
+"row": 11,
+"start": 128.24,
+"end": 131.26,
+"params": {
+"tpl": "ins",
+"what": "cups",
+"n": 5,
+"hand": 1
+}
+},
+{
+"id": "s042",
+"row": 11,
+"start": 131.26,
+"end": 134.28,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1180,
+"walk": [
+1180,
+900,
+0.1,
+0.8
+],
+"f": -1,
+"reach": [
+0.7,
+1
+]
+}
+],
+"set": {
+"night": 0.3,
+"fire": 0.8,
+"cups": 6,
+"lamp": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s043",
+"row": 11,
+"start": 134.28,
+"end": 137.9,
+"params": {
+"tpl": "ins",
+"what": "cups",
+"n": 6,
+"sixAt": 0.15,
+"bread": 1,
+"breadAt": 0.6
+}
+},
+{
+"id": "s044",
+"row": 11,
+"start": 137.9,
+"end": 140.32,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "dauren",
+"x": 640,
+"f": 1,
+"fear": 0.3
+}
+],
+"set": {
+"night": 0.3,
+"cups": 6,
+"bread": 1,
+"lamp": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s045",
+"row": 12,
+"start": 140.32,
+"end": 142.02,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"turn": 0.3,
+"kx": -1,
+"bgx": 900,
+"set": {
+"night": 0.3,
+"cups": 6,
+"bread": 1
+},
+"spk": [
+"dauren",
+140.32,
+142.01999999999998
+],
+"two": {
+"who": "aigerim",
+"sx": 0.78,
+"sy": 0.48,
+"r": 190,
+"turn": -0.4,
+"kx": -1
+},
+"sx": 0.33
+}
+},
+{
+"id": "s046",
+"row": 13,
+"start": 142.02,
+"end": 144.66,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.3,
+"kx": -1,
+"bgx": 1100,
+"set": {
+"night": 0.3,
+"cups": 6,
+"bread": 1
+},
+"spk": [
+"aigerim",
+142.01999999999998,
+147.3
+],
+"move": "push"
+}
+},
+{
+"id": "s047",
+"row": 13,
+"start": 144.66,
+"end": 147.3,
+"params": {
+"tpl": "page",
+"sc": "cups"
+}
+},
+{
+"id": "s048",
+"row": 14,
+"start": 147.3,
+"end": 151.09,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "hold",
+"cast": [
+{
+"who": "dauren",
+"x": 740,
+"pose": "lie",
+"poseAt": [
+0.3,
+"sit"
+],
+"f": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.2,
+"cups": 0,
+"beds": 1
+},
+"focus": 0,
+"dark": 0.15
+}
+},
+{
+"id": "s049",
+"row": 14,
+"start": 151.09,
+"end": 154.19,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "push",
+"cast": [],
+"set": {
+"night": 1,
+"fire": 0.35,
+"cups": 0,
+"beds": 1
+},
+"at": [
+1250,
+900,
+260
+],
+"dark": 0.1
+}
+},
+{
+"id": "s050",
+"row": 14,
+"start": 154.19,
+"end": 157.98,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "dauren",
+"x": 600,
+"walk": [
+600,
+740,
+0,
+1
+],
+"f": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0,
+"beds": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s051",
+"row": 14,
+"start": 157.98,
+"end": 162.12,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "creep",
+"cast": [
+{
+"who": "aigerim",
+"x": 880,
+"f": 1,
+"face": false,
+"sway": 0.1,
+"armF": [
+0.9,
+-0.7
+],
+"armB": [
+0.6,
+-0.6
+]
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0,
+"win": 1.1
+},
+"focus": 0
+}
+},
+{
+"id": "s052",
+"row": 14,
+"start": 162.12,
+"end": 165.57,
+"params": {
+"tpl": "ins",
+"what": "window",
+"move": "pull"
+}
+},
+{
+"id": "s053",
+"row": 14,
+"start": 165.57,
+"end": 169.71,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": 0.75,
+"kx": -1,
+"rim": "#cfe0ff",
+"key": "#8fb0dc",
+"lit": 0.55,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"move": "push",
+"spk": [
+"aigerim",
+147.3,
+181.12
+]
+}
+},
+{
+"id": "s054",
+"row": 14,
+"start": 169.71,
+"end": 174.19,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "pull",
+"cast": [
+{
+"who": "aigerim",
+"x": 880,
+"f": 1,
+"face": false,
+"sway": 0.12,
+"armF": [
+0.9,
+-0.7
+],
+"armB": [
+0.6,
+-0.6
+]
+},
+{
+"who": "dauren",
+"x": 420,
+"f": 1,
+"fear": 0.6
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"at": [
+700,
+900,
+420
+]
+}
+},
+{
+"id": "s055",
+"row": 14,
+"start": 174.19,
+"end": 177.64,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "crane",
+"cast": [],
+"set": {
+"kind": "yard",
+"storm": 1,
+"lit": 0.4
+},
+"at": [
+700,
+900,
+500
+]
+}
+},
+{
+"id": "s056",
+"row": 14,
+"start": 177.64,
+"end": 181.44,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": 0.6,
+"kx": -1,
+"rim": "#cfe0ff",
+"key": "#8fb0dc",
+"lit": 0.5,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"move": "hold",
+"spk": [
+"aigerim",
+147.3,
+181.12
+],
+"blink": 1
+}
+},
+{
+"id": "s057",
+"row": 15,
+"start": 181.44,
+"end": 185.96,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 880,
+"f": 1,
+"face": false
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s058",
+"row": 16,
+"start": 185.96,
+"end": 188.68,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": 0.85,
+"kx": -1,
+"rim": "#cfe0ff",
+"key": "#8fb0dc",
+"lit": 0.45,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"move": "hold",
+"spk": [
+"aigerim",
+185.96,
+188.4
+]
+}
+},
+{
+"id": "s059",
+"row": 17,
+"start": 188.68,
+"end": 193.16,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"turn": -0.3,
+"kx": 1,
+"bgx": 600,
+"set": {
+"night": 1,
+"fire": 0.15,
+"cups": 0
+},
+"fear": 0.8,
+"tear": 1,
+"lit": 0.45,
+"move": "push",
+"dark": 0.2
+}
+},
+{
+"id": "s060",
+"row": 18,
+"start": 193.16,
+"end": 196.68,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "dauren",
+"x": 900,
+"f": 1,
+"armF": [
+0.6,
+-0.4
+]
+},
+{
+"who": "mother",
+"x": 1150,
+"f": -1,
+"pose": "sit"
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"at": [
+1020,
+900,
+400
+]
+}
+},
+{
+"id": "s061",
+"row": 18,
+"start": 196.68,
+"end": 200.2,
+"params": {
+"tpl": "cu",
+"who": "mother",
+"turn": -0.3,
+"kx": 1,
+"bgx": 1150,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"spk": [
+"mother",
+200.4,
+202.3
+],
+"move": "push"
+}
+},
+{
+"id": "s062",
+"row": 18,
+"start": 200.2,
+"end": 203.72,
+"params": {
+"tpl": "cu",
+"who": "father",
+"turn": -0.4,
+"kx": 1,
+"bgx": 1250,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"spk": [
+"father",
+202.6,
+203.7
+],
+"angry": 1,
+"move": "crash"
+}
+},
+{
+"id": "s063",
+"row": 19,
+"start": 203.72,
+"end": 206.7,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"turn": 0.3,
+"kx": -1,
+"bgx": 900,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"look": 0.5
+}
+},
+{
+"id": "s064",
+"row": 19,
+"start": 206.7,
+"end": 209.68,
+"params": {
+"tpl": "ins",
+"what": "tape"
+}
+},
+{
+"id": "s065",
+"row": 19,
+"start": 209.68,
+"end": 212.95,
+"params": {
+"tpl": "ins",
+"what": "mirror",
+"pass": 1
+}
+},
+{
+"id": "s066",
+"row": 19,
+"start": 212.95,
+"end": 215.93,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1500,
+"pose": "kneel",
+"f": 1,
+"reach": [
+0.3,
+0.6
+],
+"reachA": -1.2
+}
+],
+"set": {
+"night": 1,
+"fire": 1,
+"cups": 0,
+"fireOpen": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s067",
+"row": 19,
+"start": 215.93,
+"end": 218.91,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "pull",
+"cast": [
+{
+"who": "father",
+"x": 1300,
+"f": -1,
+"armF": [
+-1.0,
+-0.6
+]
+},
+{
+"who": "mother",
+"x": 1080,
+"f": 1,
+"pose": "sit"
+},
+{
+"who": "aje",
+"x": 1200,
+"pose": "sit",
+"f": -1
+},
+{
+"who": "aigerim",
+"x": 960,
+"pose": "sit",
+"f": 1
+},
+{
+"who": "dauren",
+"x": 820,
+"pose": "sit",
+"f": 1
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 1
+},
+"spk": [
+"father",
+213.1,
+216.0
+],
+"at": [
+1080,
+900,
+400
+]
+}
+},
+{
+"id": "s068",
+"row": 19,
+"start": 218.91,
+"end": 221.88,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.35,
+"kx": -1,
+"bgx": 1100,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"move": "push"
+}
+},
+{
+"id": "s069",
+"row": 20,
+"start": 221.88,
+"end": 224.26,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": -0.25,
+"kx": -1,
+"bgx": 1100,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"move": "hold",
+"spk": [
+"aigerim",
+221.88,
+222.82
+]
+}
+},
+{
+"id": "s070",
+"row": 21,
+"start": 224.26,
+"end": 227.81,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "hold",
+"cast": [
+{
+"who": "father",
+"x": 1300,
+"f": -1
+},
+{
+"who": "mother",
+"x": 1080,
+"f": 1,
+"pose": "sit"
+},
+{
+"who": "aje",
+"x": 1200,
+"pose": "sit",
+"f": -1
+},
+{
+"who": "aigerim",
+"x": 960,
+"pose": "sit",
+"f": 1
+},
+{
+"who": "dauren",
+"x": 820,
+"pose": "sit",
+"f": 1
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 1
+},
+"at": [
+1080,
+900,
+400
+]
+}
+},
+{
+"id": "s071",
+"row": 21,
+"start": 227.81,
+"end": 230.39,
+"params": {
+"tpl": "cu",
+"who": "father",
+"turn": -0.35,
+"kx": 1,
+"bgx": 1250,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"fear": 0.4,
+"move": "push"
+}
+},
+{
+"id": "s072",
+"row": 21,
+"start": 230.39,
+"end": 234.59,
+"params": {
+"tpl": "room",
+"fr": "FS",
+"move": "panL",
+"cast": [
+{
+"who": "father",
+"x": 1300,
+"walk": [
+1300,
+330,
+0.15,
+0.85
+],
+"f": -1
+},
+{
+"who": "mother",
+"x": 1080,
+"f": 1,
+"pose": "sit"
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 1
+},
+"anim": {
+"doorOpen": [
+0.8,
+0.95,
+0,
+0.7
+]
+},
+"at": [
+820,
+900,
+420
+]
+}
+},
+{
+"id": "s073",
+"row": 21,
+"start": 234.59,
+"end": 237.82,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "mother",
+"x": 1120,
+"f": 1,
+"reach": [
+0.2,
+0.5
+],
+"reachA": -1.0
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 3,
+"lamp": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s074",
+"row": 21,
+"start": 237.82,
+"end": 242.34,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.35,
+"kx": 1,
+"bgx": 1180,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"move": "push",
+"two": {
+"who": "aigerim",
+"sx": 0.78,
+"sy": 0.5,
+"r": 170,
+"turn": -0.3,
+"kx": 1,
+"lit": 0.6
+},
+"sx": 0.34
+}
+},
+{
+"id": "s075",
+"row": 22,
+"start": 242.34,
+"end": 246.38,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "dauren",
+"x": 1100,
+"f": 1,
+"reach": [
+0.2,
+0.6
+],
+"reachA": -2.6
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0,
+"tape": true
+},
+"focus": 0
+}
+},
+{
+"id": "s076",
+"row": 22,
+"start": 246.38,
+"end": 250.42,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "creep",
+"cast": [
+{
+"who": "dauren",
+"x": 640,
+"pose": "kneel",
+"f": -1,
+"armF": [
+-1.4,
+-0.3
+]
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"focus": 0,
+"dark": 0.1
+}
+},
+{
+"id": "s077",
+"row": 22,
+"start": 250.42,
+"end": 254.82,
+"params": {
+"tpl": "ins",
+"what": "tape",
+"rec": 1,
+"gap": 1
+}
+},
+{
+"id": "s078",
+"row": 22,
+"start": 254.82,
+"end": 258.49,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "dauren",
+"x": 1150,
+"pose": "sit",
+"f": 1
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0,
+"tape": false
+},
+"focus": 0
+}
+},
+{
+"id": "s079",
+"row": 22,
+"start": 258.49,
+"end": 263.63,
+"params": {
+"tpl": "ins",
+"what": "tape",
+"play": 1,
+"wave": 1
+}
+},
+{
+"id": "s080",
+"row": 22,
+"start": 263.63,
+"end": 267.3,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"turn": 0.3,
+"kx": -1,
+"bgx": 1200,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"fear": 0.2,
+"fearTo": 1,
+"move": "push"
+}
+},
+{
+"id": "s081",
+"row": 22,
+"start": 267.3,
+"end": 270.97,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "creep",
+"cast": [],
+"set": {
+"kind": "doorOut",
+"gap": 0,
+"storm": 1.3
+},
+"thing": {
+"x": 1300,
+"h": 520,
+"k": 0.35
+},
+"at": [
+900,
+900,
+500
+]
+}
+},
+{
+"id": "s082",
+"row": 22,
+"start": 270.97,
+"end": 274.64,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"r": 330,
+"sy": 0.47,
+"turn": 0.15,
+"kx": -1,
+"bgx": 1200,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"fear": 1,
+"tear": 1,
+"move": "crash"
+}
+},
+{
+"id": "s083",
+"row": 23,
+"start": 274.64,
+"end": 278.3,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aje",
+"x": 1180,
+"pose": "sit",
+"f": -1
+},
+{
+"who": "dauren",
+"x": 1000,
+"pose": "sit",
+"f": 1
+}
+],
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0,
+"tape": true
+},
+"at": [
+1090,
+900,
+270
+]
+}
+},
+{
+"id": "s084",
+"row": 23,
+"start": 278.3,
+"end": 281.3,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": -0.3,
+"kx": 1,
+"bgx": 1150,
+"set": {
+"night": 0.2,
+"fire": 0.8,
+"cups": 5,
+"lamp": 0
+},
+"move": "hold"
+}
+},
+{
+"id": "s085",
+"row": 23,
+"start": 281.3,
+"end": 286.3,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "panL",
+"cast": [
+{
+"who": "aje",
+"x": 1180,
+"pose": "sit",
+"poseAt": [
+0.15,
+"stand"
+],
+"walk": [
+1180,
+700,
+0.3,
+1
+],
+"f": -1
+},
+{
+"who": "dauren",
+"x": 1400,
+"walk": [
+1400,
+950,
+0.45,
+1
+],
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"at": [
+1000,
+900,
+420
+]
+}
+},
+{
+"id": "s086",
+"row": 24,
+"start": 286.3,
+"end": 291.4,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 880,
+"f": 1,
+"face": false,
+"sway": 0.1,
+"armF": [
+0.9,
+-0.7
+]
+},
+{
+"who": "aje",
+"x": 400,
+"walk": [
+300,
+560,
+0,
+0.6
+],
+"f": 1
+},
+{
+"who": "dauren",
+"x": 200,
+"f": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"at": [
+680,
+900,
+420
+]
+}
+},
+{
+"id": "s087",
+"row": 25,
+"start": 291.4,
+"end": 295.62,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.4,
+"kx": -1,
+"bgx": 600,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aje",
+291.4,
+300.28
+],
+"move": "push"
+}
+},
+{
+"id": "s088",
+"row": 25,
+"start": 295.62,
+"end": 299.46,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "creep",
+"cast": [
+{
+"who": "aigerim",
+"x": 880,
+"f": 1,
+"face": false
+},
+{
+"who": "aje",
+"x": 560,
+"f": 1,
+"armF": [
+0.6,
+-0.5
+]
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"at": [
+720,
+900,
+380
+],
+"spk": [
+"aigerim",
+291.4,
+300.28
+]
+}
+},
+{
+"id": "s089",
+"row": 25,
+"start": 299.46,
+"end": 303.3,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"r": 330,
+"sy": 0.47,
+"turn": 0.35,
+"kx": -1,
+"bgx": 600,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aje",
+291.4,
+300.28
+],
+"tear": 1,
+"move": "hold"
+}
+},
+{
+"id": "s090",
+"row": 26,
+"start": 303.3,
+"end": 306.28,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.3,
+"kx": -1,
+"bgx": 600,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"fear": 0.3,
+"fearTo": 0.8,
+"spk": [
+"aje",
+305.3,
+305.8
+],
+"move": "crash"
+}
+},
+{
+"id": "s091",
+"row": 28,
+"start": 306.28,
+"end": 309.12,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "hold",
+"cast": [
+{
+"who": "aigerim",
+"x": 880,
+"f": 1,
+"face": false
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"focus": 0
+}
+},
+{
+"id": "s092",
+"row": 28,
+"start": 309.12,
+"end": 312.59,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.2,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"move": "pull"
+}
+},
+{
+"id": "s093",
+"row": 28,
+"start": 312.59,
+"end": 315.74,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": -0.12,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"move": "push"
+}
+},
+{
+"id": "s094",
+"row": 29,
+"start": 315.74,
+"end": 319.96,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.2,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+315.74,
+318.56
+],
+"move": "push",
+"two": {
+"who": "aje",
+"sx": 0.24,
+"sy": 0.5,
+"r": 180,
+"turn": 0.35,
+"kx": -1,
+"fear": 0.6
+},
+"sx": 0.66
+}
+},
+{
+"id": "s095",
+"row": 30,
+"start": 319.96,
+"end": 324.93,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.3,
+"kx": -1,
+"bgx": 600,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"tear": 1,
+"move": "push"
+}
+},
+{
+"id": "s096",
+"row": 30,
+"start": 324.93,
+"end": 330.4,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "ulzhan",
+"x": 700,
+"walk": [
+700,
+1100,
+0,
+1
+],
+"f": 1
+},
+{
+"who": "kulpashGirl",
+"x": 620,
+"walk": [
+620,
+1010,
+0,
+1
+],
+"f": 1
+}
+],
+"set": {
+"kind": "dawn",
+"storm": 0
+},
+"at": [
+900,
+900,
+420
+]
+}
+},
+{
+"id": "s097",
+"row": 31,
+"start": 330.4,
+"end": 334.69,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "creep",
+"cast": [
+{
+"who": "dauren",
+"x": 900,
+"pose": "sit",
+"f": 1
+},
+{
+"who": "aje",
+"x": 1150,
+"pose": "sit",
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"at": [
+1020,
+900,
+270
+],
+"spk": [
+"aje",
+331,
+365
+]
+}
+},
+{
+"id": "s098",
+"row": 31,
+"start": 334.69,
+"end": 340.14,
+"params": {
+"tpl": "petro",
+"sc": "ulzhan"
+}
+},
+{
+"id": "s099",
+"row": 31,
+"start": 340.14,
+"end": 344.04,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "ulzhan",
+"x": 900,
+"walk": [
+900,
+1300,
+0,
+1
+],
+"f": 1,
+"wind": 1
+}
+],
+"set": {
+"kind": "aul",
+"storm": 1.3
+},
+"focus": 0
+}
+},
+{
+"id": "s100",
+"row": 31,
+"start": 344.04,
+"end": 349.1,
+"params": {
+"tpl": "petro",
+"sc": "voice"
+}
+},
+{
+"id": "s101",
+"row": 31,
+"start": 349.1,
+"end": 353.0,
+"params": {
+"tpl": "ins",
+"what": "knock",
+"hits": [
+0.2,
+0.5,
+0.8
+]
+}
+},
+{
+"id": "s102",
+"row": 31,
+"start": 353.0,
+"end": 358.06,
+"params": {
+"tpl": "petro",
+"sc": "thing"
+}
+},
+{
+"id": "s103",
+"row": 31,
+"start": 358.06,
+"end": 362.35,
+"params": {
+"tpl": "page",
+"sc": "thing"
+}
+},
+{
+"id": "s104",
+"row": 31,
+"start": 362.35,
+"end": 367.02,
+"params": {
+"tpl": "ins",
+"what": "stone"
+}
+},
+{
+"id": "s105",
+"row": 32,
+"start": 367.02,
+"end": 370.67,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.25,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+367.02,
+381.92
+],
+"move": "push"
+}
+},
+{
+"id": "s106",
+"row": 32,
+"start": 370.67,
+"end": 374.69,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1250,
+"f": 1,
+"fear": 0.8
+},
+{
+"who": "ulzhan",
+"x": 1700,
+"walk": [
+1700,
+1380,
+0,
+0.7
+],
+"f": -1,
+"armF": [
+-1.0,
+-0.4
+]
+}
+],
+"set": {
+"kind": "yard",
+"storm": 1,
+"barnOpen": 1
+},
+"at": [
+1450,
+900,
+420
+]
+}
+},
+{
+"id": "s107",
+"row": 32,
+"start": 374.69,
+"end": 378.34,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "ulzhan",
+"x": 800,
+"walk": [
+800,
+1000,
+0,
+1
+],
+"f": 1,
+"wind": 1
+},
+{
+"who": "aigerim",
+"x": 700,
+"walk": [
+700,
+900,
+0,
+1
+],
+"f": 1,
+"wind": 1
+}
+],
+"set": {
+"kind": "qystau",
+"storm": 1
+},
+"at": [
+900,
+900,
+420
+]
+}
+},
+{
+"id": "s108",
+"row": 32,
+"start": 378.34,
+"end": 382.0,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": -0.15,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+367.02,
+381.92
+],
+"move": "hold"
+}
+},
+{
+"id": "s109",
+"row": 33,
+"start": 382.0,
+"end": 386.28,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.35,
+"kx": -1,
+"bgx": 600,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aje",
+382.0,
+386.12
+],
+"fear": 0.8,
+"move": "push"
+}
+},
+{
+"id": "s110",
+"row": 34,
+"start": 386.28,
+"end": 389.76,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.38,
+"pan": -14,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+386.28,
+394.12
+],
+"move": "push"
+}
+},
+{
+"id": "s111",
+"row": 34,
+"start": 389.76,
+"end": 392.89,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "creep",
+"cast": [
+{
+"who": "aigerim",
+"x": 1180,
+"pose": "lie",
+"f": 1,
+"face": false
+}
+],
+"set": {
+"kind": "cellar"
+},
+"at": [
+1000,
+900,
+330
+]
+}
+},
+{
+"id": "s112",
+"row": 34,
+"start": 392.89,
+"end": 396.36,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 330,
+"sy": 0.47,
+"turn": -0.15,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.6,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+386.28,
+394.12
+],
+"move": "crash"
+}
+},
+{
+"id": "s113",
+"row": 35,
+"start": 396.36,
+"end": 398.35,
+"params": {
+"tpl": "card",
+"text": "ЖЕТІНШІ ТҮН",
+"kind": "yard",
+"storm": 1.5
+}
+},
+{
+"id": "s114",
+"row": 35,
+"start": 398.35,
+"end": 400.34,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "push",
+"cast": [],
+"set": {
+"kind": "yard",
+"storm": 1.6,
+"lit": 0.6
+},
+"at": [
+700,
+900,
+500
+],
+"shake": 0.3
+}
+},
+{
+"id": "s115",
+"row": 35,
+"start": 400.34,
+"end": 402.12,
+"params": {
+"tpl": "ins",
+"what": "knock",
+"hits": [
+0.15,
+0.4,
+0.65,
+0.9
+],
+"hard": 1.5
+}
+},
+{
+"id": "s116",
+"row": 36,
+"start": 402.12,
+"end": 404.52,
+"params": {
+"tpl": "out",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 960,
+"f": -1,
+"face": false,
+"wind": 1,
+"armF": [
+-1.6,
+-0.3
+]
+}
+],
+"set": {
+"kind": "doorOut",
+"gap": 0.1,
+"storm": 1.4
+},
+"focus": 0
+}
+},
+{
+"id": "s117",
+"row": 36,
+"start": 404.52,
+"end": 406.92,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "hold",
+"cast": [
+{
+"who": "father",
+"x": 1100,
+"f": -1,
+"fear": 0.6
+},
+{
+"who": "mother",
+"x": 950,
+"f": -1,
+"fear": 0.9
+},
+{
+"who": "aje",
+"x": 1250,
+"f": -1
+},
+{
+"who": "dauren",
+"x": 760,
+"f": -1,
+"fear": 1
+},
+{
+"who": "aigerim",
+"x": 1520,
+"pose": "sit",
+"f": -1,
+"eye": "old"
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 1,
+"cups": 0,
+"fireOpen": 1
+},
+"at": [
+1000,
+900,
+420
+]
+}
+},
+{
+"id": "s118",
+"row": 37,
+"start": 406.92,
+"end": 409.05,
+"params": {
+"tpl": "cu",
+"who": "mother",
+"turn": -0.3,
+"kx": 1,
+"bgx": 900,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"fear": 1,
+"tear": 1,
+"spk": [
+"mother",
+406.9,
+408.6
+],
+"move": "crash"
+}
+},
+{
+"id": "s119",
+"row": 37,
+"start": 409.05,
+"end": 411.42,
+"params": {
+"tpl": "room",
+"fr": "FS",
+"move": "panL",
+"cast": [
+{
+"who": "father",
+"x": 1100,
+"walk": [
+1100,
+560,
+0,
+0.8
+],
+"run": 1,
+"f": -1
+},
+{
+"who": "mother",
+"x": 950,
+"f": -1,
+"fear": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 1,
+"cups": 0
+},
+"at": [
+800,
+900,
+420
+]
+}
+},
+{
+"id": "s120",
+"row": 37,
+"start": 411.42,
+"end": 413.78,
+"params": {
+"tpl": "cu",
+"who": "mother",
+"r": 300,
+"sy": 0.46,
+"turn": -0.25,
+"kx": 1,
+"bgx": 900,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"fear": 1,
+"tear": 1,
+"move": "push"
+}
+},
+{
+"id": "s121",
+"row": 38,
+"start": 413.78,
+"end": 415.64,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "hold",
+"cast": [
+{
+"who": "father",
+"x": 640,
+"f": -1
+},
+{
+"who": "aje",
+"x": 800,
+"walk": [
+800,
+520,
+0,
+0.6
+],
+"f": -1,
+"armF": [
+0.9,
+-0.5
+]
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 1,
+"cups": 0
+},
+"at": [
+580,
+900,
+420
+]
+}
+},
+{
+"id": "s122",
+"row": 39,
+"start": 415.64,
+"end": 418.96,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.35,
+"kx": -1,
+"bgx": 520,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"spk": [
+"aje",
+415.64,
+425.0
+],
+"move": "push",
+"two": {
+"who": "father",
+"sx": 0.76,
+"sy": 0.48,
+"r": 200,
+"turn": -0.35,
+"kx": -1,
+"fear": 0.5
+},
+"sx": 0.34
+}
+},
+{
+"id": "s123",
+"row": 39,
+"start": 418.96,
+"end": 421.98,
+"params": {
+"tpl": "petro",
+"sc": "house"
+}
+},
+{
+"id": "s124",
+"row": 39,
+"start": 421.98,
+"end": 425.0,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"r": 330,
+"sy": 0.47,
+"turn": 0.3,
+"kx": -1,
+"bgx": 520,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"spk": [
+"aje",
+415.64,
+425.0
+],
+"move": "hold"
+}
+},
+{
+"id": "s125",
+"row": 40,
+"start": 425.0,
+"end": 427.06,
+"params": {
+"tpl": "ins",
+"what": "knock",
+"hits": [
+0.1,
+0.25,
+0.4,
+0.55,
+0.7,
+0.85
+],
+"hard": 2
+}
+},
+{
+"id": "s126",
+"row": 40,
+"start": 427.06,
+"end": 429.34,
+"params": {
+"tpl": "cu",
+"who": "mother",
+"turn": 0.4,
+"kx": -1,
+"bgx": 500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"fear": 1,
+"look": 0.8,
+"move": "push"
+}
+},
+{
+"id": "s127",
+"row": 40,
+"start": 429.34,
+"end": 431.4,
+"params": {
+"tpl": "cu",
+"who": "father",
+"turn": 0.4,
+"kx": -1,
+"bgx": 500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"fear": 0.8,
+"look": 0.8,
+"move": "push"
+}
+},
+{
+"id": "s128",
+"row": 40,
+"start": 431.4,
+"end": 433.91,
+"params": {
+"tpl": "ins",
+"what": "window",
+"eyes": 1
+}
+},
+{
+"id": "s129",
+"row": 40,
+"start": 433.91,
+"end": 436.19,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "hold",
+"cast": [
+{
+"who": "dauren",
+"x": 760,
+"f": -1,
+"fear": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 1.4,
+"cups": 0
+},
+"at": [
+560,
+900,
+420
+],
+"shake": 0.6
+}
+},
+{
+"id": "s130",
+"row": 40,
+"start": 436.19,
+"end": 439.16,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"r": 330,
+"sy": 0.47,
+"turn": -0.2,
+"kx": 1,
+"bgx": 500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"fear": 1,
+"tear": 1,
+"move": "crash",
+"red": 4.8
+}
+},
+{
+"id": "s131",
+"row": 41,
+"start": 439.16,
+"end": 441.63,
+"params": {
+"tpl": "ins",
+"what": "hook",
+"knock": 1,
+"reach": 0.8
+}
+},
+{
+"id": "s132",
+"row": 41,
+"start": 441.63,
+"end": 444.34,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1520,
+"pose": "sit",
+"poseAt": [
+0.3,
+"stand"
+],
+"f": -1,
+"eye": "old"
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 1,
+"cups": 0,
+"fireOpen": 1
+},
+"focus": 0
+}
+},
+{
+"id": "s133",
+"row": 42,
+"start": 444.34,
+"end": 446.7,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": -0.2,
+"kx": 1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.7,
+"bgx": 1400,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+444.34,
+446.58
+],
+"move": "push",
+"two": {
+"who": "dauren",
+"sx": 0.25,
+"sy": 0.52,
+"r": 170,
+"turn": 0.4,
+"kx": 1,
+"fear": 1,
+"tear": 1
+},
+"sx": 0.66
+}
+},
+{
+"id": "s134",
+"row": 43,
+"start": 446.7,
+"end": 449.8,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "hold",
+"cast": [
+{
+"who": "aigerim",
+"x": 900,
+"f": -1,
+"turnAt": 0.4,
+"eye": "old"
+},
+{
+"who": "aje",
+"x": 1150,
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.6,
+"cups": 0
+},
+"at": [
+1020,
+900,
+420
+]
+}
+},
+{
+"id": "s135",
+"row": 44,
+"start": 449.8,
+"end": 452.34,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": 0.3,
+"kx": -1,
+"eye": "old",
+"rim": "#9fd6e6",
+"lit": 0.7,
+"bgx": 1000,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"spk": [
+"aigerim",
+449.8,
+452.34
+],
+"move": "push",
+"two": {
+"who": "aje",
+"sx": 0.76,
+"sy": 0.5,
+"r": 190,
+"turn": -0.35,
+"kx": -1,
+"tear": 1
+},
+"sx": 0.34
+}
+},
+{
+"id": "s136",
+"row": 45,
+"start": 452.34,
+"end": 455.15,
+"params": {
+"tpl": "ins",
+"what": "hook",
+"open": 1,
+"reach": 0.9,
+"snow": 1
+}
+},
+{
+"id": "s137",
+"row": 45,
+"start": 455.15,
+"end": 458.9,
+"params": {
+"tpl": "room",
+"fr": "FS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 700,
+"walk": [
+700,
+330,
+0.25,
+1
+],
+"f": -1,
+"eye": "old"
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0,
+"cups": 0
+},
+"anim": {
+"doorOpen": [
+0,
+0.35,
+0,
+0.9
+]
+},
+"at": [
+480,
+900,
+420
+]
+}
+},
+{
+"id": "s138",
+"row": 45,
+"start": 458.9,
+"end": 462.65,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "pull",
+"cast": [
+{
+"who": "aigerim",
+"x": 900,
+"walk": [
+900,
+1500,
+0.1,
+1
+],
+"f": 1,
+"face": false,
+"wind": 1
+}
+],
+"set": {
+"kind": "doorOut",
+"gap": 0.8,
+"storm": 1.3
+},
+"thing": {
+"x": 1750,
+"h": 560,
+"k": 0.45
+},
+"at": [
+1100,
+900,
+450
+]
+}
+},
+{
+"id": "s139",
+"row": 45,
+"start": 462.65,
+"end": 465.77,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "hold",
+"cast": [
+{
+"who": "father",
+"x": 760,
+"f": -1
+},
+{
+"who": "mother",
+"x": 950,
+"f": -1,
+"tear": 1
+},
+{
+"who": "aje",
+"x": 620,
+"f": -1,
+"tear": 1
+},
+{
+"who": "dauren",
+"x": 1100,
+"f": -1,
+"tear": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0,
+"cups": 0
+},
+"anim": {
+"doorOpen": [
+0,
+0.35,
+0.9,
+0
+]
+},
+"at": [
+700,
+900,
+420
+]
+}
+},
+{
+"id": "s140",
+"row": 45,
+"start": 465.77,
+"end": 470.14,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "crane",
+"cast": [
+{
+"who": "aigerim",
+"x": 1300,
+"walk": [
+1300,
+1900,
+0,
+1
+],
+"f": 1,
+"face": false,
+"wind": 1,
+"s": 0.5
+}
+],
+"set": {
+"kind": "yard",
+"storm": 1.2,
+"lit": 0.8
+},
+"at": [
+1200,
+900,
+500
+]
+}
+},
+{
+"id": "s141",
+"row": 45,
+"start": 470.14,
+"end": 473.89,
+"params": {
+"tpl": "cu",
+"who": "aje",
+"turn": 0.4,
+"kx": -1,
+"bgx": 500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"tear": 1,
+"move": "push",
+"blink": 1
+}
+},
+{
+"id": "s142",
+"row": 45,
+"start": 473.89,
+"end": 477.32,
+"params": {
+"tpl": "cu",
+"who": "dauren",
+"turn": -0.3,
+"kx": 1,
+"bgx": 500,
+"set": {
+"night": 1,
+"fire": 0.45,
+"knock": 0.5,
+"cups": 0
+},
+"tear": 1,
+"fear": 0.5,
+"move": "push",
+"look": -0.6
+}
+},
+{
+"id": "s143",
+"row": 45,
+"start": 477.32,
+"end": 481.68,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "pull",
+"cast": [],
+"set": {
+"kind": "yard",
+"storm": 0.6,
+"lit": 0.7
+},
+"at": [
+1100,
+900,
+500
+],
+"fadeOutDark": 1
+}
+},
+{
+"id": "s144",
+"row": 46,
+"start": 481.68,
+"end": 484.26,
+"params": {
+"tpl": "room",
+"fr": "WS",
+"move": "hold",
+"cast": [
+{
+"who": "father",
+"x": 760,
+"f": -1
+},
+{
+"who": "mother",
+"x": 950,
+"f": -1
+},
+{
+"who": "aje",
+"x": 620,
+"f": -1
+},
+{
+"who": "dauren",
+"x": 1100,
+"f": -1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.3,
+"cups": 0
+},
+"at": [
+700,
+900,
+420
+],
+"dark": 0.2
+}
+},
+{
+"id": "s145",
+"row": 47,
+"start": 484.26,
+"end": 488.03,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "crane",
+"cast": [],
+"set": {
+"kind": "yard",
+"storm": 0,
+"lit": 0.3
+},
+"at": [
+800,
+900,
+450
+]
+}
+},
+{
+"id": "s146",
+"row": 47,
+"start": 488.03,
+"end": 491.8,
+"params": {
+"tpl": "ins",
+"what": "track"
+}
+},
+{
+"id": "s147",
+"row": 47,
+"start": 491.8,
+"end": 495.57,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "panR",
+"cast": [
+{
+"who": "father",
+"x": 600,
+"walk": [
+600,
+1500,
+0,
+1
+],
+"run": 1,
+"f": 1
+}
+],
+"set": {
+"kind": "yard"
+},
+"focus": 0
+}
+},
+{
+"id": "s148",
+"row": 47,
+"start": 495.57,
+"end": 499.34,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "father",
+"x": 500,
+"walk": [
+500,
+900,
+0,
+0.8
+],
+"f": 1
+}
+],
+"set": {
+"kind": "qystau"
+},
+"at": [
+880,
+900,
+420
+]
+}
+},
+{
+"id": "s149",
+"row": 47,
+"start": 499.34,
+"end": 503.48,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "push",
+"cast": [
+{
+"who": "aigerim",
+"x": 1250,
+"pose": "lie",
+"f": 1,
+"face": false
+},
+{
+"who": "father",
+"x": 700,
+"walk": [
+640,
+800,
+0,
+0.5
+],
+"f": 1,
+"poseAt": [
+0.6,
+"kneel"
+]
+}
+],
+"set": {
+"kind": "cellar"
+},
+"at": [
+980,
+900,
+380
+]
+}
+},
+{
+"id": "s150",
+"row": 47,
+"start": 503.48,
+"end": 508.38,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"turn": 0.25,
+"kx": -1,
+"key": "#F6D9B0",
+"rim": "#F6D9B0",
+"lit": 0.8,
+"out": {
+"kind": "cellar"
+},
+"spk": [
+"aigerim",
+507,
+510
+],
+"move": "push"
+}
+},
+{
+"id": "s151",
+"row": 47,
+"start": 508.38,
+"end": 511.77,
+"params": {
+"tpl": "cu",
+"who": "father",
+"turn": -0.3,
+"kx": 1,
+"key": "#F6D9B0",
+"rim": "#F6D9B0",
+"out": {
+"kind": "cellar"
+},
+"tear": 1,
+"move": "push"
+}
+},
+{
+"id": "s152",
+"row": 47,
+"start": 511.77,
+"end": 515.16,
+"params": {
+"tpl": "cu",
+"who": "aigerim",
+"r": 300,
+"sy": 0.46,
+"turn": 0.2,
+"kx": -1,
+"key": "#F6D9B0",
+"rim": "#F6D9B0",
+"lit": 0.8,
+"out": {
+"kind": "cellar"
+},
+"look": 0.4,
+"move": "hold"
+}
+},
+{
+"id": "s153",
+"row": 47,
+"start": 515.16,
+"end": 520.43,
+"params": {
+"tpl": "out",
+"fr": "WS",
+"move": "creep",
+"cast": [
+{
+"who": "aigerim",
+"x": 1250,
+"pose": "lie",
+"f": 1,
+"face": false
+},
+{
+"who": "ulzhan",
+"x": 820,
+"pose": "kneel",
+"f": 1,
+"reach": [
+0.2,
+0.7
+],
+"reachA": -1.0
+}
+],
+"set": {
+"kind": "cellar"
+},
+"at": [
+920,
+900,
+360
+],
+"dark": 0.15
+}
+},
+{
+"id": "s154",
+"row": 47,
+"start": 520.43,
+"end": 524.94,
+"params": {
+"tpl": "cu",
+"who": "ulzhan",
+"turn": 0.3,
+"kx": -1,
+"rim": "#9fd6e6",
+"out": {
+"kind": "cellar"
+},
+"spk": [
+"ulzhan",
+519,
+523.5
+],
+"move": "push"
+}
+},
+{
+"id": "s155",
+"row": 48,
+"start": 524.94,
+"end": 529.07,
+"params": {
+"tpl": "ins",
+"what": "track",
+"kind": "qystau",
+"toX": 1500
+}
+},
+{
+"id": "s156",
+"row": 48,
+"start": 529.07,
+"end": 533.2,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "push",
+"cast": [],
+"set": {
+"kind": "grave",
+"stoneX": 1180
+},
+"at": [
+1100,
+900,
+450
+]
+}
+},
+{
+"id": "s157",
+"row": 48,
+"start": 533.2,
+"end": 537.7,
+"params": {
+"tpl": "ins",
+"what": "stone",
+"tracks": 1
+}
+},
+{
+"id": "s158",
+"row": 49,
+"start": 537.7,
+"end": 541.96,
+"params": {
+"tpl": "room",
+"fr": "MS",
+"move": "push",
+"cast": [
+{
+"who": "daurenOld",
+"x": 1540,
+"f": 1,
+"reach": [
+0.25,
+0.6
+],
+"reachA": -1.3
+},
+{
+"who": "daughter",
+"x": 1300,
+"f": 1
+}
+],
+"set": {
+"night": 1,
+"fire": 0.9,
+"cups": 0,
+"fireOpen": 1,
+"bulb": 0.7
+},
+"at": [
+1420,
+900,
+420
+]
+}
+},
+{
+"id": "s159",
+"row": 49,
+"start": 541.96,
+"end": 545.45,
+"params": {
+"tpl": "ins",
+"what": "fire",
+"spoon": 1,
+"flareAt": 2.2
+}
+},
+{
+"id": "s160",
+"row": 49,
+"start": 545.45,
+"end": 549.32,
+"params": {
+"tpl": "ins",
+"what": "cups",
+"n": 6,
+"sixAt": 0.1,
+"bread": 1,
+"breadAt": 0.45,
+"hand": 1
+}
+},
+{
+"id": "s161",
+"row": 49,
+"start": 549.32,
+"end": 553.58,
+"params": {
+"tpl": "page",
+"sc": "ritual"
+}
+},
+{
+"id": "s162",
+"row": 50,
+"start": 553.58,
+"end": 556.55,
+"params": {
+"tpl": "ins",
+"what": "cup",
+"dawn": 1
+}
+},
+{
+"id": "s163",
+"row": 50,
+"start": 556.55,
+"end": 559.52,
+"params": {
+"tpl": "ins",
+"what": "cup",
+"dawn": 1,
+"lifted": 1
+}
+},
+{
+"id": "s164",
+"row": 51,
+"start": 559.52,
+"end": 562.94,
+"params": {
+"tpl": "ins",
+"what": "cup",
+"dawn": 1,
+"lifted": 1,
+"empty": 1,
+"move": "hold",
+"dark": 0.1
+}
+},
+{
+"id": "s165",
+"row": 52,
+"start": 562.94,
+"end": 565.77,
+"params": {
+"tpl": "cu",
+"who": "daughter",
+"turn": 0.3,
+"kx": -1,
+"bgx": 880,
+"set": {
+"night": 1,
+"fire": 0.5,
+"cups": 0,
+"bulb": 0.7
+},
+"move": "push"
+}
+},
+{
+"id": "s166",
+"row": 53,
+"start": 565.77,
+"end": 569.37,
+"params": {
+"tpl": "out",
+"fr": "EWS",
+"move": "creep",
+"cast": [],
+"set": {
+"kind": "yard",
+"storm": 1,
+"lit": 0.8
+},
+"thing": {
+"x": 1900,
+"h": 460,
+"k": 0.4
+},
+"at": [
+900,
+900,
+500
+]
+}
+},
+{
+"id": "s167",
+"row": 53,
+"start": 569.37,
+"end": 572.97,
+"params": {
+"tpl": "ins",
+"what": "window",
+"eyes": 0.7,
+"move": "pull"
+}
+},
+{
+"id": "s168",
+"row": 53,
+"start": 572.97,
+"end": 578.71,
+"params": {
+"tpl": "card",
+"text": "ҮРЕЙ"
+}
+}
+]
+}

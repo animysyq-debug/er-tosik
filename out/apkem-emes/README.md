@@ -1,6 +1,6 @@
 # ӘПКЕМ ЕМЕС — ҮРЕЙ
 
-Full film 578.71 s (1920×1080, 24 fps, −14 LUFS), split into 7 parts under 95 MB.
+Full film 542.19 s (spoken stage directions cut out) (1920×1080, 24 fps, −14 LUFS), split into 6 parts under 95 MB.
 
 Join (no re-encode):
 
@@ -21,11 +21,11 @@ Summary:
     Threshold: -24.5 LUFS
 
   Loudness range:
-    LRA:         5.0 LU
-    Threshold: -34.5 LUFS
-    LRA low:   -17.5 LUFS
+    LRA:         4.8 LU
+    Threshold: -34.4 LUFS
+    LRA low:   -17.2 LUFS
     LRA high:  -12.5 LUFS
 
   True peak:
-    Peak:       -1.7 dBFS
+    Peak:       -1.9 dBFS
 ```

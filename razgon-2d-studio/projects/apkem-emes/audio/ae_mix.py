@@ -104,10 +104,13 @@ for n in (5, 16, 20, 29, 32, 34, 42, 44):   # Ulzhan speaking through Aigerim: a
     m = mask(*span(n)); voice = voice + CN(reverb(st(OLD * m), 1.6, 0.5)) * db(-12) + CN(reverb(st(WHIS * m), 2.0, 0.6)) * db(-17)
 w22 = rows[22]['words']; q = [w for w in w22 if w[0].startswith('«Дәурен')]; qa = q[0][1] - 0.05 if q else 262.0
 qb = next((w[2] for w in w22 if 'аш' in w[0] and w[1] >= qa), qa + 2.0) + 0.2
+qa, qb = 261.40, 263.28   # «Дәурен... аш...» as heard (the aligner put it on the spoken direction before it)
 m = mask(qa, qb); voice = voice * (1 - m[:, None]) + CN(reverb(st(TAPE * m), 1.2, 0.35)) * db(-1); log.append(f'tape voice {qa:.2f}-{qb:.2f}')
 m = mask(*span(40)); voice = voice + CN(delay(st(LOW * m), 0.07, 0.2, 0.5)) * db(-13)   # the voice that keeps changing
 for n in (31, 47): m = mask(*span(n)); voice = voice + CN(reverb(st(V * m), 1.8, 0.4)) * db(-16)   # the legend / the morning told from far
 
+CUTS = json.load(open(os.path.join(HERE, 'cuts.json')))   # spoken stage directions / doubled takes: muted here, cut from picture+sound in cut.py
+for a_, b_ in CUTS['mute']: m = mask(a_, b_, 0.03); voice = voice * (1 - m[:, None])
 # ---------------- beds ----------------
 P_ = lambda s: s['params']
 def shot_env(fn, fade_s=0.4):

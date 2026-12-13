@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Final assembly: mux, loudness check, parts <95 MB, contact sheet, thumbnails, 9:16 shorts."""
-import json, os, subprocess as sp, glob
+import json, os, sys, subprocess as sp, glob
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from cut import newt   # times below are in the uncut timeline
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 P = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -11,7 +12,7 @@ BOLD = '/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 def run(*a): print(' '.join(a)[:160]); return sp.run(a, check=True, capture_output=True, text=True)
 
 # 1. mux
-run('ffmpeg', '-y', '-i', f'{B}/video_silent.mp4', '-i', f'{B}/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+run('ffmpeg', '-y', '-i', f'{B}/video_cut.mp4', '-i', f'{B}/mix_cut.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
     '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', FULL)
 dur = float(run('ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', FULL).stdout)
 lo = sp.run(['ffmpeg', '-i', FULL, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
@@ -33,7 +34,7 @@ run('ffmpeg', '-y', '-i', FULL, '-c', 'copy', '-map', '0', '-f', 'segment', '-se
 parts = sorted(glob.glob(f'{OUT}/apkem_emes_part*.mp4'))
 assert all(os.path.getsize(f) < 95 * 2**20 for f in parts), 'part too big'
 with open(f'{OUT}/README.md', 'w') as fh:
-    fh.write(f"# ӘПКЕМ ЕМЕС — ҮРЕЙ\n\nFull film {dur:.2f} s (1920×1080, 24 fps, −14 LUFS), split into {len(parts)} parts under 95 MB.\n\n"
+    fh.write(f"# ӘПКЕМ ЕМЕС — ҮРЕЙ\n\nFull film {dur:.2f} s (spoken stage directions cut out) (1920×1080, 24 fps, −14 LUFS), split into {len(parts)} parts under 95 MB.\n\n"
              "Join (no re-encode):\n\n```bash\n" + "printf \"file '%s'\\n\" apkem_emes_part*.mp4 > list.txt\n"
              "ffmpeg -f concat -safe 0 -i list.txt -c copy apkem_emes_full.mp4\n```\n\n"
              "Also here: `contact_sheet.jpg` (1 frame / 10 s), `thumb_*.jpg` (1280×720), `short_*.mp4` (1080×1920).\n\n"
@@ -48,7 +49,7 @@ def frame(t, path): run('ffmpeg', '-y', '-ss', str(t), '-i', FULL, '-frames:v', 
 TH = [(39.5, 'ӘПКЕМ', 'ЕМЕС'), (432.9, 'ЕСІКТІ', 'АШПА'), (314.5, 'СЕН', 'КІМСІҢ?'),
       (269.5, 'БҰРҚАСЫНДАҒЫ', 'ДАУЫС'), (561.6, 'КЕСЕ', 'БОС ЕКЕН')]
 for i, (t, l1, l2) in enumerate(TH, 1):
-    src = frame(t, f'{B}/th{i}.png').resize((1280, 720)); im = Image.new('RGB', (1280, 720)); im.paste(src.resize((1280, 720)), (300 if i > 1 else 0, 0))
+    src = frame(newt(t), f'{B}/th{i}.png').resize((1280, 720)); im = Image.new('RGB', (1280, 720)); im.paste(src.resize((1280, 720)), (300 if i > 1 else 0, 0))
     im = ImageEnhance.Contrast(im).enhance(1.35); im = ImageEnhance.Brightness(im).enhance(1.15)
     # backlight glow behind the subject + left dark gradient for text
     glow = Image.new('L', (1280, 720), 0); ImageDraw.Draw(glow).ellipse((700, 40, 1260, 700), fill=150)
@@ -78,7 +79,7 @@ def short(a, b, name, title):
           "[b]crop=ih*0.78:ih,scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2-80,"
           f"drawtext=fontfile={BOLD}:text='{title}':fontcolor=white:fontsize=84:borderw=6:x=(w-tw)/2:y=300,"
           f"drawtext=fontfile={BOLD}:text='ҮРЕЙ':fontcolor=red:fontsize=64:borderw=4:x=(w-tw)/2:y=1600")
-    run('ffmpeg', '-y', '-ss', str(a), '-t', str(b - a), '-i', FULL, '-filter_complex', vf, '-c:v', 'libx264', '-crf', '20',
+    a, b = newt(a), newt(b); run('ffmpeg', '-y', '-ss', str(a), '-t', str(b - a), '-i', FULL, '-filter_complex', vf, '-c:v', 'libx264', '-crf', '20',
         '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', '30', '-c:a', 'aac', '-ar', '48000', '-ac', '2', body)
     run('ffmpeg', '-y', '-i', body, '-i', card, '-filter_complex', '[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]',
         '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-crf', '20', '-c:a', 'aac', '-movflags', '+faststart', f'{OUT}/short_{name}.mp4')
